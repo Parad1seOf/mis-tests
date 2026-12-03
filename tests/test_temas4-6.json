@@ -1,0 +1,7555 @@
+{
+  "title": "Estudio de Casos · Test Temas 4–6",
+  "desc": "Tema 4: Representación · Tema 5: Controversias (inter)culturales y regulación · Tema 6: Loot boxes, e-sports y streaming.\nCada pregunta vale 1 punto. En las preguntas de «selecciona todas» hay que marcar exactamente todas las correctas.",
+  "shuffleQ": true,
+  "shuffleO": true,
+  "questions": [
+    {
+      "id": "q00005",
+      "type": "mc",
+      "text": "[Tema 4] Según el diagrama del Centre of Excellence in Game Culture Studies, ¿cuál de estos ámbitos NO forma parte de la intersección que define la «cultura del videojuego»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00003",
+          "text": "Los jugadores",
+          "correct": false
+        },
+        {
+          "id": "q00004",
+          "text": "Los imaginarios sociales de los juegos",
+          "correct": false
+        },
+        {
+          "id": "q00002",
+          "text": "El significado y la forma de los juegos",
+          "correct": false
+        },
+        {
+          "id": "q00001",
+          "text": "La regulación estatal de los juegos",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00010",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué critica Adrienne Shaw en «What is video game culture?» (2010)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00009",
+          "text": "Que la industria no utilice avisos de contenido",
+          "correct": false
+        },
+        {
+          "id": "q00006",
+          "text": "Que la cultura del videojuego se haya definido casi siempre a partir del consumo, como una subcultura cerrada",
+          "correct": true
+        },
+        {
+          "id": "q00008",
+          "text": "Que los estudios culturales ignoren la dimensión técnica de los juegos",
+          "correct": false
+        },
+        {
+          "id": "q00007",
+          "text": "Que los videojuegos no puedan considerarse arte",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00015",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué propone Shaw para estudiar los videojuegos?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00012",
+          "text": "Estudiarlos solo como sistemas formales de reglas",
+          "correct": false
+        },
+        {
+          "id": "q00013",
+          "text": "Centrarse exclusivamente en la experiencia del jugador hardcore",
+          "correct": false
+        },
+        {
+          "id": "q00014",
+          "text": "Separarlos del resto de la cultura popular",
+          "correct": false
+        },
+        {
+          "id": "q00011",
+          "text": "Estudiarlos como otros medios, situando sus códigos y representaciones en estructuras sociales como la clase, el género o la etnia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00020",
+      "type": "mc",
+      "text": "[Tema 4] ¿Durante qué periodo estuvo activo el Centre for Contemporary Cultural Studies (Escuela de Birmingham)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00017",
+          "text": "1934–1968",
+          "correct": false
+        },
+        {
+          "id": "q00016",
+          "text": "1964–2002",
+          "correct": true
+        },
+        {
+          "id": "q00019",
+          "text": "1994–2003",
+          "correct": false
+        },
+        {
+          "id": "q00018",
+          "text": "1954–1985",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00025",
+      "type": "mc",
+      "text": "[Tema 4] ¿Quién editó el libro «Representation: Cultural Representations and Signifying Practices»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00023",
+          "text": "Cornelius Castoriadis",
+          "correct": false
+        },
+        {
+          "id": "q00022",
+          "text": "Richard Hoggart",
+          "correct": false
+        },
+        {
+          "id": "q00024",
+          "text": "Adrienne Shaw",
+          "correct": false
+        },
+        {
+          "id": "q00021",
+          "text": "Stuart Hall",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00030",
+      "type": "mc",
+      "text": "[Tema 4] Para los estudios culturales, la cultura se define en la diapositiva como...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00027",
+          "text": "«Arte elevado frente a entretenimiento de masas»",
+          "correct": false
+        },
+        {
+          "id": "q00026",
+          "text": "«Experiencia vivida, experiencia interpretada, experiencia definida»",
+          "correct": true
+        },
+        {
+          "id": "q00029",
+          "text": "«Un concurso institucionalizado y reglado»",
+          "correct": false
+        },
+        {
+          "id": "q00028",
+          "text": "«Una red simbólica socialmente sancionada»",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00035",
+      "type": "mc",
+      "text": "[Tema 4] En el modelo de codificación/decodificación de Hall, ¿cómo se llama la lectura en la que el receptor acepta parte del significado y discute otra parte?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00031",
+          "text": "Negociada",
+          "correct": true
+        },
+        {
+          "id": "q00032",
+          "text": "Dominante o hegemónica",
+          "correct": false
+        },
+        {
+          "id": "q00033",
+          "text": "Oposicional",
+          "correct": false
+        },
+        {
+          "id": "q00034",
+          "text": "Proactiva",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00040",
+      "type": "mc",
+      "text": "[Tema 4] Según Hall, la lectura en la que el receptor reinterpreta el texto en sentido contrario al previsto es la...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00039",
+          "text": "Secundaria",
+          "correct": false
+        },
+        {
+          "id": "q00037",
+          "text": "Negociada",
+          "correct": false
+        },
+        {
+          "id": "q00036",
+          "text": "Oposicional",
+          "correct": true
+        },
+        {
+          "id": "q00038",
+          "text": "Dominante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00046",
+      "type": "mc",
+      "text": "[Tema 4] Selecciona los tres tipos de lectura que distingue Stuart Hall.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00043",
+          "text": "Oposicional",
+          "correct": true
+        },
+        {
+          "id": "q00045",
+          "text": "Proactiva",
+          "correct": false
+        },
+        {
+          "id": "q00042",
+          "text": "Negociada",
+          "correct": true
+        },
+        {
+          "id": "q00041",
+          "text": "Dominante o hegemónica",
+          "correct": true
+        },
+        {
+          "id": "q00044",
+          "text": "Reactiva",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00051",
+      "type": "mc",
+      "text": "[Tema 4] Los espectadores de streams, la prensa, los padres o los legisladores que interpretan un juego sin ser su público previsto forman la...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00049",
+          "text": "Audiencia real",
+          "correct": false
+        },
+        {
+          "id": "q00048",
+          "text": "Audiencia objetivo",
+          "correct": false
+        },
+        {
+          "id": "q00047",
+          "text": "Audiencia secundaria",
+          "correct": true
+        },
+        {
+          "id": "q00050",
+          "text": "Comunidad de producción",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00057",
+      "type": "mc",
+      "text": "[Tema 4] ¿Cuáles son los cuatro objetos de estudio de los estudios culturales según la presentación? (selecciona todos)",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00052",
+          "text": "Los imaginarios sociales",
+          "correct": true
+        },
+        {
+          "id": "q00053",
+          "text": "Los espacios simbólicos y las tensiones ideológicas",
+          "correct": true
+        },
+        {
+          "id": "q00054",
+          "text": "Las contradicciones ideológicas internas",
+          "correct": true
+        },
+        {
+          "id": "q00055",
+          "text": "Las interpretaciones socialmente situadas",
+          "correct": true
+        },
+        {
+          "id": "q00056",
+          "text": "Las mecánicas de juego aisladas de su contexto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00062",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué obra de Angela Nagle se usa como ejemplo de guerras culturales en internet relacionadas con la cultura gamer?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00060",
+          "text": "Buen entretenimiento",
+          "correct": false
+        },
+        {
+          "id": "q00061",
+          "text": "The Ten-Cent Plague",
+          "correct": false
+        },
+        {
+          "id": "q00058",
+          "text": "Kill All Normies",
+          "correct": true
+        },
+        {
+          "id": "q00059",
+          "text": "Gaming at the Edge",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00067",
+      "type": "mc",
+      "text": "[Tema 4] ¿De qué autor procede el concepto de «imaginario social»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00066",
+          "text": "Koichi Iwabuchi",
+          "correct": false
+        },
+        {
+          "id": "q00064",
+          "text": "Stuart Hall",
+          "correct": false
+        },
+        {
+          "id": "q00065",
+          "text": "Johan Huizinga",
+          "correct": false
+        },
+        {
+          "id": "q00063",
+          "text": "Cornelius Castoriadis",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00072",
+      "type": "mc",
+      "text": "[Tema 4] Castoriadis define el imaginario social como una red simbólica socialmente sancionada que combina...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00070",
+          "text": "Un componente físico y uno lúdico",
+          "correct": false
+        },
+        {
+          "id": "q00068",
+          "text": "Un componente funcional y un componente imaginario",
+          "correct": true
+        },
+        {
+          "id": "q00069",
+          "text": "Un componente económico y uno legal",
+          "correct": false
+        },
+        {
+          "id": "q00071",
+          "text": "Un componente regional y uno global",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00077",
+      "type": "mc",
+      "text": "[Tema 4] ¿Quién fue comisario de la exposición «Gameplay. Cultura del videojuego» del CCCB (2020) y autor de «Imaginarios ludonarrativos»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00073",
+          "text": "Oliver Pérez Latorre",
+          "correct": true
+        },
+        {
+          "id": "q00075",
+          "text": "Bonnie Ruberg",
+          "correct": false
+        },
+        {
+          "id": "q00074",
+          "text": "Víctor Navarro Remesal",
+          "correct": false
+        },
+        {
+          "id": "q00076",
+          "text": "Tomasz Majkowski",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00082",
+      "type": "mc",
+      "text": "[Tema 4] El escenario de Dhalsim en Street Fighter II se utiliza para ilustrar...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00081",
+          "text": "El imaginario de la prensa sobre el jugador",
+          "correct": false
+        },
+        {
+          "id": "q00080",
+          "text": "La censura religiosa",
+          "correct": false
+        },
+        {
+          "id": "q00078",
+          "text": "La representación de otras culturas como exotismo",
+          "correct": true
+        },
+        {
+          "id": "q00079",
+          "text": "La apropiación de culturas indígenas maoríes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00087",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué ilustra la portada de «The Magaluf Weekender»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00086",
+          "text": "La hipersexualización en publicidad",
+          "correct": false
+        },
+        {
+          "id": "q00084",
+          "text": "La reducción de Barcelona a la Sagrada Família",
+          "correct": false
+        },
+        {
+          "id": "q00083",
+          "text": "Cómo nos ven desde fuera: aquí somos los representados, no quienes representan",
+          "correct": true
+        },
+        {
+          "id": "q00085",
+          "text": "La representación de los maoríes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00092",
+      "type": "mc",
+      "text": "[Tema 4] La noticia sobre el campeonato de League of Legends en Vistalegre («chicos fundamentalmente varones» a oscuras) muestra...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00090",
+          "text": "La deportivización de los e-sports",
+          "correct": false
+        },
+        {
+          "id": "q00091",
+          "text": "El pánico moral contra los juegos de rol",
+          "correct": false
+        },
+        {
+          "id": "q00089",
+          "text": "El auge del soft power coreano",
+          "correct": false
+        },
+        {
+          "id": "q00088",
+          "text": "El imaginario que la prensa generalista tiene del propio jugador",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00097",
+      "type": "mc",
+      "text": "[Tema 4] La pregunta «¿tiene el videojuego la misma legitimidad que la literatura o el cine para tratar cualquier tema?» se refiere al concepto de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00094",
+          "text": "Olor cultural",
+          "correct": false
+        },
+        {
+          "id": "q00093",
+          "text": "Capital cultural / permiso para representar",
+          "correct": true
+        },
+        {
+          "id": "q00096",
+          "text": "Pluralismo",
+          "correct": false
+        },
+        {
+          "id": "q00095",
+          "text": "Culturalización proactiva",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00102",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué libro defendía que el juego es una actividad seria y fundacional de la cultura?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00100",
+          "text": "Half-Real (Jesper Juul)",
+          "correct": false
+        },
+        {
+          "id": "q00101",
+          "text": "Watch Me Play (T. L. Taylor)",
+          "correct": false
+        },
+        {
+          "id": "q00098",
+          "text": "Homo Ludens (Johan Huizinga)",
+          "correct": true
+        },
+        {
+          "id": "q00099",
+          "text": "Buen entretenimiento (Byung-Chul Han)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00107",
+      "type": "mc",
+      "text": "[Tema 4] «Buen entretenimiento», que analiza cómo Occidente ha despreciado el entretenimiento frente a la pasión y el sufrimiento, es de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00106",
+          "text": "Angela Nagle",
+          "correct": false
+        },
+        {
+          "id": "q00104",
+          "text": "Johan Huizinga",
+          "correct": false
+        },
+        {
+          "id": "q00105",
+          "text": "Roger Caillois",
+          "correct": false
+        },
+        {
+          "id": "q00103",
+          "text": "Byung-Chul Han",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00112",
+      "type": "mc",
+      "text": "[Tema 4] Según Shaw, ¿qué coste tiene el esfuerzo por que los juegos «se tomen en serio»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00111",
+          "text": "Desaparece la cultura popular",
+          "correct": false
+        },
+        {
+          "id": "q00108",
+          "text": "Se valida solo un tipo de juegos, de formas de jugar y de jugadores",
+          "correct": true
+        },
+        {
+          "id": "q00110",
+          "text": "Se prohíbe el contenido adulto",
+          "correct": false
+        },
+        {
+          "id": "q00109",
+          "text": "Los juegos pierden ventas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00117",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué compañía lanzó en 1983 el anuncio «Can a computer make you cry?»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00113",
+          "text": "Electronic Arts",
+          "correct": true
+        },
+        {
+          "id": "q00115",
+          "text": "Ubisoft",
+          "correct": false
+        },
+        {
+          "id": "q00116",
+          "text": "Atari",
+          "correct": false
+        },
+        {
+          "id": "q00114",
+          "text": "Nintendo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00122",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué crítico afirmó en The Guardian que los videojuegos no pueden ser arte?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00119",
+          "text": "David Cage",
+          "correct": false
+        },
+        {
+          "id": "q00121",
+          "text": "Jim Parry",
+          "correct": false
+        },
+        {
+          "id": "q00120",
+          "text": "Alex Hutchinson",
+          "correct": false
+        },
+        {
+          "id": "q00118",
+          "text": "Jonathan Jones",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00127",
+      "type": "mc",
+      "text": "[Tema 4] Ubisoft afirmó que The Division 2 «no hace declaraciones políticas». ¿Qué posición ilustra?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00125",
+          "text": "El juego como sátira explícita",
+          "correct": false
+        },
+        {
+          "id": "q00126",
+          "text": "La política como marketing",
+          "correct": false
+        },
+        {
+          "id": "q00123",
+          "text": "Negar el significado político",
+          "correct": true
+        },
+        {
+          "id": "q00124",
+          "text": "Asumir el significado político",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00132",
+      "type": "mc",
+      "text": "[Tema 4] Hideo Kojima explicó que Death Stranding era una reacción al muro de Trump y al Brexit. ¿Qué posición ilustra?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00130",
+          "text": "La política como marketing",
+          "correct": false
+        },
+        {
+          "id": "q00129",
+          "text": "Negar el significado político",
+          "correct": false
+        },
+        {
+          "id": "q00131",
+          "text": "Culturalización reactiva",
+          "correct": false
+        },
+        {
+          "id": "q00128",
+          "text": "Asumir el significado político",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00137",
+      "type": "mc",
+      "text": "[Tema 4] Not Tonight («Take Back Control Edition»), sobre un portero de discoteca en el Reino Unido post-Brexit, es un ejemplo de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00134",
+          "text": "La política como marketing",
+          "correct": false
+        },
+        {
+          "id": "q00133",
+          "text": "El juego como sátira explícita",
+          "correct": true
+        },
+        {
+          "id": "q00135",
+          "text": "Negar el significado político",
+          "correct": false
+        },
+        {
+          "id": "q00136",
+          "text": "Mukokuseki",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00142",
+      "type": "mc",
+      "text": "[Tema 4] Ubisoft habló del Brexit en una entrevista con la BBC grabada dentro de Watch Dogs Legion. ¿Qué ilustra?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00138",
+          "text": "La política como marketing",
+          "correct": true
+        },
+        {
+          "id": "q00140",
+          "text": "Asumir el significado político",
+          "correct": false
+        },
+        {
+          "id": "q00141",
+          "text": "Censura positiva",
+          "correct": false
+        },
+        {
+          "id": "q00139",
+          "text": "El juego como sátira explícita",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00147",
+      "type": "mc",
+      "text": "[Tema 4] ¿Cuál es la «conclusión para el examen» sobre la contradicción de lo político?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00145",
+          "text": "Solo los juegos independientes transmiten valores",
+          "correct": false
+        },
+        {
+          "id": "q00143",
+          "text": "Todo juego representa algo y transmite valores; la neutralidad suele ser una estrategia comercial",
+          "correct": true
+        },
+        {
+          "id": "q00144",
+          "text": "Los juegos comerciales son neutrales por naturaleza",
+          "correct": false
+        },
+        {
+          "id": "q00146",
+          "text": "Los juegos políticos no deberían venderse en Europa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00152",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué juego, basado en el formato true crime de TV3, se vincula a la pregunta «¿hay temas que deberían estar vetados?»",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00148",
+          "text": "El videojoc de Crims",
+          "correct": true
+        },
+        {
+          "id": "q00149",
+          "text": "Blasphemous",
+          "correct": false
+        },
+        {
+          "id": "q00150",
+          "text": "Hollow Home",
+          "correct": false
+        },
+        {
+          "id": "q00151",
+          "text": "Not Tonight",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00157",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué estudio desarrolló Boyfriend Dungeon?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00155",
+          "text": "Amanita Design",
+          "correct": false
+        },
+        {
+          "id": "q00154",
+          "text": "The Game Kitchen",
+          "correct": false
+        },
+        {
+          "id": "q00153",
+          "text": "Kitfox Games",
+          "correct": true
+        },
+        {
+          "id": "q00156",
+          "text": "Santa Ragione",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00162",
+      "type": "mc",
+      "text": "[Tema 4] En Boyfriend Dungeon, ¿qué contenido podía censurar el jugador si lo deseaba?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00159",
+          "text": "Las escenas de combate",
+          "correct": false
+        },
+        {
+          "id": "q00160",
+          "text": "Las palabrotas",
+          "correct": false
+        },
+        {
+          "id": "q00161",
+          "text": "Las referencias religiosas",
+          "correct": false
+        },
+        {
+          "id": "q00158",
+          "text": "Los mensajes de texto de la madre del protagonista",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00167",
+      "type": "mc",
+      "text": "[Tema 4] El estudio de Sanson, Strange y Garry concluye que los avisos de contenido son...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00165",
+          "text": "Una forma de censura estatal",
+          "correct": false
+        },
+        {
+          "id": "q00166",
+          "text": "Contraproducentes en todos los casos",
+          "correct": false
+        },
+        {
+          "id": "q00163",
+          "text": "«Trivialmente útiles»: no ayudan significativamente pero tampoco hacen daño",
+          "correct": true
+        },
+        {
+          "id": "q00164",
+          "text": "Imprescindibles para supervivientes de trauma",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00172",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué encontró el estudio de Jones, Bellet y McNally (2020) con supervivientes de traumas?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00168",
+          "text": "Que los avisos no les resultaban útiles e incluso podían reforzar el trauma como algo central en su identidad",
+          "correct": true
+        },
+        {
+          "id": "q00171",
+          "text": "Que los avisos aumentaban las ventas",
+          "correct": false
+        },
+        {
+          "id": "q00169",
+          "text": "Que los avisos reducían significativamente la ansiedad",
+          "correct": false
+        },
+        {
+          "id": "q00170",
+          "text": "Que preferían filtros de lenguaje",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00177",
+      "type": "mc",
+      "text": "[Tema 4] ¿Quién escribió «Trigger Happy: From Content Warning to Censorship»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00175",
+          "text": "Adrienne Shaw",
+          "correct": false
+        },
+        {
+          "id": "q00176",
+          "text": "Leon Y. Xiao",
+          "correct": false
+        },
+        {
+          "id": "q00174",
+          "text": "Tressie McMillan Cottom",
+          "correct": false
+        },
+        {
+          "id": "q00173",
+          "text": "Jack Halberstam",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00182",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué postura defiende Tressie McMillan Cottom (The Conversation) sobre los avisos?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00178",
+          "text": "Pueden verse como una forma de reconocer experiencias de desigualdad que la literatura reproduce",
+          "correct": true
+        },
+        {
+          "id": "q00181",
+          "text": "Deben ser obligatorios por ley",
+          "correct": false
+        },
+        {
+          "id": "q00179",
+          "text": "Derivan inevitablemente en censura",
+          "correct": false
+        },
+        {
+          "id": "q00180",
+          "text": "Son trivialmente útiles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00187",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué es GamePhobias?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00186",
+          "text": "Un filtro de palabrotas",
+          "correct": false
+        },
+        {
+          "id": "q00183",
+          "text": "Una base de datos colaborativa sobre contenidos que pueden provocar fobias",
+          "correct": true
+        },
+        {
+          "id": "q00184",
+          "text": "Un organismo de clasificación por edades",
+          "correct": false
+        },
+        {
+          "id": "q00185",
+          "text": "Un estudio sobre pánicos morales",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00192",
+      "type": "mc",
+      "text": "[Tema 4] El aviso «este juego contiene expresiones y temas que pueden considerarse anticuados...» en reediciones de clásicos es una solución que...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00190",
+          "text": "Impide su venta a menores",
+          "correct": false
+        },
+        {
+          "id": "q00191",
+          "text": "Sustituye la clasificación PEGI",
+          "correct": false
+        },
+        {
+          "id": "q00188",
+          "text": "No censura la obra pero la contextualiza",
+          "correct": true
+        },
+        {
+          "id": "q00189",
+          "text": "Elimina el contenido ofensivo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00197",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué personaje histórico de Assassin's Creed Shadows generó polémica?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00195",
+          "text": "Atatürk",
+          "correct": false
+        },
+        {
+          "id": "q00193",
+          "text": "Yasuke, un samurái africano",
+          "correct": true
+        },
+        {
+          "id": "q00194",
+          "text": "Oda Nobunaga",
+          "correct": false
+        },
+        {
+          "id": "q00196",
+          "text": "Miyamoto Musashi",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00202",
+      "type": "mc",
+      "text": "[Tema 4] Además de la elección del protagonista, ¿por qué tuvo que disculparse Ubisoft con Assassin's Creed Shadows?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00200",
+          "text": "Por incluir fotos reales de guerra",
+          "correct": false
+        },
+        {
+          "id": "q00199",
+          "text": "Por usar el Corán en la banda sonora",
+          "correct": false
+        },
+        {
+          "id": "q00198",
+          "text": "Por usar sin permiso la bandera de un grupo japonés de recreación histórica",
+          "correct": true
+        },
+        {
+          "id": "q00201",
+          "text": "Por retirar escenas del tráiler en China",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00207",
+      "type": "mc",
+      "text": "[Tema 4] Hollow Home, un RPG inspirado en Disco Elysium, nace como memoria de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00203",
+          "text": "Mariúpol antes de la invasión rusa",
+          "correct": true
+        },
+        {
+          "id": "q00204",
+          "text": "Hong Kong durante las protestas",
+          "correct": false
+        },
+        {
+          "id": "q00206",
+          "text": "Kioto en la era Edo",
+          "correct": false
+        },
+        {
+          "id": "q00205",
+          "text": "Gaza antes de la guerra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00212",
+      "type": "mc",
+      "text": "[Tema 4] ¿Por qué Paradox prohibió en su Discord fotos de perfil de figuras históricas posteriores a 1800?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00209",
+          "text": "Por presión de Mastercard y Visa",
+          "correct": false
+        },
+        {
+          "id": "q00210",
+          "text": "Por la Online Safety Act",
+          "correct": false
+        },
+        {
+          "id": "q00211",
+          "text": "Por una petición de PETA",
+          "correct": false
+        },
+        {
+          "id": "q00208",
+          "text": "Porque Hearts of Iron IV fue prohibido en Turquía por su representación de Atatürk",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00217",
+      "type": "mc",
+      "text": "[Tema 4] ¿De qué fue acusada EA en relación con Battlefield?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00215",
+          "text": "De eliminar Tiananmén de su tráiler",
+          "correct": false
+        },
+        {
+          "id": "q00216",
+          "text": "De usar sin permiso una bandera japonesa",
+          "correct": false
+        },
+        {
+          "id": "q00213",
+          "text": "De usar fotos reales de la guerra de Gaza como referencia artística",
+          "correct": true
+        },
+        {
+          "id": "q00214",
+          "text": "De incluir loot boxes ilegales en Bélgica",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00222",
+      "type": "mc",
+      "text": "[Tema 4] Según el bloque de sexo y contenido adulto, el control del contenido sexual se ejerce cada vez más por...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00219",
+          "text": "Leyes estatales",
+          "correct": false
+        },
+        {
+          "id": "q00221",
+          "text": "Las asociaciones religiosas",
+          "correct": false
+        },
+        {
+          "id": "q00218",
+          "text": "Plataformas y medios de pago",
+          "correct": true
+        },
+        {
+          "id": "q00220",
+          "text": "Los propios jugadores",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00227",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué publicó Molleindustria sobre su juego Future? No Thanks!?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00226",
+          "text": "Una petición para recuperar contenido eliminado",
+          "correct": false
+        },
+        {
+          "id": "q00224",
+          "text": "Una versión censurada para China",
+          "correct": false
+        },
+        {
+          "id": "q00225",
+          "text": "Un parche que eliminaba un minijuego sexual",
+          "correct": false
+        },
+        {
+          "id": "q00223",
+          "text": "Una «disculpa» satírica por su supuesto contenido sexual (polígonos sin textura), burlándose de la revisión de Steam",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00232",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué cambió Steam en sus etiquetas de contenido?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00229",
+          "text": "Eliminó todas las etiquetas de contenido",
+          "correct": false
+        },
+        {
+          "id": "q00231",
+          "text": "Prohibió el contenido gore",
+          "correct": false
+        },
+        {
+          "id": "q00230",
+          "text": "Adoptó las categorías de CERO",
+          "correct": false
+        },
+        {
+          "id": "q00228",
+          "text": "Sustituyó «NSFW» y «Mature» por etiquetas más descriptivas como «contenido sexual» o «gore»",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00237",
+      "type": "mc",
+      "text": "[Tema 4] ¿Por qué Microsoft retiró Kakuto Chojin y se disculpó ante el gobierno de Arabia Saudí?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00236",
+          "text": "Por su violencia extrema",
+          "correct": false
+        },
+        {
+          "id": "q00234",
+          "text": "Por representar la Kaaba",
+          "correct": false
+        },
+        {
+          "id": "q00235",
+          "text": "Por mostrar cruces y biblias",
+          "correct": false
+        },
+        {
+          "id": "q00233",
+          "text": "Porque su música incluía un fragmento recitado del Corán",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00242",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué juego de Nintendo no se lanzó en Estados Unidos por su iconografía religiosa (cruces, biblias, el diablo)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00240",
+          "text": "Animal Crossing",
+          "correct": false
+        },
+        {
+          "id": "q00241",
+          "text": "Pang",
+          "correct": false
+        },
+        {
+          "id": "q00239",
+          "text": "Kirby Air Ride",
+          "correct": false
+        },
+        {
+          "id": "q00238",
+          "text": "Devil World",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00247",
+      "type": "mc",
+      "text": "[Tema 4] El bloque religioso distingue entre la representación de elementos religiosos (iconicidad) y la representación de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00245",
+          "text": "Mitologías nacionales",
+          "correct": false
+        },
+        {
+          "id": "q00246",
+          "text": "Rituales deportivos",
+          "correct": false
+        },
+        {
+          "id": "q00243",
+          "text": "Prácticas y creencias",
+          "correct": true
+        },
+        {
+          "id": "q00244",
+          "text": "Instituciones políticas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00252",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué es la ecocrítica?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00248",
+          "text": "El análisis crítico del discurso sobre la naturaleza, que no tiene por qué ser ecologista",
+          "correct": true
+        },
+        {
+          "id": "q00251",
+          "text": "La representación realista de la fauna",
+          "correct": false
+        },
+        {
+          "id": "q00250",
+          "text": "Un movimiento activista contra la caza en los juegos",
+          "correct": false
+        },
+        {
+          "id": "q00249",
+          "text": "Un género de ficción climática",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00257",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué significa «cli-fi»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00256",
+          "text": "Ficción colaborativa",
+          "correct": false
+        },
+        {
+          "id": "q00253",
+          "text": "Ficción climática",
+          "correct": true
+        },
+        {
+          "id": "q00254",
+          "text": "Ficción clínica",
+          "correct": false
+        },
+        {
+          "id": "q00255",
+          "text": "Ciencia ficción clásica",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00262",
+      "type": "mc",
+      "text": "[Tema 4] ¿Quién escribió «Playing Nature»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00259",
+          "text": "Bonnie Ruberg",
+          "correct": false
+        },
+        {
+          "id": "q00261",
+          "text": "T. L. Taylor",
+          "correct": false
+        },
+        {
+          "id": "q00258",
+          "text": "Alenda Y. Chang",
+          "correct": true
+        },
+        {
+          "id": "q00260",
+          "text": "Mark J. P. Wolf",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00267",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué decisión de diseño de Subnautica 2 se considera un «punto de resistencia»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00266",
+          "text": "Añadir avisos de fobias",
+          "correct": false
+        },
+        {
+          "id": "q00264",
+          "text": "Eliminar las loot boxes",
+          "correct": false
+        },
+        {
+          "id": "q00263",
+          "text": "Mantener la norma de no matar: no hay armas para cazar la fauna",
+          "correct": true
+        },
+        {
+          "id": "q00265",
+          "text": "Incluir un modo Kurosawa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00272",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué tres ideas distingue Shaw en «Gaming at the Edge» que a menudo se confunden?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00268",
+          "text": "Identidad del jugador, identificación con un personaje y representación mediática",
+          "correct": true
+        },
+        {
+          "id": "q00271",
+          "text": "Traducción, adaptación y culturalización",
+          "correct": false
+        },
+        {
+          "id": "q00269",
+          "text": "Agon, alea y mimicry",
+          "correct": false
+        },
+        {
+          "id": "q00270",
+          "text": "Producción, propiedad y mercado",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00277",
+      "type": "mc",
+      "text": "[Tema 4] Según Shaw, el «pluralismo» es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00276",
+          "text": "La coexistencia de varias plataformas",
+          "correct": false
+        },
+        {
+          "id": "q00275",
+          "text": "La identidad como algo que se interpreta",
+          "correct": false
+        },
+        {
+          "id": "q00274",
+          "text": "La representación de grupos marginados en el medio",
+          "correct": false
+        },
+        {
+          "id": "q00273",
+          "text": "La posibilidad de crear o controlar personajes «como» el jugador",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00282",
+      "type": "mc",
+      "text": "[Tema 4] Según Shaw, la «diversidad» es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00279",
+          "text": "La posibilidad de crear personajes como el jugador",
+          "correct": false
+        },
+        {
+          "id": "q00278",
+          "text": "La representación de grupos marginados en el medio",
+          "correct": true
+        },
+        {
+          "id": "q00281",
+          "text": "La presencia de mercados regionales",
+          "correct": false
+        },
+        {
+          "id": "q00280",
+          "text": "La variedad de géneros jugables",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00287",
+      "type": "mc",
+      "text": "[Tema 4] Un editor de personajes que permite elegir cuerpo, tono de piel, voz o pronombres es un ejemplo de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00283",
+          "text": "Pluralismo",
+          "correct": true
+        },
+        {
+          "id": "q00285",
+          "text": "Performance",
+          "correct": false
+        },
+        {
+          "id": "q00284",
+          "text": "Diversidad",
+          "correct": false
+        },
+        {
+          "id": "q00286",
+          "text": "Mukokuseki",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00292",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué advierte Shaw sobre cómo la industria justifica la diversidad?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00289",
+          "text": "Que la usa solo como estrategia de soft power",
+          "correct": false
+        },
+        {
+          "id": "q00290",
+          "text": "Que la evita por miedo a la censura china",
+          "correct": false
+        },
+        {
+          "id": "q00288",
+          "text": "Que la justifica solo como algo que los jugadores marginados «necesitan» para identificarse, cuando importa también para cómo la sociedad imagina a esos grupos",
+          "correct": true
+        },
+        {
+          "id": "q00291",
+          "text": "Que la impone por ley",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00297",
+      "type": "mc",
+      "text": "[Tema 4] ¿Cuál de estos NO es uno de los siete ejes del Diversity Space Method?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00295",
+          "text": "Capacidad",
+          "correct": false
+        },
+        {
+          "id": "q00293",
+          "text": "Clase social",
+          "correct": true
+        },
+        {
+          "id": "q00296",
+          "text": "Tipo de cuerpo",
+          "correct": false
+        },
+        {
+          "id": "q00294",
+          "text": "Cultura",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00302",
+      "type": "mc",
+      "text": "[Tema 4] ¿A qué juego se aplicó el Diversity Space Method en la presentación?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00301",
+          "text": "Assassin's Creed Shadows",
+          "correct": false
+        },
+        {
+          "id": "q00298",
+          "text": "Overwatch",
+          "correct": true
+        },
+        {
+          "id": "q00300",
+          "text": "League of Legends",
+          "correct": false
+        },
+        {
+          "id": "q00299",
+          "text": "Cyberpunk 2077",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00307",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué juego, en el que se azotaba a personas negras, provocó acusaciones de que Steam se beneficiaba del racismo?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00305",
+          "text": "Hatred",
+          "correct": false
+        },
+        {
+          "id": "q00304",
+          "text": "HORSES",
+          "correct": false
+        },
+        {
+          "id": "q00303",
+          "text": "Plantation Simulator",
+          "correct": true
+        },
+        {
+          "id": "q00306",
+          "text": "Devotion",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00312",
+      "type": "mc",
+      "text": "[Tema 4] ¿Quiénes son los autores de «Queer Game Studies»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00310",
+          "text": "Alenda Chang y Adrienne Shaw",
+          "correct": false
+        },
+        {
+          "id": "q00309",
+          "text": "Bonnie Ruberg y T. L. Taylor",
+          "correct": false
+        },
+        {
+          "id": "q00311",
+          "text": "Liboriussen y Martin",
+          "correct": false
+        },
+        {
+          "id": "q00308",
+          "text": "Bonnie Ruberg y Adrienne Shaw",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00317",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué propone la corriente de los queer game studies?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00314",
+          "text": "Aumentar el número de personajes LGTBI en juegos AAA",
+          "correct": false
+        },
+        {
+          "id": "q00316",
+          "text": "Prohibir los estereotipos por ley",
+          "correct": false
+        },
+        {
+          "id": "q00315",
+          "text": "Crear un sistema de clasificación queer",
+          "correct": false
+        },
+        {
+          "id": "q00313",
+          "text": "Analizar cómo las mecánicas, el fracaso o el juego «a contrapelo» pueden leerse en clave queer, no solo contar personajes LGTBI",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00322",
+      "type": "mc",
+      "text": "[Tema 4] En el caso de The Last of Us Part II, ¿qué destacaba como reclamo la ficha de producto de GameStop?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00321",
+          "text": "El contenido sexual",
+          "correct": false
+        },
+        {
+          "id": "q00318",
+          "text": "La posibilidad de matar perros",
+          "correct": true
+        },
+        {
+          "id": "q00320",
+          "text": "El editor de personajes",
+          "correct": false
+        },
+        {
+          "id": "q00319",
+          "text": "Las peleas de gallos",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00327",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué pidió PETA a Ubisoft?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00323",
+          "text": "Eliminar el minijuego de peleas de gallos de Far Cry 6",
+          "correct": true
+        },
+        {
+          "id": "q00326",
+          "text": "Añadir avisos sobre animales",
+          "correct": false
+        },
+        {
+          "id": "q00324",
+          "text": "Eliminar la caza de Subnautica",
+          "correct": false
+        },
+        {
+          "id": "q00325",
+          "text": "Retirar Assassin's Creed Shadows",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00332",
+      "type": "mc",
+      "text": "[Tema 4] En Cyberpunk 2077, el anuncio «Mix It Up» con una mujer trans hipersexualizada se analiza como...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00328",
+          "text": "Representación problemática (cuerpo trans como reclamo sexual) frente al pluralismo del editor de personajes",
+          "correct": true
+        },
+        {
+          "id": "q00329",
+          "text": "Un caso de censura china",
+          "correct": false
+        },
+        {
+          "id": "q00331",
+          "text": "Culturalización proactiva",
+          "correct": false
+        },
+        {
+          "id": "q00330",
+          "text": "Un ejemplo de mukokuseki",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00337",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué estudio español creó Blasphemous?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00334",
+          "text": "Kitfox Games",
+          "correct": false
+        },
+        {
+          "id": "q00335",
+          "text": "Red Candle Games",
+          "correct": false
+        },
+        {
+          "id": "q00333",
+          "text": "The Game Kitchen",
+          "correct": true
+        },
+        {
+          "id": "q00336",
+          "text": "Amanita Design",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00342",
+      "type": "mc",
+      "text": "[Tema 4] Blasphemous se analiza como caso de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00338",
+          "text": "Lo sagrado y la cultura regional representada por creadores de esa misma cultura",
+          "correct": true
+        },
+        {
+          "id": "q00341",
+          "text": "Apropiación de culturas indígenas",
+          "correct": false
+        },
+        {
+          "id": "q00339",
+          "text": "Censura estatal china",
+          "correct": false
+        },
+        {
+          "id": "q00340",
+          "text": "Loot boxes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00347",
+      "type": "mc",
+      "text": "[Tema 4] ¿Qué hizo Amanita Design con Chuchel tras las críticas?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00343",
+          "text": "Modificó el diseño del protagonista para evitar la asociación con el blackface",
+          "correct": true
+        },
+        {
+          "id": "q00346",
+          "text": "Lo publicó solo en Japón",
+          "correct": false
+        },
+        {
+          "id": "q00344",
+          "text": "Retiró el juego de Steam",
+          "correct": false
+        },
+        {
+          "id": "q00345",
+          "text": "Añadió avisos de contenido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00353",
+      "type": "mc",
+      "text": "[Tema 4] HORSES (Santa Ragione) fue rechazado por Steam y Epic. ¿Dónde se distribuyó? (selecciona todas)",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00350",
+          "text": "Humble",
+          "correct": true
+        },
+        {
+          "id": "q00348",
+          "text": "GOG",
+          "correct": true
+        },
+        {
+          "id": "q00351",
+          "text": "Nintendo eShop",
+          "correct": false
+        },
+        {
+          "id": "q00352",
+          "text": "PlayStation Store",
+          "correct": false
+        },
+        {
+          "id": "q00349",
+          "text": "itch.io",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00358",
+      "type": "mc",
+      "text": "[Tema 4] El caso HORSES ilustra principalmente...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00354",
+          "text": "Las plataformas como censores de facto",
+          "correct": true
+        },
+        {
+          "id": "q00357",
+          "text": "La culturalización reactiva",
+          "correct": false
+        },
+        {
+          "id": "q00356",
+          "text": "El soft power coreano",
+          "correct": false
+        },
+        {
+          "id": "q00355",
+          "text": "El pánico moral de los años 80",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00363",
+      "type": "mc",
+      "text": "[Tema 4] Relaciona: la idea «Lo queer está en las mecánicas y en las formas de jugar, no solo en los personajes» es de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00361",
+          "text": "Angela Nagle",
+          "correct": false
+        },
+        {
+          "id": "q00360",
+          "text": "Adrienne Shaw",
+          "correct": false
+        },
+        {
+          "id": "q00362",
+          "text": "Stuart Hall",
+          "correct": false
+        },
+        {
+          "id": "q00359",
+          "text": "Bonnie Ruberg",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00364",
+      "type": "tf",
+      "text": "[Tema 4] Según la presentación, el creador, el productor y el propietario de un juego son la misma figura con los mismos intereses.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q00365",
+      "type": "tf",
+      "text": "[Tema 4] Desde la lógica de Hall, el jugador no es un receptor pasivo, aunque su poder es limitado frente al de quien posee los medios de producción y distribución.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00366",
+      "type": "tf",
+      "text": "[Tema 4] La fase de Barcelona de Pang muestra cómo un lugar real se convierte en icono reducido a pocos rasgos.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00367",
+      "type": "tf",
+      "text": "[Tema 4] Históricamente, al videojuego se le ha concedido la misma legitimidad que a la literatura para tratar cualquier tema.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q00368",
+      "type": "tf",
+      "text": "[Tema 4] David Cage dijo que sus juegos «no tienen significado».",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00369",
+      "type": "tf",
+      "text": "[Tema 4] La directora de Boyfriend Dungeon defendió que avisar no limita la obra, solo informa al jugador.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00370",
+      "type": "tf",
+      "text": "[Tema 4] La respuesta habitual de los estudios culturales es que la ficción es un espacio seguro para explorar lo oscuro, lo que no impide informar al jugador.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00371",
+      "type": "tf",
+      "text": "[Tema 4] Valve confirmó que las compañías de tarjetas de crédito la presionaron para retirar ciertos juegos para adultos de Steam.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00372",
+      "type": "tf",
+      "text": "[Tema 4] Una novela visual japonesa BL anunció que no llegaría a Steam por «no cumplir los criterios de la plataforma».",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00373",
+      "type": "tf",
+      "text": "[Tema 4] El Diversity Space Method utiliza un gráfico radial con cinco ejes.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q00374",
+      "type": "tf",
+      "text": "[Tema 4] «Video Games Have Always Been Queer» y «The Queer Games Avant-Garde» son ambos de Bonnie Ruberg.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00375",
+      "type": "tf",
+      "text": "[Tema 4] La ecocrítica tiene que ser necesariamente ecologista.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q00376",
+      "type": "tf",
+      "text": "[Tema 4] Un artículo de la presentación trata por qué los videojuegos siguen representando mal a los maoríes.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00381",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué imagen abre la presentación del tema 5 y resume el tema entero?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00379",
+          "text": "El modo Kurosawa de Ghost of Tsushima",
+          "correct": false
+        },
+        {
+          "id": "q00378",
+          "text": "El Kirby enfadado de Kirby Air Ride",
+          "correct": false
+        },
+        {
+          "id": "q00380",
+          "text": "La plaza de Tiananmén en Call of Duty",
+          "correct": false
+        },
+        {
+          "id": "q00377",
+          "text": "El traje de Edea en Bravely Default, cubierto en la versión occidental",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00388",
+      "type": "mc",
+      "text": "[Tema 5] Selecciona las cuatro esferas para analizar las diferencias regionales.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00383",
+          "text": "Legal",
+          "correct": true
+        },
+        {
+          "id": "q00384",
+          "text": "Tecnológica",
+          "correct": true
+        },
+        {
+          "id": "q00387",
+          "text": "Deportiva",
+          "correct": false
+        },
+        {
+          "id": "q00385",
+          "text": "Económica",
+          "correct": true
+        },
+        {
+          "id": "q00386",
+          "text": "Religiosa",
+          "correct": false
+        },
+        {
+          "id": "q00382",
+          "text": "Cultural",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00393",
+      "type": "mc",
+      "text": "[Tema 5] NTSC frente a PAL y el bloqueo regional (region lock) pertenecen a la esfera...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00392",
+          "text": "Económica",
+          "correct": false
+        },
+        {
+          "id": "q00391",
+          "text": "Legal",
+          "correct": false
+        },
+        {
+          "id": "q00389",
+          "text": "Tecnológica",
+          "correct": true
+        },
+        {
+          "id": "q00390",
+          "text": "Cultural",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00398",
+      "type": "mc",
+      "text": "[Tema 5] Los precios regionales en Steam y el dominio del free-to-play móvil en Asia pertenecen a la esfera...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00396",
+          "text": "Cultural",
+          "correct": false
+        },
+        {
+          "id": "q00397",
+          "text": "Legal",
+          "correct": false
+        },
+        {
+          "id": "q00394",
+          "text": "Económica",
+          "correct": true
+        },
+        {
+          "id": "q00395",
+          "text": "Tecnológica",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00403",
+      "type": "mc",
+      "text": "[Tema 5] PEGI, ESRB, CERO y la aprobación previa en China pertenecen a la esfera...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00400",
+          "text": "Cultural",
+          "correct": false
+        },
+        {
+          "id": "q00401",
+          "text": "Económica",
+          "correct": false
+        },
+        {
+          "id": "q00402",
+          "text": "Tecnológica",
+          "correct": false
+        },
+        {
+          "id": "q00399",
+          "text": "Legal",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00408",
+      "type": "mc",
+      "text": "[Tema 5] ¿De quién toma el profesor el concepto de «comunidades interpretativas y culturas de circulación»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00404",
+          "text": "Pelletier-Gagnon (2011), apoyado en Lee y LiPuma",
+          "correct": true
+        },
+        {
+          "id": "q00407",
+          "text": "Brownlie (2007)",
+          "correct": false
+        },
+        {
+          "id": "q00405",
+          "text": "Koichi Iwabuchi",
+          "correct": false
+        },
+        {
+          "id": "q00406",
+          "text": "Kate Edwards",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00413",
+      "type": "mc",
+      "text": "[Tema 5] ¿Cuál de estos NO se cita como ejemplo de comunidad interpretativa del videojuego?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00409",
+          "text": "Los organismos de clasificación por edades",
+          "correct": true
+        },
+        {
+          "id": "q00412",
+          "text": "Webs de fans y blogs",
+          "correct": false
+        },
+        {
+          "id": "q00411",
+          "text": "Revistas especializadas",
+          "correct": false
+        },
+        {
+          "id": "q00410",
+          "text": "Convenciones como E3, GDC o PAX",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00418",
+      "type": "mc",
+      "text": "[Tema 5] ¿Por qué Sega enfocó Super Monkey Ball Banana Rumble al público norteamericano?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00414",
+          "text": "Porque es allí donde más vende",
+          "correct": true
+        },
+        {
+          "id": "q00417",
+          "text": "Porque en Japón fue prohibido",
+          "correct": false
+        },
+        {
+          "id": "q00415",
+          "text": "Por exigencias de la ESRB",
+          "correct": false
+        },
+        {
+          "id": "q00416",
+          "text": "Por presión de Tencent",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00423",
+      "type": "mc",
+      "text": "[Tema 5] Los desarrolladores del DLC de Dragon's Dogma 2 recibieron de jugadores occidentales y japoneses comentarios...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00422",
+          "text": "Sobre censura",
+          "correct": false
+        },
+        {
+          "id": "q00420",
+          "text": "Idénticos",
+          "correct": false
+        },
+        {
+          "id": "q00419",
+          "text": "«Diametralmente opuestos»",
+          "correct": true
+        },
+        {
+          "id": "q00421",
+          "text": "Exclusivamente positivos",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00428",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué defiende Masahiro Sakurai?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00425",
+          "text": "Que los juegos japoneses se occidentalicen",
+          "correct": false
+        },
+        {
+          "id": "q00427",
+          "text": "Que los e-sports sean olímpicos",
+          "correct": false
+        },
+        {
+          "id": "q00424",
+          "text": "Que los estudios japoneses se centren en su público nacional en lugar de adivinar el gusto occidental",
+          "correct": true
+        },
+        {
+          "id": "q00426",
+          "text": "Que se elimine CERO",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00433",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué corriente, de Bjarke Liboriussen y Paul Martin, propone estudiar culturas de juego regionales más allá de Norteamérica y Japón?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00430",
+          "text": "Queer Game Studies",
+          "correct": false
+        },
+        {
+          "id": "q00431",
+          "text": "Estudios culturales de Birmingham",
+          "correct": false
+        },
+        {
+          "id": "q00429",
+          "text": "Regional Game Studies",
+          "correct": true
+        },
+        {
+          "id": "q00432",
+          "text": "Ecocrítica",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00438",
+      "type": "mc",
+      "text": "[Tema 5] ¿Quién es el autor/editor de «Video Games Around the World»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00435",
+          "text": "Oliver Pérez Latorre",
+          "correct": false
+        },
+        {
+          "id": "q00437",
+          "text": "Stanisław Krawczyk",
+          "correct": false
+        },
+        {
+          "id": "q00436",
+          "text": "Tomasz Majkowski",
+          "correct": false
+        },
+        {
+          "id": "q00434",
+          "text": "Mark J. P. Wolf",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00443",
+      "type": "mc",
+      "text": "[Tema 5] ¿Quién trabaja sobre cómo detectar la «nacionalidad» de un juego?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00441",
+          "text": "Joseph Nye",
+          "correct": false
+        },
+        {
+          "id": "q00442",
+          "text": "Kate Edwards",
+          "correct": false
+        },
+        {
+          "id": "q00439",
+          "text": "Tomasz Majkowski",
+          "correct": true
+        },
+        {
+          "id": "q00440",
+          "text": "Stanisław Krawczyk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00448",
+      "type": "mc",
+      "text": "[Tema 5] Ghost of Tsushima, hecho por un estudio estadounidense con temática japonesa, ilustra el problema del criterio de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00444",
+          "text": "Contenido",
+          "correct": true
+        },
+        {
+          "id": "q00447",
+          "text": "Mercado",
+          "correct": false
+        },
+        {
+          "id": "q00445",
+          "text": "Producción",
+          "correct": false
+        },
+        {
+          "id": "q00446",
+          "text": "Propiedad",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00453",
+      "type": "mc",
+      "text": "[Tema 5] «Un estudio europeo puede pertenecer a Tencent o a un fondo saudí» es el problema del criterio de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00450",
+          "text": "Producción",
+          "correct": false
+        },
+        {
+          "id": "q00452",
+          "text": "Mercado",
+          "correct": false
+        },
+        {
+          "id": "q00449",
+          "text": "Propiedad",
+          "correct": true
+        },
+        {
+          "id": "q00451",
+          "text": "Contenido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00458",
+      "type": "mc",
+      "text": "[Tema 5] «Muchos juegos se diseñan para un mercado global y borran sus marcas culturales» es el problema del criterio de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00454",
+          "text": "Mercado",
+          "correct": true
+        },
+        {
+          "id": "q00456",
+          "text": "Propiedad",
+          "correct": false
+        },
+        {
+          "id": "q00457",
+          "text": "Contenido",
+          "correct": false
+        },
+        {
+          "id": "q00455",
+          "text": "Producción",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00463",
+      "type": "mc",
+      "text": "[Tema 5] ¿En qué libro desarrolla Koichi Iwabuchi sus conceptos sobre la exportación cultural japonesa?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00460",
+          "text": "Paradoxical Japaneseness",
+          "correct": false
+        },
+        {
+          "id": "q00461",
+          "text": "Video Games Around the World",
+          "correct": false
+        },
+        {
+          "id": "q00459",
+          "text": "Recentering Globalization",
+          "correct": true
+        },
+        {
+          "id": "q00462",
+          "text": "The Ten-Cent Plague",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00468",
+      "type": "mc",
+      "text": "[Tema 5] El «olor cultural» (cultural odour) es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00465",
+          "text": "La estrategia de ocultar el origen de un producto",
+          "correct": false
+        },
+        {
+          "id": "q00464",
+          "text": "La medida en que un producto «huele» a su país de origen y lleva asociadas imágenes positivas de él",
+          "correct": true
+        },
+        {
+          "id": "q00466",
+          "text": "La absorción de elementos extranjeros",
+          "correct": false
+        },
+        {
+          "id": "q00467",
+          "text": "Un tipo de censura positiva",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00473",
+      "type": "mc",
+      "text": "[Tema 5] «Mukokuseki» significa...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00469",
+          "text": "«Sin nacionalidad»: productos culturalmente «inodoros»",
+          "correct": true
+        },
+        {
+          "id": "q00470",
+          "text": "«Japonizar» elementos extranjeros",
+          "correct": false
+        },
+        {
+          "id": "q00472",
+          "text": "Censura estatal japonesa",
+          "correct": false
+        },
+        {
+          "id": "q00471",
+          "text": "Exhibir la identidad japonesa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00478",
+      "type": "mc",
+      "text": "[Tema 5] Mario es un ejemplo clásico de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00474",
+          "text": "Mukokuseki",
+          "correct": true
+        },
+        {
+          "id": "q00475",
+          "text": "Olor cultural",
+          "correct": false
+        },
+        {
+          "id": "q00476",
+          "text": "Actuación cultural",
+          "correct": false
+        },
+        {
+          "id": "q00477",
+          "text": "Censura positiva",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00483",
+      "type": "mc",
+      "text": "[Tema 5] «Japonizar» (to Japanise) se refiere a...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00479",
+          "text": "Cómo Japón absorbe y transforma elementos extranjeros, haciéndolos propios",
+          "correct": true
+        },
+        {
+          "id": "q00482",
+          "text": "Aplicar la censura de CERO",
+          "correct": false
+        },
+        {
+          "id": "q00480",
+          "text": "Traducir un juego al japonés",
+          "correct": false
+        },
+        {
+          "id": "q00481",
+          "text": "Exportar productos sin marcas culturales",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00488",
+      "type": "mc",
+      "text": "[Tema 5] Exhibir la identidad japonesa como reclamo se denomina...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00487",
+          "text": "Culturalización reactiva",
+          "correct": false
+        },
+        {
+          "id": "q00485",
+          "text": "Ocultación cultural (cultural concealment)",
+          "correct": false
+        },
+        {
+          "id": "q00484",
+          "text": "Actuación cultural (cultural performance)",
+          "correct": true
+        },
+        {
+          "id": "q00486",
+          "text": "Mukokuseki",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00493",
+      "type": "mc",
+      "text": "[Tema 5] El «modo Kurosawa» de Ghost of Tsushima (Sucker Punch) ilustra...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00490",
+          "text": "La ocultación cultural",
+          "correct": false
+        },
+        {
+          "id": "q00492",
+          "text": "La censura de CERO",
+          "correct": false
+        },
+        {
+          "id": "q00489",
+          "text": "La japonesidad paradójica: a veces es Occidente quien produce la imagen más «japonesa» de Japón",
+          "correct": true
+        },
+        {
+          "id": "q00491",
+          "text": "El soft power chino",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00498",
+      "type": "mc",
+      "text": "[Tema 5] ¿Quién acuñó el concepto de soft power (poder blando)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00496",
+          "text": "Stanley Cohen",
+          "correct": false
+        },
+        {
+          "id": "q00494",
+          "text": "Joseph Nye",
+          "correct": true
+        },
+        {
+          "id": "q00497",
+          "text": "Brownlie",
+          "correct": false
+        },
+        {
+          "id": "q00495",
+          "text": "Koichi Iwabuchi",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00503",
+      "type": "mc",
+      "text": "[Tema 5] ¿Cómo se llama la política oficial japonesa para promover su cultura popular en el exterior?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00499",
+          "text": "Cool Japan Strategy",
+          "correct": true
+        },
+        {
+          "id": "q00501",
+          "text": "Soft Japan Initiative",
+          "correct": false
+        },
+        {
+          "id": "q00502",
+          "text": "Cultural Odour Plan",
+          "correct": false
+        },
+        {
+          "id": "q00500",
+          "text": "Japan First",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00508",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué juego cita el New York Times como ejemplo de los «K-games»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00505",
+          "text": "Black Myth: Wukong",
+          "correct": false
+        },
+        {
+          "id": "q00507",
+          "text": "Silent Hill f",
+          "correct": false
+        },
+        {
+          "id": "q00506",
+          "text": "Stellar Blade",
+          "correct": false
+        },
+        {
+          "id": "q00504",
+          "text": "Crimson Desert",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00513",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué juego se analiza en un informe como expansión del soft power chino?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00512",
+          "text": "Genshin Impact",
+          "correct": false
+        },
+        {
+          "id": "q00509",
+          "text": "Black Myth: Wukong",
+          "correct": true
+        },
+        {
+          "id": "q00510",
+          "text": "Devotion",
+          "correct": false
+        },
+        {
+          "id": "q00511",
+          "text": "Crimson Desert",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00518",
+      "type": "mc",
+      "text": "[Tema 5] Según el productor de la saga Tales of, ¿qué porcentaje de sus jugadores son de fuera de Japón?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00517",
+          "text": "Menos del 30 %",
+          "correct": false
+        },
+        {
+          "id": "q00516",
+          "text": "Exactamente el 50 %",
+          "correct": false
+        },
+        {
+          "id": "q00515",
+          "text": "Alrededor del 19 %",
+          "correct": false
+        },
+        {
+          "id": "q00514",
+          "text": "Más del 70 %",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00523",
+      "type": "mc",
+      "text": "[Tema 5] ¿Cuánto anunció invertir Arabia Saudí para convertirse en un centro mundial del videojuego?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00520",
+          "text": "55.000 millones de dólares",
+          "correct": false
+        },
+        {
+          "id": "q00519",
+          "text": "38.000 millones de dólares",
+          "correct": true
+        },
+        {
+          "id": "q00522",
+          "text": "70.000 millones de dólares",
+          "correct": false
+        },
+        {
+          "id": "q00521",
+          "text": "3.800 millones de dólares",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00528",
+      "type": "mc",
+      "text": "[Tema 5] ¿Por cuánto se compró EA, en una operación liderada por un consorcio con capital saudí?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00524",
+          "text": "55.000 millones de dólares",
+          "correct": true
+        },
+        {
+          "id": "q00525",
+          "text": "38.000 millones de dólares",
+          "correct": false
+        },
+        {
+          "id": "q00526",
+          "text": "10.000 millones de dólares",
+          "correct": false
+        },
+        {
+          "id": "q00527",
+          "text": "69.000 millones de dólares",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00533",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué torneo de lucha fue comprado por capital saudí?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00531",
+          "text": "Olympic Esports Series",
+          "correct": false
+        },
+        {
+          "id": "q00530",
+          "text": "Intel World Open",
+          "correct": false
+        },
+        {
+          "id": "q00529",
+          "text": "EVO",
+          "correct": true
+        },
+        {
+          "id": "q00532",
+          "text": "PAX",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00538",
+      "type": "mc",
+      "text": "[Tema 5] ¿En cuál de estas empresas NO se menciona una participación de Tencent?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00537",
+          "text": "Supercell",
+          "correct": false
+        },
+        {
+          "id": "q00534",
+          "text": "Nintendo",
+          "correct": true
+        },
+        {
+          "id": "q00536",
+          "text": "Epic Games",
+          "correct": false
+        },
+        {
+          "id": "q00535",
+          "text": "Riot Games",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00543",
+      "type": "mc",
+      "text": "[Tema 5] ¿En qué país fue bloqueado temporalmente Steam en 2024?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00542",
+          "text": "Alemania",
+          "correct": false
+        },
+        {
+          "id": "q00541",
+          "text": "Turquía",
+          "correct": false
+        },
+        {
+          "id": "q00540",
+          "text": "China",
+          "correct": false
+        },
+        {
+          "id": "q00539",
+          "text": "Vietnam",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00548",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué lanzó Steam en 2025 porque, según Valve, los clientes de distintas regiones pueden tener experiencias muy diferentes?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00544",
+          "text": "Puntuaciones de reseñas específicas por idioma",
+          "correct": true
+        },
+        {
+          "id": "q00546",
+          "text": "Verificación de edad",
+          "correct": false
+        },
+        {
+          "id": "q00547",
+          "text": "Etiquetas de contenido",
+          "correct": false
+        },
+        {
+          "id": "q00545",
+          "text": "Precios regionales",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00553",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué ocurrió en la tienda alemana de Steam por una nueva normativa?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00551",
+          "text": "Se eliminó todo el contenido NSFW",
+          "correct": false
+        },
+        {
+          "id": "q00552",
+          "text": "Se exigió verificación con tarjeta",
+          "correct": false
+        },
+        {
+          "id": "q00549",
+          "text": "Los juegos sin clasificación por edades pasaron a estar ocultos o no disponibles",
+          "correct": true
+        },
+        {
+          "id": "q00550",
+          "text": "Se prohibieron las loot boxes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00558",
+      "type": "mc",
+      "text": "[Tema 5] Según Brownlie (2007), la censura pública es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00554",
+          "text": "La impuesta por autoridades públicas en virtud de leyes explícitas",
+          "correct": true
+        },
+        {
+          "id": "q00556",
+          "text": "La autorregulación de la industria",
+          "correct": false
+        },
+        {
+          "id": "q00557",
+          "text": "La impuesta por los procesadores de pago",
+          "correct": false
+        },
+        {
+          "id": "q00555",
+          "text": "La que ejercen las plataformas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00563",
+      "type": "mc",
+      "text": "[Tema 5] ESRB, PEGI y CERO son ejemplos de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00559",
+          "text": "Autorregulación interna",
+          "correct": true
+        },
+        {
+          "id": "q00560",
+          "text": "Regulación externa",
+          "correct": false
+        },
+        {
+          "id": "q00561",
+          "text": "Censura pública estatal",
+          "correct": false
+        },
+        {
+          "id": "q00562",
+          "text": "Censura privada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00568",
+      "type": "mc",
+      "text": "[Tema 5] La censura estatal china o la clasificación obligatoria en Alemania o Australia son ejemplos de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00567",
+          "text": "Censura privada",
+          "correct": false
+        },
+        {
+          "id": "q00564",
+          "text": "Regulación externa",
+          "correct": true
+        },
+        {
+          "id": "q00566",
+          "text": "Culturalización proactiva",
+          "correct": false
+        },
+        {
+          "id": "q00565",
+          "text": "Autorregulación interna",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00573",
+      "type": "mc",
+      "text": "[Tema 5] ¿Por qué suele nacer la autorregulación de una industria?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00572",
+          "text": "Para entrar en el mercado chino",
+          "correct": false
+        },
+        {
+          "id": "q00569",
+          "text": "Para evitar una regulación estatal más dura",
+          "correct": true
+        },
+        {
+          "id": "q00571",
+          "text": "Por exigencia de los jugadores",
+          "correct": false
+        },
+        {
+          "id": "q00570",
+          "text": "Para aumentar los precios",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00578",
+      "type": "mc",
+      "text": "[Tema 5] Relaciona: el Código Hays rigió en el cine de Hollywood entre...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00574",
+          "text": "1934 y 1968",
+          "correct": true
+        },
+        {
+          "id": "q00576",
+          "text": "1964 y 2002",
+          "correct": false
+        },
+        {
+          "id": "q00575",
+          "text": "1954 y 1985",
+          "correct": false
+        },
+        {
+          "id": "q00577",
+          "text": "1920 y 1950",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00583",
+      "type": "mc",
+      "text": "[Tema 5] ¿En qué año se creó la Comics Code Authority?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00579",
+          "text": "1954",
+          "correct": true
+        },
+        {
+          "id": "q00580",
+          "text": "1934",
+          "correct": false
+        },
+        {
+          "id": "q00581",
+          "text": "1985",
+          "correct": false
+        },
+        {
+          "id": "q00582",
+          "text": "1994",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00588",
+      "type": "mc",
+      "text": "[Tema 5] La etiqueta Parental Advisory de la RIAA existe desde...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00587",
+          "text": "1994",
+          "correct": false
+        },
+        {
+          "id": "q00586",
+          "text": "1968",
+          "correct": false
+        },
+        {
+          "id": "q00585",
+          "text": "1954",
+          "correct": false
+        },
+        {
+          "id": "q00584",
+          "text": "1985",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00593",
+      "type": "mc",
+      "text": "[Tema 5] Un pánico moral es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00592",
+          "text": "Una campaña publicitaria basada en el miedo",
+          "correct": false
+        },
+        {
+          "id": "q00590",
+          "text": "Una ley que prohíbe contenido violento",
+          "correct": false
+        },
+        {
+          "id": "q00591",
+          "text": "El miedo de los desarrolladores a la censura",
+          "correct": false
+        },
+        {
+          "id": "q00589",
+          "text": "Una reacción social desproporcionada que señala un medio o práctica nueva como amenaza para los valores o los jóvenes",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00598",
+      "type": "mc",
+      "text": "[Tema 5] ¿Cuál de estos NO se cita como ejemplo histórico de pánico moral?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00594",
+          "text": "La prohibición del kompu gacha",
+          "correct": true
+        },
+        {
+          "id": "q00595",
+          "text": "El pánico satánico contra Dungeons and Dragons",
+          "correct": false
+        },
+        {
+          "id": "q00597",
+          "text": "El pánico contra los cómics de los años 50",
+          "correct": false
+        },
+        {
+          "id": "q00596",
+          "text": "La campaña contra los video nasties",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00603",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué libro de David Hajdu narra el pánico contra los cómics?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00602",
+          "text": "Watch Me Play",
+          "correct": false
+        },
+        {
+          "id": "q00600",
+          "text": "Kill All Normies",
+          "correct": false
+        },
+        {
+          "id": "q00601",
+          "text": "Recentering Globalization",
+          "correct": false
+        },
+        {
+          "id": "q00599",
+          "text": "The Ten-Cent Plague",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00608",
+      "type": "mc",
+      "text": "[Tema 5] Las audiencias del Congreso de EE. UU. de 1993 sobre Mortal Kombat y Night Trap llevaron a crear...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00605",
+          "text": "PEGI en 2003",
+          "correct": false
+        },
+        {
+          "id": "q00606",
+          "text": "La USK en 1994",
+          "correct": false
+        },
+        {
+          "id": "q00604",
+          "text": "La ESRB en 1994",
+          "correct": true
+        },
+        {
+          "id": "q00607",
+          "text": "CERO en 2002",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00613",
+      "type": "mc",
+      "text": "[Tema 5] ¿Quién creó la ESRB?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00609",
+          "text": "La Entertainment Software Association",
+          "correct": true
+        },
+        {
+          "id": "q00612",
+          "text": "Nintendo of America",
+          "correct": false
+        },
+        {
+          "id": "q00611",
+          "text": "El Congreso de EE. UU.",
+          "correct": false
+        },
+        {
+          "id": "q00610",
+          "text": "La Interactive Software Federation of Europe",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00618",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué categoría ESRB equivale en la práctica a la exclusión comercial?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00614",
+          "text": "AO (solo adultos)",
+          "correct": true
+        },
+        {
+          "id": "q00615",
+          "text": "M (17+)",
+          "correct": false
+        },
+        {
+          "id": "q00616",
+          "text": "T",
+          "correct": false
+        },
+        {
+          "id": "q00617",
+          "text": "EC",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00623",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué categorías tiene PEGI?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00621",
+          "text": "A, B, C, D, Z",
+          "correct": false
+        },
+        {
+          "id": "q00620",
+          "text": "0, 6, 12, 16, 18",
+          "correct": false
+        },
+        {
+          "id": "q00622",
+          "text": "8+, 12+, 16+",
+          "correct": false
+        },
+        {
+          "id": "q00619",
+          "text": "3, 7, 12, 16, 18",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00628",
+      "type": "mc",
+      "text": "[Tema 5] PEGI fue creado en 2003 por...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00627",
+          "text": "El Parlamento Europeo",
+          "correct": false
+        },
+        {
+          "id": "q00626",
+          "text": "La Entertainment Software Association",
+          "correct": false
+        },
+        {
+          "id": "q00624",
+          "text": "La Interactive Software Federation of Europe",
+          "correct": true
+        },
+        {
+          "id": "q00625",
+          "text": "La Comisión Europea",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00633",
+      "type": "mc",
+      "text": "[Tema 5] Según la presentación, ¿qué categorías PEGI son las más frecuentes?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00632",
+          "text": "PEGI 12 y 18",
+          "correct": false
+        },
+        {
+          "id": "q00630",
+          "text": "PEGI 16 y 18",
+          "correct": false
+        },
+        {
+          "id": "q00629",
+          "text": "PEGI 3 y 12",
+          "correct": true
+        },
+        {
+          "id": "q00631",
+          "text": "PEGI 7 y 16",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00638",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué sistema de clasificación tiene en cuenta las cajas de botín desde 2023 y tiene respaldo legal?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00636",
+          "text": "ESRB",
+          "correct": false
+        },
+        {
+          "id": "q00634",
+          "text": "USK (Alemania)",
+          "correct": true
+        },
+        {
+          "id": "q00637",
+          "text": "IMDA",
+          "correct": false
+        },
+        {
+          "id": "q00635",
+          "text": "PEGI",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00643",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué categorías tiene la USK?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00641",
+          "text": "A, B, C, D, Z",
+          "correct": false
+        },
+        {
+          "id": "q00640",
+          "text": "3, 7, 12, 16, 18",
+          "correct": false
+        },
+        {
+          "id": "q00639",
+          "text": "0, 6, 12, 16, 18",
+          "correct": true
+        },
+        {
+          "id": "q00642",
+          "text": "Advisory 16 y M18",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00648",
+      "type": "mc",
+      "text": "[Tema 5] En CERO, ¿cuál es la única categoría con restricción de venta efectiva?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00647",
+          "text": "A",
+          "correct": false
+        },
+        {
+          "id": "q00644",
+          "text": "Z (18+)",
+          "correct": true
+        },
+        {
+          "id": "q00645",
+          "text": "D (17+)",
+          "correct": false
+        },
+        {
+          "id": "q00646",
+          "text": "C (15+)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00653",
+      "type": "mc",
+      "text": "[Tema 5] ¿A qué edad corresponde la categoría CERO D?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00651",
+          "text": "15+",
+          "correct": false
+        },
+        {
+          "id": "q00649",
+          "text": "17+",
+          "correct": true
+        },
+        {
+          "id": "q00650",
+          "text": "12+",
+          "correct": false
+        },
+        {
+          "id": "q00652",
+          "text": "18+",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00658",
+      "type": "mc",
+      "text": "[Tema 5] EOCS / Sofurin opera bajo el artículo 175 del Código Penal japonés, lo que explica...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00657",
+          "text": "El rechazo de Dead Space",
+          "correct": false
+        },
+        {
+          "id": "q00654",
+          "text": "La pixelación obligatoria de genitales",
+          "correct": true
+        },
+        {
+          "id": "q00655",
+          "text": "La prohibición del kompu gacha",
+          "correct": false
+        },
+        {
+          "id": "q00656",
+          "text": "La clasificación Z",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00663",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué organismo de clasificación da gran peso a la armonía racial y religiosa y al interés nacional?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00661",
+          "text": "USK (Alemania)",
+          "correct": false
+        },
+        {
+          "id": "q00659",
+          "text": "IMDA (Singapur)",
+          "correct": true
+        },
+        {
+          "id": "q00662",
+          "text": "IARC",
+          "correct": false
+        },
+        {
+          "id": "q00660",
+          "text": "CERO (Japón)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00668",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué hace la IARC?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00666",
+          "text": "Aprueba juegos en China",
+          "correct": false
+        },
+        {
+          "id": "q00667",
+          "text": "Regula las apuestas en Singapur",
+          "correct": false
+        },
+        {
+          "id": "q00664",
+          "text": "Genera la calificación local de cada país a partir de un único cuestionario, para tiendas digitales",
+          "correct": true
+        },
+        {
+          "id": "q00665",
+          "text": "Clasifica solo juegos para PC en Japón",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00673",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué categorías tiene CADPA (China)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00671",
+          "text": "A, B, C, D, Z",
+          "correct": false
+        },
+        {
+          "id": "q00670",
+          "text": "3, 7, 12, 16, 18",
+          "correct": false
+        },
+        {
+          "id": "q00669",
+          "text": "8+, 12+, 16+",
+          "correct": true
+        },
+        {
+          "id": "q00672",
+          "text": "0, 6, 12, 16, 18",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00678",
+      "type": "mc",
+      "text": "[Tema 5] ¿Por qué The Callisto Protocol no salió en Japón?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00677",
+          "text": "Por un conflicto con Tencent",
+          "correct": false
+        },
+        {
+          "id": "q00675",
+          "text": "Porque fue prohibido por el gobierno",
+          "correct": false
+        },
+        {
+          "id": "q00676",
+          "text": "Por contenido religioso",
+          "correct": false
+        },
+        {
+          "id": "q00674",
+          "text": "Porque su desarrolladora no quiso hacer los cortes de violencia exigidos por CERO",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00683",
+      "type": "mc",
+      "text": "[Tema 5] ¿Quién criticó que las normas de CERO «las hacen personas que no juegan»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00682",
+          "text": "Hideo Kojima",
+          "correct": false
+        },
+        {
+          "id": "q00680",
+          "text": "Yoko Taro",
+          "correct": false
+        },
+        {
+          "id": "q00679",
+          "text": "Shinji Mikami",
+          "correct": true
+        },
+        {
+          "id": "q00681",
+          "text": "Masahiro Sakurai",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00688",
+      "type": "mc",
+      "text": "[Tema 5] ¿De qué se quejó el responsable de EA Japón?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00687",
+          "text": "De la clasificación PEGI 18 de Balatro",
+          "correct": false
+        },
+        {
+          "id": "q00685",
+          "text": "De que Battlefield fuera prohibido en China",
+          "correct": false
+        },
+        {
+          "id": "q00684",
+          "text": "De que Stellar Blade obtuviera una CERO D mientras el remake de Dead Space fue rechazado",
+          "correct": true
+        },
+        {
+          "id": "q00686",
+          "text": "Del precio regional de Steam",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00693",
+      "type": "mc",
+      "text": "[Tema 5] ¿Cuál es el modelo de regulación de China?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00692",
+          "text": "Ninguna regulación específica",
+          "correct": false
+        },
+        {
+          "id": "q00691",
+          "text": "Clasificación voluntaria IARC",
+          "correct": false
+        },
+        {
+          "id": "q00689",
+          "text": "Aprobación estatal previa: cada juego necesita una licencia para publicarse",
+          "correct": true
+        },
+        {
+          "id": "q00690",
+          "text": "Autorregulación de la industria",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00698",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué documento de 2009 repartía las competencias sobre animación, juegos online y mercado cultural en China?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00694",
+          "text": "Las Explicaciones sobre las Tres Determinaciones",
+          "correct": true
+        },
+        {
+          "id": "q00696",
+          "text": "La Online Safety Act",
+          "correct": false
+        },
+        {
+          "id": "q00697",
+          "text": "La Carta Europea del Deporte",
+          "correct": false
+        },
+        {
+          "id": "q00695",
+          "text": "La Cool Japan Strategy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00703",
+      "type": "mc",
+      "text": "[Tema 5] La censura positiva consiste en...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00701",
+          "text": "Permitir todo el contenido legal",
+          "correct": false
+        },
+        {
+          "id": "q00700",
+          "text": "Prohibir contenidos que dañan la unidad nacional",
+          "correct": false
+        },
+        {
+          "id": "q00702",
+          "text": "Que los jugadores voten qué se publica",
+          "correct": false
+        },
+        {
+          "id": "q00699",
+          "text": "Promover expresamente contenidos (valores socialistas, cultura tradicional, ciencia, educación moral)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00709",
+      "type": "mc",
+      "text": "[Tema 5] Según el reportaje de The Guardian «No cults, no politics, no ghouls», ¿qué consecuencias prácticas tiene la censura china? (selecciona todas)",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00708",
+          "text": "Obligación de incluir loot boxes",
+          "correct": false
+        },
+        {
+          "id": "q00705",
+          "text": "Sangre que cambia de color",
+          "correct": true
+        },
+        {
+          "id": "q00704",
+          "text": "Esqueletos que deben cubrirse de carne",
+          "correct": true
+        },
+        {
+          "id": "q00706",
+          "text": "Ausencia de referencias políticas o sobrenaturales",
+          "correct": true
+        },
+        {
+          "id": "q00707",
+          "text": "Pixelación de genitales",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00714",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué ordenaron las autoridades chinas en 2021 a Tencent y NetEase?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00711",
+          "text": "Retirar todas las loot boxes",
+          "correct": false
+        },
+        {
+          "id": "q00712",
+          "text": "Cerrar sus servidores en Hong Kong",
+          "correct": false
+        },
+        {
+          "id": "q00710",
+          "text": "Eliminar la imagen masculina «afeminada» de sus juegos",
+          "correct": true
+        },
+        {
+          "id": "q00713",
+          "text": "Eliminar el término waifu",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00719",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué eliminó Activision del tráiler mundial de Call of Duty: Black Ops Cold War (2020)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00717",
+          "text": "Una bandera de Hong Kong",
+          "correct": false
+        },
+        {
+          "id": "q00718",
+          "text": "Escenas de Atatürk",
+          "correct": false
+        },
+        {
+          "id": "q00716",
+          "text": "Referencias a Winnie the Pooh",
+          "correct": false
+        },
+        {
+          "id": "q00715",
+          "text": "Imágenes de la plaza de Tiananmén",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00724",
+      "type": "mc",
+      "text": "[Tema 5] Devotion (Red Candle Games, Taiwán, 2019) fue retirado de Steam por...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00722",
+          "text": "Mostrar Tiananmén",
+          "correct": false
+        },
+        {
+          "id": "q00721",
+          "text": "Contenido sexual explícito",
+          "correct": false
+        },
+        {
+          "id": "q00720",
+          "text": "Una referencia al meme de Winnie the Pooh asociado a Xi Jinping",
+          "correct": true
+        },
+        {
+          "id": "q00723",
+          "text": "Usar el Corán",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00729",
+      "type": "mc",
+      "text": "[Tema 5] Animal Crossing: New Horizons desapareció de la venta en China porque...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00728",
+          "text": "Mostraba esqueletos",
+          "correct": false
+        },
+        {
+          "id": "q00726",
+          "text": "Contenía loot boxes",
+          "correct": false
+        },
+        {
+          "id": "q00725",
+          "text": "Activistas lo usaron para protestar por Hong Kong",
+          "correct": true
+        },
+        {
+          "id": "q00727",
+          "text": "No pasó la clasificación CADPA",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00734",
+      "type": "mc",
+      "text": "[Tema 5] La lectura del caso Devotion es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00730",
+          "text": "Una comunidad nacional presiona a una plataforma global",
+          "correct": true
+        },
+        {
+          "id": "q00733",
+          "text": "Censura positiva",
+          "correct": false
+        },
+        {
+          "id": "q00731",
+          "text": "Autocensura global para proteger el mercado chino",
+          "correct": false
+        },
+        {
+          "id": "q00732",
+          "text": "Los espacios de juego como espacios de protesta",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00739",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué ley obligó desde 2025 a plataformas como Xbox y Steam a verificar la edad de los usuarios en el Reino Unido?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00736",
+          "text": "Digital Services Act",
+          "correct": false
+        },
+        {
+          "id": "q00737",
+          "text": "Gambling Act",
+          "correct": false
+        },
+        {
+          "id": "q00735",
+          "text": "Online Safety Act",
+          "correct": true
+        },
+        {
+          "id": "q00738",
+          "text": "Video Recordings Act",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00744",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué grupo australiano impulsó la campaña que llevó a Mastercard y Visa a presionar a Steam e itch.io en julio de 2025?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00742",
+          "text": "ESIC",
+          "correct": false
+        },
+        {
+          "id": "q00740",
+          "text": "Collective Shout",
+          "correct": true
+        },
+        {
+          "id": "q00741",
+          "text": "PETA",
+          "correct": false
+        },
+        {
+          "id": "q00743",
+          "text": "IGDA",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00749",
+      "type": "mc",
+      "text": "[Tema 5] El caso de Mastercard/Visa con Steam e itch.io es un ejemplo de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00747",
+          "text": "Autorregulación interna",
+          "correct": false
+        },
+        {
+          "id": "q00745",
+          "text": "Censura privada",
+          "correct": true
+        },
+        {
+          "id": "q00748",
+          "text": "Culturalización proactiva",
+          "correct": false
+        },
+        {
+          "id": "q00746",
+          "text": "Censura pública",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00754",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué hizo itch.io tras la presión de los procesadores de pago?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00750",
+          "text": "Desindexó todo su contenido NSFW mientras revisaba su catálogo",
+          "correct": true
+        },
+        {
+          "id": "q00751",
+          "text": "Cerró su tienda en Australia",
+          "correct": false
+        },
+        {
+          "id": "q00752",
+          "text": "Adoptó la clasificación PEGI",
+          "correct": false
+        },
+        {
+          "id": "q00753",
+          "text": "Prohibió los juegos de terror",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00759",
+      "type": "mc",
+      "text": "[Tema 5] ¿Quién advirtió que si los procesadores de pago deciden sobre contenido legal, ese poder podría usarse para controlar la libertad de expresión?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00756",
+          "text": "Shinji Mikami",
+          "correct": false
+        },
+        {
+          "id": "q00755",
+          "text": "Yoko Taro",
+          "correct": true
+        },
+        {
+          "id": "q00758",
+          "text": "Alex Hutchinson",
+          "correct": false
+        },
+        {
+          "id": "q00757",
+          "text": "Kate Edwards",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00765",
+      "type": "mc",
+      "text": "[Tema 5] Selecciona los cuatro niveles de la localización según la presentación.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00761",
+          "text": "Adaptación",
+          "correct": true
+        },
+        {
+          "id": "q00763",
+          "text": "Cambio de marco regulatorio o legal",
+          "correct": true
+        },
+        {
+          "id": "q00764",
+          "text": "Cambio de motor gráfico",
+          "correct": false
+        },
+        {
+          "id": "q00762",
+          "text": "Cambio de cultura o contexto",
+          "correct": true
+        },
+        {
+          "id": "q00760",
+          "text": "Traducción",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00770",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué cambio sufrió Kirby en la portada occidental de Kirby Air Ride?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00767",
+          "text": "Se le cambió el color",
+          "correct": false
+        },
+        {
+          "id": "q00769",
+          "text": "Se le añadió un arma",
+          "correct": false
+        },
+        {
+          "id": "q00766",
+          "text": "Pasó de sonriente a enfadado, para parecer más «duro» al público estadounidense",
+          "correct": true
+        },
+        {
+          "id": "q00768",
+          "text": "Se eliminó de la portada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00775",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué saga de Sega ejemplifica el paso de adaptar mucho a mantener el contexto japonés?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00772",
+          "text": "Sonic",
+          "correct": false
+        },
+        {
+          "id": "q00773",
+          "text": "Super Monkey Ball",
+          "correct": false
+        },
+        {
+          "id": "q00774",
+          "text": "Persona",
+          "correct": false
+        },
+        {
+          "id": "q00771",
+          "text": "Yakuza / Ryu Ga Gotoku",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00780",
+      "type": "mc",
+      "text": "[Tema 5] ¿Quién propuso el concepto de culturalización?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00779",
+          "text": "Leon Y. Xiao",
+          "correct": false
+        },
+        {
+          "id": "q00777",
+          "text": "Koichi Iwabuchi",
+          "correct": false
+        },
+        {
+          "id": "q00778",
+          "text": "Pelletier-Gagnon",
+          "correct": false
+        },
+        {
+          "id": "q00776",
+          "text": "Kate Edwards",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00785",
+      "type": "mc",
+      "text": "[Tema 5] Según Edwards, hacer el contenido «viable» (evitar elementos disruptivos, p. ej. retirar algo tras una queja) es la...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00784",
+          "text": "Censura positiva",
+          "correct": false
+        },
+        {
+          "id": "q00782",
+          "text": "Culturalización proactiva",
+          "correct": false
+        },
+        {
+          "id": "q00783",
+          "text": "Localización e internacionalización",
+          "correct": false
+        },
+        {
+          "id": "q00781",
+          "text": "Culturalización reactiva",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00790",
+      "type": "mc",
+      "text": "[Tema 5] Según Edwards, hacer el contenido «legible» (traducción y adaptación típica) corresponde a...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00787",
+          "text": "Culturalización reactiva",
+          "correct": false
+        },
+        {
+          "id": "q00786",
+          "text": "Localización e internacionalización",
+          "correct": true
+        },
+        {
+          "id": "q00788",
+          "text": "Culturalización proactiva",
+          "correct": false
+        },
+        {
+          "id": "q00789",
+          "text": "Actuación cultural",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00795",
+      "type": "mc",
+      "text": "[Tema 5] Según Edwards, hacer el contenido «significativo» y relevante localmente desde el diseño es la...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00794",
+          "text": "Ocultación cultural",
+          "correct": false
+        },
+        {
+          "id": "q00792",
+          "text": "Culturalización reactiva",
+          "correct": false
+        },
+        {
+          "id": "q00793",
+          "text": "Localización",
+          "correct": false
+        },
+        {
+          "id": "q00791",
+          "text": "Culturalización proactiva",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00801",
+      "type": "mc",
+      "text": "[Tema 5] Selecciona las cuatro grandes variables culturales de Kate Edwards.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00800",
+          "text": "Precio y poder adquisitivo",
+          "correct": false
+        },
+        {
+          "id": "q00798",
+          "text": "Etnia y fricción cultural",
+          "correct": true
+        },
+        {
+          "id": "q00796",
+          "text": "Historia",
+          "correct": true
+        },
+        {
+          "id": "q00799",
+          "text": "Imaginarios geopolíticos",
+          "correct": true
+        },
+        {
+          "id": "q00797",
+          "text": "Religión y sistemas de creencias",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00806",
+      "type": "mc",
+      "text": "[Tema 5] Mapas, fronteras y territorios en disputa corresponden a la variable de Edwards...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00804",
+          "text": "Etnia y fricción cultural",
+          "correct": false
+        },
+        {
+          "id": "q00805",
+          "text": "Religión",
+          "correct": false
+        },
+        {
+          "id": "q00803",
+          "text": "Historia",
+          "correct": false
+        },
+        {
+          "id": "q00802",
+          "text": "Imaginarios geopolíticos",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00811",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué organización publicó la guía «Best Practices for Game Localization»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00810",
+          "text": "ISFE",
+          "correct": false
+        },
+        {
+          "id": "q00809",
+          "text": "IARC",
+          "correct": false
+        },
+        {
+          "id": "q00807",
+          "text": "IGDA",
+          "correct": true
+        },
+        {
+          "id": "q00808",
+          "text": "ESRB",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00816",
+      "type": "mc",
+      "text": "[Tema 5] ¿Qué empresa explica en su web para inversores que la culturalización forma parte de su estrategia?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00815",
+          "text": "Tencent",
+          "correct": false
+        },
+        {
+          "id": "q00813",
+          "text": "Sega",
+          "correct": false
+        },
+        {
+          "id": "q00814",
+          "text": "Ubisoft",
+          "correct": false
+        },
+        {
+          "id": "q00812",
+          "text": "Capcom",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00821",
+      "type": "mc",
+      "text": "[Tema 5] ¿Cuántas firmas reunió aproximadamente la petición «Free Stellar Blade»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00819",
+          "text": "Más de 500.000",
+          "correct": false
+        },
+        {
+          "id": "q00818",
+          "text": "Unas 5.000",
+          "correct": false
+        },
+        {
+          "id": "q00817",
+          "text": "Casi 50.000",
+          "correct": true
+        },
+        {
+          "id": "q00820",
+          "text": "Unas 19.000",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00826",
+      "type": "mc",
+      "text": "[Tema 5] En el resumen de autores, el pánico moral se asocia a...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00825",
+          "text": "Kate Edwards",
+          "correct": false
+        },
+        {
+          "id": "q00823",
+          "text": "Joseph Nye",
+          "correct": false
+        },
+        {
+          "id": "q00824",
+          "text": "Brownlie",
+          "correct": false
+        },
+        {
+          "id": "q00822",
+          "text": "Stanley Cohen / Hajdu",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00827",
+      "type": "tf",
+      "text": "[Tema 5] Según la presentación, internet borra las fronteras y los espacios online no son regionales.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q00828",
+      "type": "tf",
+      "text": "[Tema 5] La categoría EC de la ESRB ha desaparecido.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00829",
+      "type": "tf",
+      "text": "[Tema 5] CERO puede negarse a calificar un juego, lo que impide su lanzamiento en consola.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00830",
+      "type": "tf",
+      "text": "[Tema 5] La mayoría de jugadores adultos consulta los códigos de clasificación antes de comprar un juego.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q00831",
+      "type": "tf",
+      "text": "[Tema 5] La censura negativa es la que prohíbe; la positiva es la que promueve.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00832",
+      "type": "tf",
+      "text": "[Tema 5] Steam no aprobaba juegos que apoyaban a los manifestantes de Hong Kong.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00833",
+      "type": "tf",
+      "text": "[Tema 5] En China las autoridades han criticado en seminarios términos como «waifu» o el género BL.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00834",
+      "type": "tf",
+      "text": "[Tema 5] La nacionalidad de los dueños de una empresa puede influir en qué contenidos se evitan aunque el estudio esté en otro país.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00835",
+      "type": "tf",
+      "text": "[Tema 5] Los errores de culturalización solo suponen pérdidas de ventas, sin otras consecuencias.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q00836",
+      "type": "tf",
+      "text": "[Tema 5] Yoko Taro cuenta que le pidieron hacer NieR: Automata pensando en Japón.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00837",
+      "type": "tf",
+      "text": "[Tema 5] Silent Hill f confió en que el público global aceptaría una mitología plenamente japonesa.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00838",
+      "type": "tf",
+      "text": "[Tema 5] EA aseguró que la inclusividad de Los Sims seguiría «sin cambios» tras la compra.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q00839",
+      "type": "tf",
+      "text": "[Tema 5] La USK alemana es una creación de 2003, igual que PEGI.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q00845",
+      "type": "mc",
+      "text": "[Tema 6] ¿Cuáles son las tres situaciones límite que estudia el tema 6? (selecciona todas)",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00842",
+          "text": "Los videojuegos se convierten en contenido para ser visto (streaming)",
+          "correct": true
+        },
+        {
+          "id": "q00844",
+          "text": "Los videojuegos se convierten en propaganda estatal",
+          "correct": false
+        },
+        {
+          "id": "q00843",
+          "text": "Los videojuegos se convierten en arte",
+          "correct": false
+        },
+        {
+          "id": "q00840",
+          "text": "El juego de apuestas invade los videojuegos (loot boxes)",
+          "correct": true
+        },
+        {
+          "id": "q00841",
+          "text": "Los videojuegos se convierten en deporte (e-sports)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00850",
+      "type": "mc",
+      "text": "[Tema 6] ¿En qué obra presenta Jesper Juul su modelo clásico del juego?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00849",
+          "text": "Watch Me Play",
+          "correct": false
+        },
+        {
+          "id": "q00848",
+          "text": "Homo Ludens",
+          "correct": false
+        },
+        {
+          "id": "q00846",
+          "text": "Half-Real",
+          "correct": true
+        },
+        {
+          "id": "q00847",
+          "text": "Los juegos y los hombres",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00857",
+      "type": "mc",
+      "text": "[Tema 6] Selecciona los rasgos del modelo clásico del juego de Juul.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00854",
+          "text": "Consecuencias negociables",
+          "correct": true
+        },
+        {
+          "id": "q00852",
+          "text": "Resultado variable y cuantificable",
+          "correct": true
+        },
+        {
+          "id": "q00855",
+          "text": "Habilidad física humana",
+          "correct": false
+        },
+        {
+          "id": "q00856",
+          "text": "Institucionalización",
+          "correct": false
+        },
+        {
+          "id": "q00851",
+          "text": "Reglas fijas",
+          "correct": true
+        },
+        {
+          "id": "q00853",
+          "text": "Esfuerzo del jugador para influir en el resultado",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00862",
+      "type": "mc",
+      "text": "[Tema 6] Según Juul, ¿por qué los juegos de azar puro son casos límite?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00858",
+          "text": "Porque no hay esfuerzo del jugador que influya en el resultado",
+          "correct": true
+        },
+        {
+          "id": "q00860",
+          "text": "Porque no tienen reglas fijas",
+          "correct": false
+        },
+        {
+          "id": "q00861",
+          "text": "Porque no tienen resultado cuantificable",
+          "correct": false
+        },
+        {
+          "id": "q00859",
+          "text": "Porque sus consecuencias no son negociables",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00867",
+      "type": "mc",
+      "text": "[Tema 6] Según Juul, ¿por qué los juegos de apuestas son casos límite?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00863",
+          "text": "Porque sus consecuencias no son negociables: se pierde dinero real",
+          "correct": true
+        },
+        {
+          "id": "q00865",
+          "text": "Porque no hay apego al resultado",
+          "correct": false
+        },
+        {
+          "id": "q00866",
+          "text": "Porque no tienen reglas",
+          "correct": false
+        },
+        {
+          "id": "q00864",
+          "text": "Porque no hay esfuerzo del jugador",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00872",
+      "type": "mc",
+      "text": "[Tema 6] ¿En qué obra clasificó Roger Caillois los juegos en cuatro categorías?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00868",
+          "text": "Los juegos y los hombres",
+          "correct": true
+        },
+        {
+          "id": "q00870",
+          "text": "Homo Ludens",
+          "correct": false
+        },
+        {
+          "id": "q00871",
+          "text": "Buen entretenimiento",
+          "correct": false
+        },
+        {
+          "id": "q00869",
+          "text": "Half-Real",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00877",
+      "type": "mc",
+      "text": "[Tema 6] La categoría «agon» de Caillois conduce al límite de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00873",
+          "text": "Los e-sports (competición profesional)",
+          "correct": true
+        },
+        {
+          "id": "q00875",
+          "text": "El streaming",
+          "correct": false
+        },
+        {
+          "id": "q00874",
+          "text": "El juego de apuestas",
+          "correct": false
+        },
+        {
+          "id": "q00876",
+          "text": "El peligro",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00882",
+      "type": "mc",
+      "text": "[Tema 6] La categoría «alea» de Caillois conduce al límite de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00878",
+          "text": "El juego de apuestas (loot boxes, gacha)",
+          "correct": true
+        },
+        {
+          "id": "q00880",
+          "text": "El streaming",
+          "correct": false
+        },
+        {
+          "id": "q00881",
+          "text": "El peligro",
+          "correct": false
+        },
+        {
+          "id": "q00879",
+          "text": "Los e-sports",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00887",
+      "type": "mc",
+      "text": "[Tema 6] La categoría «mimicry» de Caillois conduce al límite de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00885",
+          "text": "El juego de apuestas",
+          "correct": false
+        },
+        {
+          "id": "q00886",
+          "text": "El peligro",
+          "correct": false
+        },
+        {
+          "id": "q00883",
+          "text": "El entretenimiento y el espectáculo (streaming)",
+          "correct": true
+        },
+        {
+          "id": "q00884",
+          "text": "Los e-sports",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00892",
+      "type": "mc",
+      "text": "[Tema 6] La categoría «ilinx» (vértigo) de Caillois conduce al límite de...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00891",
+          "text": "El juego de apuestas",
+          "correct": false
+        },
+        {
+          "id": "q00890",
+          "text": "Los e-sports",
+          "correct": false
+        },
+        {
+          "id": "q00888",
+          "text": "El peligro",
+          "correct": true
+        },
+        {
+          "id": "q00889",
+          "text": "El streaming",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00897",
+      "type": "mc",
+      "text": "[Tema 6] Según el profesor, en las loot boxes el juego queda reducido a...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00895",
+          "text": "«Solo mimicry»",
+          "correct": false
+        },
+        {
+          "id": "q00893",
+          "text": "«Solo alea»",
+          "correct": true
+        },
+        {
+          "id": "q00894",
+          "text": "«Solo agon»",
+          "correct": false
+        },
+        {
+          "id": "q00896",
+          "text": "«Solo ilinx»",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00903",
+      "type": "mc",
+      "text": "[Tema 6] Selecciona las cuatro vías para obtener una loot box según el esquema de la presentación.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q00901",
+          "text": "Esperando",
+          "correct": true
+        },
+        {
+          "id": "q00900",
+          "text": "Viendo anuncios",
+          "correct": true
+        },
+        {
+          "id": "q00899",
+          "text": "Pagando dinero real",
+          "correct": true
+        },
+        {
+          "id": "q00898",
+          "text": "Jugando",
+          "correct": true
+        },
+        {
+          "id": "q00902",
+          "text": "Haciendo streaming",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00908",
+      "type": "mc",
+      "text": "[Tema 6] En el esquema de las loot boxes, ¿qué es lo que incentiva el gasto?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00905",
+          "text": "Que pagar da mejores premios",
+          "correct": false
+        },
+        {
+          "id": "q00904",
+          "text": "Que pagar es la vía más rápida: la diferencia de tiempo",
+          "correct": true
+        },
+        {
+          "id": "q00907",
+          "text": "Que los anuncios son obligatorios",
+          "correct": false
+        },
+        {
+          "id": "q00906",
+          "text": "Que es la única vía disponible",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00913",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué término proponen Nielsen y Grabarczyk (2018) en lugar de «loot boxes»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00910",
+          "text": "Juego de apuestas simulado",
+          "correct": false
+        },
+        {
+          "id": "q00911",
+          "text": "Mecanismos aleatorios de recompensa intercambiables",
+          "correct": false
+        },
+        {
+          "id": "q00912",
+          "text": "Blind boxes digitales",
+          "correct": false
+        },
+        {
+          "id": "q00909",
+          "text": "Mecanismos de recompensa aleatoria (Random Reward Mechanisms, RRM)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00918",
+      "type": "mc",
+      "text": "[Tema 6] ¿Cuáles son las dos variables con las que Nielsen y Grabarczyk clasifican los RRM?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00916",
+          "text": "La probabilidad del premio y su rareza",
+          "correct": false
+        },
+        {
+          "id": "q00917",
+          "text": "La plataforma y la región",
+          "correct": false
+        },
+        {
+          "id": "q00914",
+          "text": "Si el recurso para obtenerlos está aislado o integrado con el dinero real, y si la recompensa está aislada o integrada",
+          "correct": true
+        },
+        {
+          "id": "q00915",
+          "text": "Si el juego es gratuito o de pago, y si es para menores",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00923",
+      "type": "mc",
+      "text": "[Tema 6] Diablo III con su casa de subastas de dinero real es un RRM de tipo...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00919",
+          "text": "Recurso aislado / recompensa integrada",
+          "correct": true
+        },
+        {
+          "id": "q00920",
+          "text": "Recurso aislado / recompensa aislada",
+          "correct": false
+        },
+        {
+          "id": "q00922",
+          "text": "Recurso integrado / recompensa integrada",
+          "correct": false
+        },
+        {
+          "id": "q00921",
+          "text": "Recurso integrado / recompensa aislada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00928",
+      "type": "mc",
+      "text": "[Tema 6] Overwatch, Star Wars Battlefront II o FIFA Ultimate Team son RRM de tipo...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00925",
+          "text": "Recurso integrado / recompensa integrada",
+          "correct": false
+        },
+        {
+          "id": "q00926",
+          "text": "Recurso aislado / recompensa integrada",
+          "correct": false
+        },
+        {
+          "id": "q00927",
+          "text": "Recurso aislado / recompensa aislada",
+          "correct": false
+        },
+        {
+          "id": "q00924",
+          "text": "Recurso integrado / recompensa aislada",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00933",
+      "type": "mc",
+      "text": "[Tema 6] PUBG, Team Fortress 2 y CS:GO (con mercados de skins) son RRM de tipo...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00932",
+          "text": "Recurso aislado / recompensa aislada",
+          "correct": false
+        },
+        {
+          "id": "q00930",
+          "text": "Recurso integrado / recompensa aislada",
+          "correct": false
+        },
+        {
+          "id": "q00929",
+          "text": "Recurso integrado / recompensa integrada",
+          "correct": true
+        },
+        {
+          "id": "q00931",
+          "text": "Recurso aislado / recompensa integrada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00938",
+      "type": "mc",
+      "text": "[Tema 6] El botín aleatorio de los enemigos en Diablo y Diablo II es un RRM...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00936",
+          "text": "Aislado / integrado",
+          "correct": false
+        },
+        {
+          "id": "q00937",
+          "text": "Integrado / aislado",
+          "correct": false
+        },
+        {
+          "id": "q00935",
+          "text": "Integrado / integrado",
+          "correct": false
+        },
+        {
+          "id": "q00934",
+          "text": "Aislado / aislado",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00943",
+      "type": "mc",
+      "text": "[Tema 6] Según Nielsen y Grabarczyk, ¿qué RRM son estructuralmente similares al juego de apuestas?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00939",
+          "text": "Solo aquellos en los que se pueden comprar recompensas aleatorias y venderlas por dinero real",
+          "correct": true
+        },
+        {
+          "id": "q00940",
+          "text": "Todos los RRM",
+          "correct": false
+        },
+        {
+          "id": "q00941",
+          "text": "Solo los que se obtienen viendo anuncios",
+          "correct": false
+        },
+        {
+          "id": "q00942",
+          "text": "Ninguno",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00948",
+      "type": "mc",
+      "text": "[Tema 6] ¿Quién analizó las blind boxes (como las figuras Labubu)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00944",
+          "text": "Leon Y. Xiao",
+          "correct": true
+        },
+        {
+          "id": "q00945",
+          "text": "Daniel King",
+          "correct": false
+        },
+        {
+          "id": "q00947",
+          "text": "David Zendle",
+          "correct": false
+        },
+        {
+          "id": "q00946",
+          "text": "Rune Nielsen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00953",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué publicó Shanghái en enero de 2022?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00950",
+          "text": "Una prohibición del kompu gacha",
+          "correct": false
+        },
+        {
+          "id": "q00952",
+          "text": "Un sistema de clasificación por edades",
+          "correct": false
+        },
+        {
+          "id": "q00951",
+          "text": "Una ley sobre e-sports",
+          "correct": false
+        },
+        {
+          "id": "q00949",
+          "text": "Directrices no vinculantes para la venta de blind boxes",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q00958",
+      "type": "mc",
+      "text": "[Tema 6] Las «mecánicas de compasión» (pity mechanics) consisten en...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00954",
+          "text": "Garantizar el premio raro tras un número determinado de compras",
+          "correct": true
+        },
+        {
+          "id": "q00956",
+          "text": "Mostrar las probabilidades",
+          "correct": false
+        },
+        {
+          "id": "q00957",
+          "text": "Limitar la edad de los compradores",
+          "correct": false
+        },
+        {
+          "id": "q00955",
+          "text": "Devolver el dinero si no sale nada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00963",
+      "type": "mc",
+      "text": "[Tema 6] Según Xiao, ¿por qué hay más motivos legales para regular las blind boxes que las loot boxes?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00962",
+          "text": "Porque no publican probabilidades",
+          "correct": false
+        },
+        {
+          "id": "q00960",
+          "text": "Porque las compran más menores",
+          "correct": false
+        },
+        {
+          "id": "q00959",
+          "text": "Porque su contenido físico tiene un mercado secundario y, por tanto, valor monetario real",
+          "correct": true
+        },
+        {
+          "id": "q00961",
+          "text": "Porque son más caras",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00968",
+      "type": "mc",
+      "text": "[Tema 6] ¿De dónde toma su nombre el gacha?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00965",
+          "text": "De un término chino para 'suerte'",
+          "correct": false
+        },
+        {
+          "id": "q00964",
+          "text": "De las máquinas de cápsulas (gashapon), cuyo sonido imita la palabra",
+          "correct": true
+        },
+        {
+          "id": "q00967",
+          "text": "Del pachinko",
+          "correct": false
+        },
+        {
+          "id": "q00966",
+          "text": "De un juego de cartas coreano",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00973",
+      "type": "mc",
+      "text": "[Tema 6] Según Shibuya, Teramoto y Shoun (2016), el gacha se llama a menudo...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00971",
+          "text": "Mecanismo aislado",
+          "correct": false
+        },
+        {
+          "id": "q00969",
+          "text": "Juego de apuestas simulado",
+          "correct": true
+        },
+        {
+          "id": "q00970",
+          "text": "Loot box ética",
+          "correct": false
+        },
+        {
+          "id": "q00972",
+          "text": "Blind box digital",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00978",
+      "type": "mc",
+      "text": "[Tema 6] Según una encuesta, ¿qué porcentaje de japoneses de veintitantos años ha gastado tanto en gacha que le ha costado cubrir gastos básicos?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00977",
+          "text": "Casi el 50 %",
+          "correct": false
+        },
+        {
+          "id": "q00974",
+          "text": "Casi el 19 %",
+          "correct": true
+        },
+        {
+          "id": "q00975",
+          "text": "Más del 70 %",
+          "correct": false
+        },
+        {
+          "id": "q00976",
+          "text": "Alrededor del 5 %",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00983",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué concluyeron Drummond y Sauer (2018) en Nature Human Behaviour?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00979",
+          "text": "Que las loot boxes son psicológicamente afines al juego de apuestas",
+          "correct": true
+        },
+        {
+          "id": "q00981",
+          "text": "Que los avisos de contenido son trivialmente útiles",
+          "correct": false
+        },
+        {
+          "id": "q00980",
+          "text": "Que no existe relación entre loot boxes y apuestas",
+          "correct": false
+        },
+        {
+          "id": "q00982",
+          "text": "Que los streamers que ven su contenido como trabajo ganan más",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00988",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué encontraron Zendle y Cairns (2018) en PLOS ONE?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00987",
+          "text": "Que publicar probabilidades basta",
+          "correct": false
+        },
+        {
+          "id": "q00984",
+          "text": "Una relación entre el gasto en loot boxes y la gravedad de los problemas de juego",
+          "correct": true
+        },
+        {
+          "id": "q00986",
+          "text": "Que el gacha está en declive",
+          "correct": false
+        },
+        {
+          "id": "q00985",
+          "text": "Que las loot boxes reducen la ludopatía",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00993",
+      "type": "mc",
+      "text": "[Tema 6] Según la cita de Zendle, ¿qué no está claro sobre las loot boxes?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00992",
+          "text": "Si los menores las compran",
+          "correct": false
+        },
+        {
+          "id": "q00989",
+          "text": "Si son una puerta de entrada a la ludopatía o si atraen más a quienes ya tienen problemas de juego (pero en ambos casos conviene regularlas)",
+          "correct": true
+        },
+        {
+          "id": "q00990",
+          "text": "Si son legales en Europa",
+          "correct": false
+        },
+        {
+          "id": "q00991",
+          "text": "Si generan beneficios a la industria",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q00998",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué prohibió Japón en 2012 a través de la Agencia de Asuntos del Consumidor?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q00997",
+          "text": "Las blind boxes",
+          "correct": false
+        },
+        {
+          "id": "q00995",
+          "text": "Todas las loot boxes",
+          "correct": false
+        },
+        {
+          "id": "q00996",
+          "text": "El pachinko",
+          "correct": false
+        },
+        {
+          "id": "q00994",
+          "text": "El kompu gacha (gacha completo)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01003",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué creó Singapur en 2022?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01002",
+          "text": "La categoría M18",
+          "correct": false
+        },
+        {
+          "id": "q01000",
+          "text": "Un sistema de clasificación de e-sports",
+          "correct": false
+        },
+        {
+          "id": "q00999",
+          "text": "Una Autoridad Reguladora del Juego única para todas las formas de apuesta",
+          "correct": true
+        },
+        {
+          "id": "q01001",
+          "text": "Una prohibición del streaming de juegos AO",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01008",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué prohibió India en 2025?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01005",
+          "text": "Las loot boxes cosméticas",
+          "correct": false
+        },
+        {
+          "id": "q01007",
+          "text": "El streaming de juegos violentos",
+          "correct": false
+        },
+        {
+          "id": "q01006",
+          "text": "Los e-sports",
+          "correct": false
+        },
+        {
+          "id": "q01004",
+          "text": "Los juegos de dinero real (real-money gaming, RMG)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01013",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué país europeo consideró ilegales ciertas loot boxes?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01009",
+          "text": "Bélgica",
+          "correct": true
+        },
+        {
+          "id": "q01012",
+          "text": "Francia",
+          "correct": false
+        },
+        {
+          "id": "q01011",
+          "text": "Alemania",
+          "correct": false
+        },
+        {
+          "id": "q01010",
+          "text": "España",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01018",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué pidió el Parlamento Europeo en 2023 sobre las loot boxes?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01016",
+          "text": "Dejar su regulación a PEGI",
+          "correct": false
+        },
+        {
+          "id": "q01014",
+          "text": "Proteger a los menores y armonizar la normativa",
+          "correct": true
+        },
+        {
+          "id": "q01015",
+          "text": "Prohibirlas en toda la UE",
+          "correct": false
+        },
+        {
+          "id": "q01017",
+          "text": "Gravarlas con un impuesto especial",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01023",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué institución española propuso en 2022 el anteproyecto para regular los «mecanismos aleatorios de recompensa»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01022",
+          "text": "El Consejo Superior de Deportes",
+          "correct": false
+        },
+        {
+          "id": "q01020",
+          "text": "La DGOJ",
+          "correct": false
+        },
+        {
+          "id": "q01019",
+          "text": "El Ministerio de Consumo",
+          "correct": true
+        },
+        {
+          "id": "q01021",
+          "text": "El Ministerio de Cultura",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01028",
+      "type": "mc",
+      "text": "[Tema 6] Según la legislación española, hay juego de apuestas cuando se cumplen tres condiciones. ¿Cuál de estas NO es una de ellas?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01024",
+          "text": "Que el jugador sea mayor de edad",
+          "correct": true
+        },
+        {
+          "id": "q01027",
+          "text": "Que el premio se pueda convertir en dinero de curso legal",
+          "correct": false
+        },
+        {
+          "id": "q01026",
+          "text": "Que los resultados sean aleatorios",
+          "correct": false
+        },
+        {
+          "id": "q01025",
+          "text": "Que se pague dinero real para participar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01033",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué condición propone sustituir el anteproyecto español y por cuál?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01032",
+          "text": "La edad, por la verificación con tarjeta",
+          "correct": false
+        },
+        {
+          "id": "q01030",
+          "text": "El pago con dinero real, por el visionado de anuncios",
+          "correct": false
+        },
+        {
+          "id": "q01029",
+          "text": "La convertibilidad en dinero de curso legal, por la «intercambiabilidad»",
+          "correct": true
+        },
+        {
+          "id": "q01031",
+          "text": "La aleatoriedad, por la habilidad",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01038",
+      "type": "mc",
+      "text": "[Tema 6] ¿Cómo se regula el pachinko en Japón?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01036",
+          "text": "Como e-sport",
+          "correct": false
+        },
+        {
+          "id": "q01035",
+          "text": "Como apuesta ilegal",
+          "correct": false
+        },
+        {
+          "id": "q01034",
+          "text": "Como entretenimiento para adultos con límites a los premios, no como apuesta",
+          "correct": true
+        },
+        {
+          "id": "q01037",
+          "text": "Como gacha",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01043",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué argumentan Leon Xiao y Philip Newall en «Probability disclosures are not enough»?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01042",
+          "text": "Que los menores no compran loot boxes",
+          "correct": false
+        },
+        {
+          "id": "q01039",
+          "text": "Que publicar probabilidades no basta porque las recompensas son demasiado complejas; hay que reducir esa complejidad",
+          "correct": true
+        },
+        {
+          "id": "q01041",
+          "text": "Que las probabilidades deben ocultarse",
+          "correct": false
+        },
+        {
+          "id": "q01040",
+          "text": "Que las loot boxes deben prohibirse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01048",
+      "type": "mc",
+      "text": "[Tema 6] ¿Cuál de estos NO es uno de los cuatro ámbitos de regulación de King y Delfabbro (2019)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01047",
+          "text": "Información al consumidor y responsabilidad de la industria",
+          "correct": false
+        },
+        {
+          "id": "q01045",
+          "text": "Características del diseño del juego y del sistema de compras",
+          "correct": false
+        },
+        {
+          "id": "q01044",
+          "text": "Prohibición total para menores de 18 años",
+          "correct": true
+        },
+        {
+          "id": "q01046",
+          "text": "Transparencia y exactitud de la información",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01053",
+      "type": "mc",
+      "text": "[Tema 6] Según la fórmula del profesor, un e-sport es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01051",
+          "text": "Cualquier juego online multijugador",
+          "correct": false
+        },
+        {
+          "id": "q01049",
+          "text": "Un juego más una superestructura (comités, ligas, árbitros, premios, clubes, patrocinadores...)",
+          "correct": true
+        },
+        {
+          "id": "q01052",
+          "text": "Un juego reconocido por el COI",
+          "correct": false
+        },
+        {
+          "id": "q01050",
+          "text": "Un deporte físico jugado en pantalla",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01058",
+      "type": "mc",
+      "text": "[Tema 6] ¿Por qué es crucial el matiz «relativamente independiente» de la superestructura?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01057",
+          "text": "Porque los patrocinadores deciden el reglamento",
+          "correct": false
+        },
+        {
+          "id": "q01056",
+          "text": "Porque los jugadores son dueños de las reglas",
+          "correct": false
+        },
+        {
+          "id": "q01054",
+          "text": "Porque el juego pertenece a una empresa que puede cambiar sus reglas, retirar licencias o dejar de darle soporte",
+          "correct": true
+        },
+        {
+          "id": "q01055",
+          "text": "Porque las ligas dependen del COI",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01063",
+      "type": "mc",
+      "text": "[Tema 6] ¿Cómo define Jim Parry el deporte en «E-sports are not sports» (2018)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01061",
+          "text": "Un juego más una superestructura",
+          "correct": false
+        },
+        {
+          "id": "q01059",
+          "text": "Un concurso institucionalizado y reglado de habilidad física humana",
+          "correct": true
+        },
+        {
+          "id": "q01060",
+          "text": "Toda actividad física con fines de condición física o competición",
+          "correct": false
+        },
+        {
+          "id": "q01062",
+          "text": "Una actividad lúdica competitiva",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01068",
+      "type": "mc",
+      "text": "[Tema 6] En la definición de Parry, el rasgo «físico» excluye...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01064",
+          "text": "El ajedrez",
+          "correct": true
+        },
+        {
+          "id": "q01065",
+          "text": "Los animales",
+          "correct": false
+        },
+        {
+          "id": "q01067",
+          "text": "Salir a correr sin más",
+          "correct": false
+        },
+        {
+          "id": "q01066",
+          "text": "El montañismo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01073",
+      "type": "mc",
+      "text": "[Tema 6] En la definición de Parry, el rasgo «concurso» excluye...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01071",
+          "text": "El juego del aro",
+          "correct": false
+        },
+        {
+          "id": "q01069",
+          "text": "El montañismo",
+          "correct": true
+        },
+        {
+          "id": "q01072",
+          "text": "Los animales",
+          "correct": false
+        },
+        {
+          "id": "q01070",
+          "text": "El ajedrez",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01078",
+      "type": "mc",
+      "text": "[Tema 6] En la definición de Parry, el rasgo «institucionalizado» excluye...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01075",
+          "text": "El montañismo",
+          "correct": false
+        },
+        {
+          "id": "q01076",
+          "text": "El ajedrez",
+          "correct": false
+        },
+        {
+          "id": "q01074",
+          "text": "El juego del aro",
+          "correct": true
+        },
+        {
+          "id": "q01077",
+          "text": "Salir a correr",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01083",
+      "type": "mc",
+      "text": "[Tema 6] En la definición de Parry, el rasgo «habilidad» excluye...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01080",
+          "text": "El ajedrez",
+          "correct": false
+        },
+        {
+          "id": "q01079",
+          "text": "Salir a correr sin más",
+          "correct": true
+        },
+        {
+          "id": "q01082",
+          "text": "Los deportes de campo sin reglas",
+          "correct": false
+        },
+        {
+          "id": "q01081",
+          "text": "Los animales",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01088",
+      "type": "mc",
+      "text": "[Tema 6] Según Parry, ¿en qué componente fallan sobre todo los e-sports?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01086",
+          "text": "El institucionalizado",
+          "correct": false
+        },
+        {
+          "id": "q01087",
+          "text": "La habilidad",
+          "correct": false
+        },
+        {
+          "id": "q01085",
+          "text": "El reglado",
+          "correct": false
+        },
+        {
+          "id": "q01084",
+          "text": "El físico",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01093",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué juegos reconoce el COI como deportes aunque no requieran esfuerzo físico notable?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01092",
+          "text": "Los e-sports de lucha",
+          "correct": false
+        },
+        {
+          "id": "q01089",
+          "text": "El ajedrez y el bridge",
+          "correct": true
+        },
+        {
+          "id": "q01090",
+          "text": "El póker y el ajedrez",
+          "correct": false
+        },
+        {
+          "id": "q01091",
+          "text": "El bridge y el pachinko",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01098",
+      "type": "mc",
+      "text": "[Tema 6] La Carta Europea del Deporte define el deporte como...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01096",
+          "text": "Una actividad dirigida por valores olímpicos",
+          "correct": false
+        },
+        {
+          "id": "q01094",
+          "text": "«Todo tipo de actividades físicas» con fines de condición física, relaciones sociales o competición",
+          "correct": true
+        },
+        {
+          "id": "q01097",
+          "text": "Un juego con superestructura",
+          "correct": false
+        },
+        {
+          "id": "q01095",
+          "text": "Un concurso institucionalizado de habilidad física",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01104",
+      "type": "mc",
+      "text": "[Tema 6] Selecciona las tres peculiaridades de la industria del videojuego que, según el COI, chocan con los Juegos Olímpicos.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q01102",
+          "text": "Su falta de reglas",
+          "correct": false
+        },
+        {
+          "id": "q01103",
+          "text": "La ausencia de público",
+          "correct": false
+        },
+        {
+          "id": "q01099",
+          "text": "La velocidad a la que avanza la industria",
+          "correct": true
+        },
+        {
+          "id": "q01101",
+          "text": "Que es una industria dirigida por beneficios económicos",
+          "correct": true
+        },
+        {
+          "id": "q01100",
+          "text": "La fragmentación de los e-sports",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01109",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué dirigente del COI afirmó que los juegos de «matar» contradicen los valores olímpicos?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01105",
+          "text": "Thomas Bach",
+          "correct": true
+        },
+        {
+          "id": "q01107",
+          "text": "Jim Parry",
+          "correct": false
+        },
+        {
+          "id": "q01108",
+          "text": "Alex Hutchinson",
+          "correct": false
+        },
+        {
+          "id": "q01106",
+          "text": "Franco Carraro",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01114",
+      "type": "mc",
+      "text": "[Tema 6] ¿En qué evento fueron los e-sports deporte de exhibición en 2018?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01113",
+          "text": "La Olympic Esports Series",
+          "correct": false
+        },
+        {
+          "id": "q01110",
+          "text": "Los Juegos Asiáticos",
+          "correct": true
+        },
+        {
+          "id": "q01112",
+          "text": "Los Juegos Mediterráneos",
+          "correct": false
+        },
+        {
+          "id": "q01111",
+          "text": "Los Juegos Olímpicos de Tokio",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01119",
+      "type": "mc",
+      "text": "[Tema 6] ¿Cómo justificó Thomas Bach su medalla en esgrima frente a los juegos violentos?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01116",
+          "text": "La esgrima no es violenta",
+          "correct": false
+        },
+        {
+          "id": "q01118",
+          "text": "La esgrima es una tradición olímpica sin relación con la lucha",
+          "correct": false
+        },
+        {
+          "id": "q01115",
+          "text": "Todos los deportes de combate tienen origen en la lucha real, pero son una expresión civilizada de ella",
+          "correct": true
+        },
+        {
+          "id": "q01117",
+          "text": "Los e-sports no son físicos",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01125",
+      "type": "mc",
+      "text": "[Tema 6] Selecciona los cuatro criterios que resumen la postura del COI.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q01121",
+          "text": "Los intereses del público",
+          "correct": true
+        },
+        {
+          "id": "q01120",
+          "text": "La esencia de la actividad",
+          "correct": true
+        },
+        {
+          "id": "q01122",
+          "text": "Los valores de la estructura (olimpismo)",
+          "correct": true
+        },
+        {
+          "id": "q01124",
+          "text": "La rentabilidad económica",
+          "correct": false
+        },
+        {
+          "id": "q01123",
+          "text": "La tradición",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01130",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué contradicción del COI se señala en la presentación?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01128",
+          "text": "Que permite loot boxes en sus juegos oficiales",
+          "correct": false
+        },
+        {
+          "id": "q01126",
+          "text": "Que acepta patrocinadores como Intel (Intel World Open) mientras rechaza los e-sports por su orientación comercial",
+          "correct": true
+        },
+        {
+          "id": "q01129",
+          "text": "Que prohibió la esgrima",
+          "correct": false
+        },
+        {
+          "id": "q01127",
+          "text": "Que reconoce el póker pero no el ajedrez",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01135",
+      "type": "mc",
+      "text": "[Tema 6] El Intel World Open antes de Tokio 2020 incluyó...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01132",
+          "text": "League of Legends y Dota 2",
+          "correct": false
+        },
+        {
+          "id": "q01134",
+          "text": "FIFA y Super Smash Bros.",
+          "correct": false
+        },
+        {
+          "id": "q01131",
+          "text": "Street Fighter V y Rocket League",
+          "correct": true
+        },
+        {
+          "id": "q01133",
+          "text": "CS:GO y Overwatch",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01141",
+      "type": "mc",
+      "text": "[Tema 6] Selecciona los cuatro actores del panorama de los e-sports.",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q01137",
+          "text": "Los jugadores",
+          "correct": true
+        },
+        {
+          "id": "q01138",
+          "text": "Los organizadores de la superestructura",
+          "correct": true
+        },
+        {
+          "id": "q01140",
+          "text": "Los procesadores de pago",
+          "correct": false
+        },
+        {
+          "id": "q01139",
+          "text": "Los reguladores tradicionales (COI, federaciones)",
+          "correct": true
+        },
+        {
+          "id": "q01136",
+          "text": "El estudio o editora",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01146",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué publicó Nintendo en 2022 sobre los torneos comunitarios de Super Smash Bros. Ultimate?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01142",
+          "text": "Normas muy restrictivas (límite de 200 participantes, prohibición de mandos personalizados, etc.)",
+          "correct": true
+        },
+        {
+          "id": "q01144",
+          "text": "La cancelación del juego",
+          "correct": false
+        },
+        {
+          "id": "q01145",
+          "text": "Un sistema de loot boxes",
+          "correct": false
+        },
+        {
+          "id": "q01143",
+          "text": "Un patrocinio oficial",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01151",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué organismo se interesó por las normas de Nintendo sobre torneos de Smash?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01147",
+          "text": "El Consejo de Consumidores de Noruega",
+          "correct": true
+        },
+        {
+          "id": "q01150",
+          "text": "La DGOJ",
+          "correct": false
+        },
+        {
+          "id": "q01148",
+          "text": "La ESIC",
+          "correct": false
+        },
+        {
+          "id": "q01149",
+          "text": "El COI",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01156",
+      "type": "mc",
+      "text": "[Tema 6] ¿Quién definió la sportification (deportivización) en 2018?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01153",
+          "text": "Jim Parry",
+          "correct": false
+        },
+        {
+          "id": "q01154",
+          "text": "Tom Brock",
+          "correct": false
+        },
+        {
+          "id": "q01152",
+          "text": "Heere",
+          "correct": true
+        },
+        {
+          "id": "q01155",
+          "text": "T. L. Taylor",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01161",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué dos significados tiene la sportification? (selecciona ambos)",
+      "points": 1,
+      "multi": true,
+      "options": [
+        {
+          "id": "q01160",
+          "text": "Incluir un juego en los Juegos Olímpicos",
+          "correct": false
+        },
+        {
+          "id": "q01159",
+          "text": "Convertir un deporte físico en videojuego",
+          "correct": false
+        },
+        {
+          "id": "q01157",
+          "text": "Ver, organizar o regular una actividad no deportiva para que se parezca a un deporte",
+          "correct": true
+        },
+        {
+          "id": "q01158",
+          "text": "Añadir un componente deportivo a una actividad existente para hacerla más atractiva",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01166",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué tres tipos de actividad distingue la clasificación catalana citada?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01164",
+          "text": "Oneiros, pragma y playbour",
+          "correct": false
+        },
+        {
+          "id": "q01162",
+          "text": "Actividad deportiva, actividad física y actividad lúdica",
+          "correct": true
+        },
+        {
+          "id": "q01165",
+          "text": "Juego, trabajo y espectáculo",
+          "correct": false
+        },
+        {
+          "id": "q01163",
+          "text": "Agon, alea y mimicry",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01171",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué autor recupera la idea de Caillois de la «contaminación o corrupción del juego» aplicada a los e-sports?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01168",
+          "text": "Jim Parry",
+          "correct": false
+        },
+        {
+          "id": "q01170",
+          "text": "Nicholas Taylor",
+          "correct": false
+        },
+        {
+          "id": "q01167",
+          "text": "Tom Brock",
+          "correct": true
+        },
+        {
+          "id": "q01169",
+          "text": "Artur Skweres",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01176",
+      "type": "mc",
+      "text": "[Tema 6] Según Brock, cuando el juego se profesionaliza...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01172",
+          "text": "La racionalidad instrumental sustituye al placer y aparece una forma de alienación",
+          "correct": true
+        },
+        {
+          "id": "q01173",
+          "text": "Mejora la experiencia de juego",
+          "correct": false
+        },
+        {
+          "id": "q01175",
+          "text": "Desaparece el componente competitivo",
+          "correct": false
+        },
+        {
+          "id": "q01174",
+          "text": "Se convierte automáticamente en deporte",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01181",
+      "type": "mc",
+      "text": "[Tema 6] El menú online de Smash Bros. que separa «For Fun» de «For Glory» ilustra...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01178",
+          "text": "La censura de Nintendo",
+          "correct": false
+        },
+        {
+          "id": "q01177",
+          "text": "La distinción entre juego por placer y juego como competición/trabajo",
+          "correct": true
+        },
+        {
+          "id": "q01180",
+          "text": "La sportification de Heere",
+          "correct": false
+        },
+        {
+          "id": "q01179",
+          "text": "Las mecánicas de compasión",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01186",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué streamer tuiteó que la frase «solo es un juego» es una mentalidad débil?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01183",
+          "text": "Ibai",
+          "correct": false
+        },
+        {
+          "id": "q01184",
+          "text": "xQc",
+          "correct": false
+        },
+        {
+          "id": "q01185",
+          "text": "Pokimane",
+          "correct": false
+        },
+        {
+          "id": "q01182",
+          "text": "Ninja",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01191",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué libro de T. L. Taylor (2018) trata el auge del streaming de videojuegos en directo?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01188",
+          "text": "Play to the camera",
+          "correct": false
+        },
+        {
+          "id": "q01189",
+          "text": "Raising the Stakes",
+          "correct": false
+        },
+        {
+          "id": "q01190",
+          "text": "Gaming at the Edge",
+          "correct": false
+        },
+        {
+          "id": "q01187",
+          "text": "Watch Me Play: Twitch and the Rise of Game Live Streaming",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01196",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué distingue T. L. Taylor?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01194",
+          "text": "Playbour y labour",
+          "correct": false
+        },
+        {
+          "id": "q01192",
+          "text": "Los variety broadcasters (entretenimiento) y los jugadores de e-sports",
+          "correct": true
+        },
+        {
+          "id": "q01193",
+          "text": "Oneiros y pragma",
+          "correct": false
+        },
+        {
+          "id": "q01195",
+          "text": "Agon y alea",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01201",
+      "type": "mc",
+      "text": "[Tema 6] Según T. L. Taylor, ¿qué elemento clave convierte al público en parte del espectáculo?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01199",
+          "text": "Los torneos",
+          "correct": false
+        },
+        {
+          "id": "q01198",
+          "text": "Las donaciones",
+          "correct": false
+        },
+        {
+          "id": "q01197",
+          "text": "La ventana de chat",
+          "correct": true
+        },
+        {
+          "id": "q01200",
+          "text": "El modo espectador",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01206",
+      "type": "mc",
+      "text": "[Tema 6] ¿Quién escribió «Play to the camera» (2016)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01205",
+          "text": "Artur Skweres",
+          "correct": false
+        },
+        {
+          "id": "q01203",
+          "text": "T. L. Taylor",
+          "correct": false
+        },
+        {
+          "id": "q01202",
+          "text": "Nicholas Taylor",
+          "correct": true
+        },
+        {
+          "id": "q01204",
+          "text": "Tom Brock",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01211",
+      "type": "mc",
+      "text": "[Tema 6] El concepto de «playbour» describe...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01208",
+          "text": "El juego privado inmersivo",
+          "correct": false
+        },
+        {
+          "id": "q01210",
+          "text": "La deportivización de una actividad",
+          "correct": false
+        },
+        {
+          "id": "q01209",
+          "text": "El juego de apuestas simulado",
+          "correct": false
+        },
+        {
+          "id": "q01207",
+          "text": "La difuminación entre jugar y trabajar",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01216",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué descubrieron Törhönen, Hassan, Sjöblom y Hamari («Play, Playbour or Labour?»)?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01212",
+          "text": "Que quienes consideraban su creación de contenido como trabajo obtenían más ingresos",
+          "correct": true
+        },
+        {
+          "id": "q01213",
+          "text": "Que quienes lo veían como juego ganaban más",
+          "correct": false
+        },
+        {
+          "id": "q01215",
+          "text": "Que el streaming reduce las ventas",
+          "correct": false
+        },
+        {
+          "id": "q01214",
+          "text": "Que la mayoría de streamers tiene grandes audiencias",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01221",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué propuso Alex Hutchinson en 2020?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01217",
+          "text": "Que los streamers paguen a desarrolladores y editores una licencia por los juegos que emiten",
+          "correct": true
+        },
+        {
+          "id": "q01219",
+          "text": "Que se prohíba emitir juegos narrativos",
+          "correct": false
+        },
+        {
+          "id": "q01218",
+          "text": "Que las editoras paguen a los streamers",
+          "correct": false
+        },
+        {
+          "id": "q01220",
+          "text": "Que Twitch clasifique los streams por edad",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01226",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué prohibió Twitch coincidiendo con el lanzamiento de Hatred?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01224",
+          "text": "Emitir juegos sin clasificación PEGI",
+          "correct": false
+        },
+        {
+          "id": "q01223",
+          "text": "Emitir juegos con loot boxes",
+          "correct": false
+        },
+        {
+          "id": "q01222",
+          "text": "Emitir juegos calificados como «solo adultos» (AO) por la ESRB",
+          "correct": true
+        },
+        {
+          "id": "q01225",
+          "text": "Emitir juegos de terror",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01231",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué juego de terror está diseñado para provocar reacciones de sustos en directo?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01228",
+          "text": "HORSES",
+          "correct": false
+        },
+        {
+          "id": "q01229",
+          "text": "Devotion",
+          "correct": false
+        },
+        {
+          "id": "q01227",
+          "text": "DON'T SCREAM",
+          "correct": true
+        },
+        {
+          "id": "q01230",
+          "text": "The Callisto Protocol",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01236",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué se filtró sobre Black Myth: Wukong?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01234",
+          "text": "Las probabilidades de su gacha",
+          "correct": false
+        },
+        {
+          "id": "q01232",
+          "text": "Una guía para streamers que pedía no hablar de «propaganda feminista» ni de la COVID-19",
+          "correct": true
+        },
+        {
+          "id": "q01233",
+          "text": "Un documento de censura china",
+          "correct": false
+        },
+        {
+          "id": "q01235",
+          "text": "Un acuerdo con Tencent",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01241",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué hizo Duet Night Abyss?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01237",
+          "text": "Eliminó todos sus banners de personajes y armas para ser «un juego mejor»",
+          "correct": true
+        },
+        {
+          "id": "q01239",
+          "text": "Prohibió el streaming",
+          "correct": false
+        },
+        {
+          "id": "q01238",
+          "text": "Introdujo mecánicas de compasión",
+          "correct": false
+        },
+        {
+          "id": "q01240",
+          "text": "Fue prohibido en Bélgica",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01246",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué calificación recibió inicialmente Balatro por su imaginería de apuestas?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01242",
+          "text": "PEGI 18",
+          "correct": true
+        },
+        {
+          "id": "q01244",
+          "text": "ESRB AO",
+          "correct": false
+        },
+        {
+          "id": "q01243",
+          "text": "PEGI 12",
+          "correct": false
+        },
+        {
+          "id": "q01245",
+          "text": "CERO Z",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01251",
+      "type": "mc",
+      "text": "[Tema 6] ¿Por qué un creador japonés de novelas visuales planteó acciones legales?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01247",
+          "text": "Porque su juego fue emitido completo el día del lanzamiento, y en juegos narrativos el stream puede sustituir a la compra",
+          "correct": true
+        },
+        {
+          "id": "q01248",
+          "text": "Porque fue censurado por CERO",
+          "correct": false
+        },
+        {
+          "id": "q01249",
+          "text": "Porque Steam lo rechazó",
+          "correct": false
+        },
+        {
+          "id": "q01250",
+          "text": "Porque se filtraron sus probabilidades de gacha",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01256",
+      "type": "mc",
+      "text": "[Tema 6] Según Artur Skweres (2017), el «oneiros» es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01252",
+          "text": "El juego privado, como un sueño en el que el jugador se sumerge",
+          "correct": true
+        },
+        {
+          "id": "q01254",
+          "text": "La difuminación entre juego y trabajo",
+          "correct": false
+        },
+        {
+          "id": "q01253",
+          "text": "El juego público para ser visto",
+          "correct": false
+        },
+        {
+          "id": "q01255",
+          "text": "La corrupción del juego",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01261",
+      "type": "mc",
+      "text": "[Tema 6] Según Skweres, el «pragma» es...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01260",
+          "text": "La superestructura de un e-sport",
+          "correct": false
+        },
+        {
+          "id": "q01257",
+          "text": "El juego público, hecho para ser visto, con dimensión práctica y social",
+          "correct": true
+        },
+        {
+          "id": "q01258",
+          "text": "El juego privado inmersivo",
+          "correct": false
+        },
+        {
+          "id": "q01259",
+          "text": "El juego de apuestas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01266",
+      "type": "mc",
+      "text": "[Tema 6] El streaming, según Skweres, convierte...",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01265",
+          "text": "El juego en deporte",
+          "correct": false
+        },
+        {
+          "id": "q01263",
+          "text": "El pragma en oneiros",
+          "correct": false
+        },
+        {
+          "id": "q01264",
+          "text": "El agon en alea",
+          "correct": false
+        },
+        {
+          "id": "q01262",
+          "text": "El oneiros en pragma",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01271",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué organismo sancionó en 2020 a entrenadores de CS:GO por aprovechar un error del modo espectador?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01269",
+          "text": "La ESRB",
+          "correct": false
+        },
+        {
+          "id": "q01267",
+          "text": "La Esports Integrity Commission (ESIC)",
+          "correct": true
+        },
+        {
+          "id": "q01268",
+          "text": "El COI",
+          "correct": false
+        },
+        {
+          "id": "q01270",
+          "text": "Valve directamente sin organismo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01276",
+      "type": "mc",
+      "text": "[Tema 6] Según la noticia de la BBC, ¿cuántos entrenadores de CS:GO fueron sancionados?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01273",
+          "text": "7",
+          "correct": false
+        },
+        {
+          "id": "q01274",
+          "text": "200",
+          "correct": false
+        },
+        {
+          "id": "q01272",
+          "text": "37",
+          "correct": true
+        },
+        {
+          "id": "q01275",
+          "text": "19",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q01281",
+      "type": "mc",
+      "text": "[Tema 6] ¿Qué muestra el escándalo de los entrenadores de CS:GO?",
+      "points": 1,
+      "multi": false,
+      "options": [
+        {
+          "id": "q01279",
+          "text": "Que el COI controla los e-sports",
+          "correct": false
+        },
+        {
+          "id": "q01280",
+          "text": "Que las loot boxes afectan a la competición",
+          "correct": false
+        },
+        {
+          "id": "q01278",
+          "text": "Que los e-sports no tienen trampas",
+          "correct": false
+        },
+        {
+          "id": "q01277",
+          "text": "Que los e-sports reproducen problemas del deporte tradicional, pero dependen de un software propiedad de una empresa",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "q01282",
+      "type": "tf",
+      "text": "[Tema 6] Según Juul, un juego con consecuencias negociables es aquel en el que se puede decidir si tiene consecuencias en la vida real o no.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01283",
+      "type": "tf",
+      "text": "[Tema 6] Las loot boxes son una pieza central del modelo de negocio de los juegos gratuitos y de los juegos como servicio.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01284",
+      "type": "tf",
+      "text": "[Tema 6] Según Nielsen y Grabarczyk, todos los juegos con RRM son juegos de apuestas.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q01285",
+      "type": "tf",
+      "text": "[Tema 6] Nielsen y Grabarczyk admiten que las distorsiones cognitivas de la ludopatía también aparecen en RRM que no son estructuralmente apuestas.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01286",
+      "type": "tf",
+      "text": "[Tema 6] Las loot boxes normalmente cumplen las tres condiciones de la ley española de juego.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q01287",
+      "type": "tf",
+      "text": "[Tema 6] La industria gacha japonesa está en fase de crecimiento según la presentación.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q01288",
+      "type": "tf",
+      "text": "[Tema 6] Un youtuber japonés fue condenado por jugar en casinos online, y su adicción empezó como contenido para su canal.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01289",
+      "type": "tf",
+      "text": "[Tema 6] En los e-sports, como en el fútbol, nadie es dueño de las reglas.",
+      "points": 1,
+      "answer": false
+    },
+    {
+      "id": "q01290",
+      "type": "tf",
+      "text": "[Tema 6] Franco Carraro reconoció que hay que atender a las nuevas aficiones, aunque afirmó que el aspecto físico es esencial.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01291",
+      "type": "tf",
+      "text": "[Tema 6] El patrocinio de casas de apuestas (bet365, Betway, Codere) en los e-sports conecta este bloque con el de las loot boxes.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01292",
+      "type": "tf",
+      "text": "[Tema 6] La Dirección General de Ordenación del Juego (DGOJ) reunió al Consejo Asesor de Juego Responsable para tratar las loot boxes.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01293",
+      "type": "tf",
+      "text": "[Tema 6] Miles de personas emiten en streaming para audiencias de un solo dígito o para nadie.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01294",
+      "type": "tf",
+      "text": "[Tema 6] Consalvo y Phelps estudian cómo los propios desarrolladores usan el streaming en Twitch para enseñar y crear comunidad.",
+      "points": 1,
+      "answer": true
+    },
+    {
+      "id": "q01295",
+      "type": "tf",
+      "text": "[Tema 6] Balatro incluye apuestas con dinero real.",
+      "points": 1,
+      "answer": false
+    }
+  ]
+}

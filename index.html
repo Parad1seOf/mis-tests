@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Builder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("tb-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f4f3fa; --card: #fff; --text: #1b1a2e; --muted: #6a6985; --border: #e3e1f0;
+    --accent: #5b45e0; --accent-soft: #ece9ff; --on-accent: #fff; --ok: #178a52; --ok-soft: #e3f6ec;
+    --bad: #d6334f; --bad-soft: #fdeaee; --radius: 14px;
+  }
+  :root[data-theme=dark] {
+    color-scheme: dark;
+    --bg: #12111c; --card: #1b1a2a; --text: #ecebf7; --muted: #9a98b5; --border: #2c2a42;
+    --accent: #a393ff; --accent-soft: #2a2550; --on-accent: #14112b; --ok: #4cd08a; --ok-soft: #14332a;
+    --bad: #ff6f87; --bad-soft: #3b1d28;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme=light]) {
+      color-scheme: dark;
+      --bg: #12111c; --card: #1b1a2a; --text: #ecebf7; --muted: #9a98b5; --border: #2c2a42;
+      --accent: #a393ff; --accent-soft: #2a2550; --on-accent: #14112b; --ok: #4cd08a; --ok-soft: #14332a;
+      --bad: #ff6f87; --bad-soft: #3b1d28;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.55 "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  header { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--card) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  .row { flex-wrap: wrap; }
+  .bar { max-width: 860px; margin: 0 auto; padding: 10px 16px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .bar h1 { font-size: 19px; font-weight: 700; letter-spacing: -.02em; margin: 0 auto 0 0; }
+  main { max-width: 860px; margin: 0 auto; padding: 20px 16px 80px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin-bottom: 14px; }
+  button, .btn { font: inherit; border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 6px 12px; border-radius: 8px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+  button.danger:hover { border-color: var(--bad); color: var(--bad); }
+  button.icon { padding: 4px 8px; }
+  button:disabled { opacity: .4; cursor: default; }
+  .tabs button.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  input[type=text], input[type=number], textarea { font: inherit; width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); }
+  textarea { resize: vertical; min-height: 44px; }
+  input:focus, textarea:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+  label.lbl { display: block; font-size: 13px; color: var(--muted); margin: 0 0 4px; }
+  .row { display: flex; gap: 8px; align-items: center; }
+  .q-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+  .q-num { font-weight: 600; }
+  .tag { font-size: 12px; padding: 2px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+  .spacer { flex: 1; }
+  .pts { width: 70px !important; }
+  .opt { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  .opt input[type=text] { flex: 1; }
+  .opt.correct input[type=text] { border-color: var(--ok); background: var(--ok-soft); }
+  .hint { font-size: 13px; color: var(--muted); }
+  .add-row { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+  .empty { text-align: center; color: var(--muted); padding: 30px 0; }
+  .tf { display: flex; gap: 16px; margin-top: 8px; }
+  /* Take mode */
+  .choice { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; margin-top: 6px; cursor: pointer; }
+  .choice:hover { border-color: var(--accent); }
+  .choice.is-correct { border-color: var(--ok); background: var(--ok-soft); }
+  .choice.is-wrong { border-color: var(--bad); background: var(--bad-soft); }
+  .result { font-size: 13px; font-weight: 600; }
+  .result.ok { color: var(--ok); } .result.bad { color: var(--bad); }
+  .score { font-size: 22px; font-weight: 700; }
+  .qtext { white-space: pre-wrap; margin: 0 0 6px; }
+  .hidden { display: none !important; }
+  .tabs { gap: 2px; padding: 3px; background: var(--bg); border-radius: 11px; border: 1px solid var(--border); flex-wrap: nowrap; }
+  .tabs button { border: 0; background: none; padding: 5px 12px; }
+  .tabs button.active { background: var(--card); color: var(--accent); box-shadow: 0 1px 3px rgba(20,16,50,.18); font-weight: 600; }
+  button:focus-visible, input:focus-visible, textarea:focus-visible, .choice:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .card { box-shadow: 0 1px 2px rgba(30,20,80,.05); }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-bottom: 14px; }
+  .grid .card { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+  .grid h3 { margin: 0; font-size: 18px; line-height: 1.25; }
+  .grid .row { margin-top: auto; padding-top: 6px; }
+  .hero h2 { font-size: 27px; margin: 4px 0; letter-spacing: -.02em; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { display: flex; gap: 6px; align-items: center; padding: 5px 11px; border: 1px solid var(--border); border-radius: 99px; cursor: pointer; }
+  .chip:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); }
+  .chip small { color: var(--muted); }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .drop { text-align: center; border-style: dashed; display: flex; flex-direction: column; gap: 8px; align-items: center; }
+  .drop.over { border-color: var(--accent); background: var(--accent-soft); }
+  .topic { width: 110px !important; padding: 3px 8px !important; }
+  .choice { transition: border-color .15s, background .15s; }
+  .choice:has(input:checked):not(.is-correct):not(.is-wrong) { border-color: var(--accent); background: var(--accent-soft); }
+  #takeFooter { position: sticky; bottom: 10px; box-shadow: 0 6px 20px rgba(20,16,50,.2); }
+  @media print {
+    header, .no-print { display: none !important; }
+    body { background: #fff; color: #000; }
+    .card { border: 1px solid #ccc; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>Test Builder</h1>
+    <div class="tabs row">
+      <button data-mode="lib" class="active">Biblioteca</button>
+      <button data-mode="take">Hacer test</button>
+      <button data-mode="edit">Editar</button>
+    </div>
+    <button id="themeBtn" class="icon" title="Cambiar entre modo claro y oscuro" aria-label="Cambiar tema">☾</button>
+  </div>
+</header>
+
+<main>
+  <!-- LIBRARY -->
+  <section id="libView">
+    <div class="hero"><h2>Elige un test</h2>
+      <p class="hint">Practica con los tests de la biblioteca o importa el tuyo (.json). Lo que importes solo vive en tu navegador y desaparece al cerrar la pestaña.</p></div>
+    <div id="lib" class="grid"></div>
+    <div class="card drop no-print" id="drop"><b>Importar un test</b><span class="hint">Arrastra un archivo .json aquí o</span>
+      <button id="importBtn" class="primary">Elegir archivo</button>
+      <input id="importFile" type="file" accept=".json,application/json" hidden></div>
+  </section>
+
+<section id="editView" class="hidden">
+    <div class="toolbar no-print">
+      <button id="exportBtn" title="Descargar como JSON">Exportar</button>
+      <button id="printBtn">Imprimir</button>
+      <button id="clearBtn" class="danger">Nuevo</button>
+    </div>
+    <div class="card">
+      <label class="lbl" for="title">Título del test</label>
+      <input id="title" type="text" placeholder="p. ej. Test del tema 3">
+      <label class="lbl" for="desc" style="margin-top:10px">Instrucciones (opcional)</label>
+      <textarea id="desc" placeholder="Responde todas las preguntas…"></textarea>
+      <div class="row" style="margin-top:10px">
+        <label class="row hint"><input type="checkbox" id="shuffleQ"> Barajar preguntas</label>
+        <label class="row hint"><input type="checkbox" id="shuffleO"> Barajar opciones</label>
+        <label class="row hint"><input type="checkbox" id="instant"> Mostrar la respuesta al instante</label>
+      </div>
+    </div>
+    <div id="questions"></div>
+    <div class="add-row no-print">
+      <button class="primary" data-add="mc">+ Opción múltiple</button>
+      <button class="primary" data-add="tf">+ Verdadero / Falso</button>
+    </div>
+    <p class="hint" style="text-align:center;margin-top:12px" id="summary"></p>
+  </section>
+
+  <!-- TAKE MODE -->
+  <section id="takeView" class="hidden">
+    <div class="card">
+      <h2 id="tTitle" style="margin:0 0 4px"></h2>
+      <p id="tDesc" class="hint qtext" style="margin:0"></p>
+    </div>
+    <div class="card" id="setup">
+      <h3 style="margin:0 0 10px">Configura tu sesión</h3>
+      <div id="topics" class="chips"></div>
+      <div class="row" style="margin-top:12px"><label class="hint row">Nº de preguntas <input id="nQ" type="number" min="1" class="pts"></label><span class="hint" id="avail"></span></div>
+      <label class="row hint" style="margin-top:10px"><input type="checkbox" id="instant2"> Corregir al instante (modo estudio)</label>
+      <button id="startTake" class="primary" style="margin-top:14px">Empezar</button>
+    </div>
+    <form id="takeForm" class="hidden"></form>
+    <div class="card no-print hidden" id="takeFooter">
+      <div class="row">
+        <div id="scoreBox" class="spacer"></div>
+        <button id="resetTake" type="button">Cambiar ajustes</button>
+        <button id="submitTake" type="button" class="primary">Corregir</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  const STORE = "test-builder-draft";
+  const $ = s => document.querySelector(s);
+  const uid = () => Math.random().toString(36).slice(2, 10);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  const blank = () => ({ title: "", desc: "", shuffleQ: false, shuffleO: false, instant: false, questions: [] });
+  let test = load();
+  let mode = "edit";
+  let order = null; // take-mode order
+
+  function load() {
+    try { const d = JSON.parse(sessionStorage.getItem(STORE)); if (d && Array.isArray(d.questions)) return d; } catch {}
+    return blank();
+  }
+  function save() { try { sessionStorage.setItem(STORE, JSON.stringify(test)); } catch {} updateSummary(); }
+
+  function newQuestion(type) {
+    return type === "mc"
+      ? { id: uid(), type, text: "", points: 1, multi: false, options: [{ id: uid(), text: "", correct: true }, { id: uid(), text: "", correct: false }, { id: uid(), text: "", correct: false }, { id: uid(), text: "", correct: false }] }
+      : { id: uid(), type, text: "", points: 1, answer: true };
+  }
+
+  /* ---------- EDIT ---------- */
+  function renderEdit() {
+    $("#title").value = test.title;
+    $("#desc").value = test.desc;
+    $("#shuffleQ").checked = !!test.shuffleQ;
+    $("#shuffleO").checked = !!test.shuffleO;
+    $("#instant").checked = !!test.instant;
+    const box = $("#questions");
+    if (!test.questions.length) { box.innerHTML = `<div class="card empty">Aún no hay preguntas. Añade una abajo.</div>`; updateSummary(); return; }
+    box.innerHTML = test.questions.map((q, i) => `
+      <div class="card" data-q="${q.id}">
+        <div class="q-head">
+          <span class="q-num">Q${i + 1}</span>
+          <span class="tag">${q.type === "mc" ? "Opción múltiple" : "Verdadero / Falso"}</span>
+          <input class="topic" type="text" data-f="topic" value="${esc(q.topic || "")}" placeholder="Tema" title="Tema (para filtrar al hacer el test)">
+          <span class="spacer"></span>
+          <label class="hint row">Puntos <input class="pts" type="number" min="0" step="0.5" value="${q.points}" data-f="points"></label>
+          <button class="icon" data-act="up" ${i === 0 ? "disabled" : ""} title="Subir">↑</button>
+          <button class="icon" data-act="down" ${i === test.questions.length - 1 ? "disabled" : ""} title="Bajar">↓</button>
+          <button class="icon" data-act="dup" title="Duplicar">⧉</button>
+          <button class="icon danger" data-act="del" title="Borrar">✕</button>
+        </div>
+        <textarea data-f="text" placeholder="Texto de la pregunta">${esc(q.text)}</textarea>
+        ${q.type === "mc" ? `
+          <label class="hint row" style="margin-top:8px"><input type="checkbox" data-f="multi" ${q.multi ? "checked" : ""}> Permitir varias respuestas correctas</label>
+          ${q.options.map((o, j) => `
+            <div class="opt ${o.correct ? "correct" : ""}" data-o="${o.id}">
+              <input type="${q.multi ? "checkbox" : "radio"}" name="c-${q.id}" ${o.correct ? "checked" : ""} data-f="correct" title="Marcar como correcta">
+              <input type="text" value="${esc(o.text)}" placeholder="Opción ${String.fromCharCode(65 + j)}" data-f="otext">
+              <button class="icon danger" data-act="odel" ${q.options.length <= 2 ? "disabled" : ""} title="Quitar opción">✕</button>
+            </div>`).join("")}
+          <div style="margin-top:8px"><button data-act="oadd">+ Opción</button> <span class="hint">Marca ${q.multi ? "las correctas" : "la correcta"} a la izquierda.</span></div>
+        ` : `
+          <div class="tf">
+            <label class="row"><input type="radio" name="tf-${q.id}" value="true" ${q.answer ? "checked" : ""} data-f="answer"> Verdadero</label>
+            <label class="row"><input type="radio" name="tf-${q.id}" value="false" ${!q.answer ? "checked" : ""} data-f="answer"> Falso</label>
+            <span class="hint">← respuesta correcta</span>
+          </div>
+        `}
+      </div>`).join("");
+    updateSummary();
+  }
+
+  function updateSummary() {
+    const n = test.questions.length;
+    const pts = test.questions.reduce((s, q) => s + (+q.points || 0), 0);
+    $("#summary").textContent = n ? `${n} pregunta${n > 1 ? "s" : ""} · ${pts} punto${pts !== 1 ? "s" : ""} en total` : "";
+  }
+
+  const findQ = el => { const c = el.closest("[data-q]"); return c && test.questions.find(q => q.id === c.dataset.q); };
+
+  $("#questions").addEventListener("input", e => {
+    const q = findQ(e.target); if (!q) return;
+    const f = e.target.dataset.f;
+    if (f === "text") q.text = e.target.value;
+    else if (f === "topic") q.topic = e.target.value.trim();
+    else if (f === "points") q.points = Math.max(0, parseFloat(e.target.value) || 0);
+    else if (f === "otext") q.options.find(o => o.id === e.target.closest("[data-o]").dataset.o).text = e.target.value;
+    save();
+  });
+
+  $("#questions").addEventListener("change", e => {
+    const q = findQ(e.target); if (!q) return;
+    const f = e.target.dataset.f;
+    if (f === "answer") q.answer = e.target.value === "true";
+    else if (f === "multi") {
+      q.multi = e.target.checked;
+      if (!q.multi) { let found = false; q.options.forEach(o => { if (o.correct && !found) found = true; else o.correct = false; }); if (!found) q.options[0].correct = true; }
+      renderEdit();
+    } else if (f === "correct") {
+      const oid = e.target.closest("[data-o]").dataset.o;
+      q.options.forEach(o => { if (o.id === oid) o.correct = q.multi ? e.target.checked : true; else if (!q.multi) o.correct = false; });
+      renderEdit();
+    }
+    save();
+  });
+
+  $("#questions").addEventListener("click", e => {
+    const b = e.target.closest("button[data-act]"); if (!b) return;
+    const q = findQ(b); const i = test.questions.indexOf(q); const qs = test.questions;
+    switch (b.dataset.act) {
+      case "up": [qs[i - 1], qs[i]] = [qs[i], qs[i - 1]]; break;
+      case "down": [qs[i + 1], qs[i]] = [qs[i], qs[i + 1]]; break;
+      case "dup": { const c = structuredClone(q); c.id = uid(); c.options?.forEach(o => o.id = uid()); qs.splice(i + 1, 0, c); break; }
+      case "del": if (!confirm(`¿Borrar la pregunta ${i + 1}?`)) return; qs.splice(i, 1); break;
+      case "oadd": q.options.push({ id: uid(), text: "", correct: false }); break;
+      case "odel": {
+        const oid = b.closest("[data-o]").dataset.o;
+        const wasCorrect = q.options.find(o => o.id === oid).correct;
+        q.options = q.options.filter(o => o.id !== oid);
+        if (wasCorrect && !q.options.some(o => o.correct)) q.options[0].correct = true;
+        break;
+      }
+    }
+    save(); renderEdit();
+  });
+
+  document.querySelectorAll("[data-add]").forEach(b => b.addEventListener("click", () => {
+    test.questions.push(newQuestion(b.dataset.add)); save(); renderEdit();
+    const last = $("#questions").lastElementChild; last?.scrollIntoView({ behavior: "smooth", block: "center" }); last?.querySelector("textarea")?.focus();
+  }));
+
+  $("#title").addEventListener("input", e => { test.title = e.target.value; save(); });
+  $("#desc").addEventListener("input", e => { test.desc = e.target.value; save(); });
+  $("#shuffleQ").addEventListener("change", e => { test.shuffleQ = e.target.checked; save(); });
+  $("#shuffleO").addEventListener("change", e => { test.shuffleO = e.target.checked; save(); });
+  $("#instant").addEventListener("change", e => { test.instant = e.target.checked; save(); });
+
+  /* ---------- TAKE ---------- */
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  function startTake(list) {
+    $("#setup").classList.add("hidden"); $("#takeForm").classList.remove("hidden");
+    $("#tTitle").textContent = test.title || "Test sin título";
+    $("#tDesc").textContent = test.desc;
+    $("#scoreBox").innerHTML = "";
+    $("#submitTake").disabled = false;
+    const qs = test.shuffleQ ? shuffle(list) : list;
+    order = qs.map(q => ({ q, opts: q.type === "mc" ? (test.shuffleO ? shuffle(q.options) : q.options) : null }));
+    if (!order.length) { $("#takeForm").innerHTML = `<div class="card empty">Este test aún no tiene preguntas.</div>`; $("#takeFooter").classList.add("hidden"); return; }
+    $("#takeFooter").classList.remove("hidden");
+    $("#takeForm").innerHTML = order.map(({ q, opts }, i) => `
+      <div class="card" data-q="${q.id}">
+        <div class="q-head"><span class="q-num">${i + 1}.</span>${q.topic ? `<span class="tag">${esc(q.topic)}</span>` : ""}<span class="spacer"></span><span class="hint">${q.points} pt${q.points != 1 ? "s" : ""}</span><span class="result"></span></div>
+        <p class="qtext">${esc(q.text) || "<em class='hint'>(pregunta sin texto)</em>"}</p>
+        ${q.type === "mc" ? `
+          ${q.multi ? `<p class="hint" style="margin:0">Selecciona todas las correctas.</p>` : ""}
+          ${opts.map((o, j) => `
+            <label class="choice" data-o="${o.id}">
+              <input type="${q.multi ? "checkbox" : "radio"}" name="a-${q.id}" value="${o.id}">
+              <span><b>${String.fromCharCode(65 + j)}.</b> ${esc(o.text)}</span>
+            </label>`).join("")}
+          ${test.instant && q.multi ? `<div style="margin-top:8px"><button type="button" data-check>Comprobar</button></div>` : ""}
+        ` : `
+          <label class="choice" data-o="true"><input type="radio" name="a-${q.id}" value="true"><span>Verdadero</span></label>
+          <label class="choice" data-o="false"><input type="radio" name="a-${q.id}" value="false"><span>Falso</span></label>
+        `}
+      </div>`).join("");
+  }
+
+  // Grades one question card, reveals the answer and locks it. Returns { ok, answered }.
+  function gradeQuestion(q) {
+    const card = $("#takeForm").querySelector(`[data-q="${q.id}"]`);
+    const picked = [...card.querySelectorAll("input:checked")].map(i => i.value);
+    const correctSet = q.type === "mc" ? q.options.filter(o => o.correct).map(o => o.id) : [String(q.answer)];
+    const ok = picked.length === correctSet.length && picked.every(p => correctSet.includes(p));
+    card.querySelectorAll(".choice").forEach(c => {
+      const id = c.dataset.o;
+      c.classList.toggle("is-correct", correctSet.includes(id));
+      c.classList.toggle("is-wrong", picked.includes(id) && !correctSet.includes(id));
+    });
+    card.querySelectorAll("input").forEach(i => i.disabled = true);
+    card.querySelector("[data-check]")?.remove();
+    const r = card.querySelector(".result");
+    r.className = "result " + (ok ? "ok" : "bad");
+    r.textContent = ok ? "✓ Correcta" : picked.length ? "✗ Incorrecta" : "✗ Sin responder";
+    return { ok, answered: picked.length > 0 };
+  }
+
+  // Instant feedback: single-answer questions grade on selection; multi-answer ones via "Check answer".
+  $("#takeForm").addEventListener("change", e => {
+    prog(); if (!test.instant) return;
+    const q = findQ(e.target);
+    if (q && !(q.type === "mc" && q.multi)) gradeQuestion(q);
+  });
+  $("#takeForm").addEventListener("click", e => {
+    const b = e.target.closest("[data-check]"); if (!b) return;
+    const q = findQ(b);
+    if (!b.closest("[data-q]").querySelector("input:checked")) { alert("Marca al menos una opción."); return; }
+    gradeQuestion(q);
+  });
+
+  function grade() {
+    let earned = 0, total = 0, unanswered = 0; lastWrong = [];
+    order.forEach(({ q }) => {
+      const { ok, answered } = gradeQuestion(q);
+      if (!answered) unanswered++; if (!ok) lastWrong.push(q);
+      total += +q.points || 0; if (ok) earned += +q.points || 0;
+    });
+    const pct = total ? Math.round(earned / total * 100) : 0;
+    $("#scoreBox").innerHTML = `<div class="score">${earned} / ${total} (${pct}%)</div>${unanswered ? `<div class="hint">${unanswered} sin responder</div>` : ""}${lastWrong.length ? `<button type="button" id="retryWrong" style="margin-top:6px">Repasar falladas (${lastWrong.length})</button>` : ""}`;
+    $("#submitTake").disabled = true;
+    $("#scoreBox").scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  $("#submitTake").addEventListener("click", () => {
+    const answered = order.filter(({ q }) => $("#takeForm").querySelector(`[name="a-${q.id}"]:checked`)).length;
+    if (answered < order.length && !confirm(`Hay ${order.length - answered} pregunta(s) sin responder. ¿Corregir igualmente?`)) return;
+    grade();
+  });
+  $("#resetTake").addEventListener("click", () => { showSetup(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+  $("#scoreBox").addEventListener("click", e => { if (e.target.id === "retryWrong") { startTake(lastWrong); window.scrollTo(0, 0); } });
+
+  /* ---------- SETUP ---------- */
+  let lastWrong = [];
+  function prog() {
+    if ($("#submitTake").disabled) return;
+    const n = order.filter(({ q }) => $("#takeForm").querySelector(`[name="a-${q.id}"]:checked`)).length;
+    $("#scoreBox").innerHTML = `<span class="hint">Respondidas ${n}/${order.length}</span>`;
+  }
+  function pool() {
+    const on = [...document.querySelectorAll("#topics input:checked")].map(i => i.value);
+    const has = !!document.querySelector("#topics input");
+    return test.questions.filter(q => !has || !q.topic || on.includes(q.topic));
+  }
+  function updateAvail() {
+    const p = pool().length, n = $("#nQ"); n.max = p;
+    $("#avail").textContent = `de ${p} disponibles`;
+    if (!n.value || +n.value > p) n.value = Math.min(20, p);
+  }
+  function showSetup() {
+    $("#tTitle").textContent = test.title || "Test sin título"; $("#tDesc").textContent = test.desc;
+    const tp = [...new Set(test.questions.map(q => q.topic).filter(Boolean))];
+    $("#topics").innerHTML = tp.map(t => `<label class="chip"><input type="checkbox" value="${esc(t)}" checked> ${esc(t)} <small>${test.questions.filter(q => q.topic === t).length}</small></label>`).join("");
+    $("#instant2").checked = !!test.instant; $("#nQ").value = "";
+    $("#setup").classList.remove("hidden"); $("#takeForm").classList.add("hidden"); $("#takeFooter").classList.add("hidden");
+    $("#startTake").disabled = !test.questions.length;
+    $("#avail").textContent = test.questions.length ? "" : "Este test aún no tiene preguntas.";
+    if (test.questions.length) updateAvail();
+  }
+  $("#topics").addEventListener("change", updateAvail);
+  $("#instant2").addEventListener("change", e => { test.instant = e.target.checked; save(); });
+  $("#startTake").addEventListener("click", () => {
+    const p = pool(); if (!p.length) { alert("Elige al menos un tema."); return; }
+    const n = Math.min(p.length, Math.max(1, parseInt($("#nQ").value) || 1));
+    let pick = shuffle(p).slice(0, n);
+    if (!test.shuffleQ) pick.sort((a, b) => test.questions.indexOf(a) - test.questions.indexOf(b));
+    startTake(pick); window.scrollTo(0, 0);
+  });
+
+  /* ---------- LIBRARY ---------- */
+  const imported = []; let bundled = [], libState = "loading";
+  function norm(d) {
+    if (!d || !Array.isArray(d.questions)) throw new Error("falta la lista «questions»");
+    d.questions.forEach(q => {
+      q.id ||= uid(); q.points ??= 1; q.text = String(q.text ?? "");
+      const m = !q.topic && q.text.match(/^\s*\[([^\]]+)\]\s*/);
+      if (m) { q.topic = m[1]; q.text = q.text.slice(m[0].length); }
+      if (q.type === "mc") { q.options = (q.options || []).map(o => ({ id: o.id || uid(), text: o.text || "", correct: !!o.correct })); }
+      else { q.type = "tf"; q.answer = !!q.answer; }
+    });
+    return { ...blank(), ...d };
+  }
+  async function loadLib() {
+    try {
+      const idx = await (await fetch("tests/index.json", { cache: "no-cache" })).json();
+      bundled = (await Promise.all(idx.map(f => fetch("tests/" + encodeURI(f), { cache: "no-cache" }).then(r => r.json()).then(norm).catch(() => null)))).filter(Boolean);
+      libState = "ok";
+    } catch { libState = "error"; }
+    if (mode === "lib") renderLib();
+  }
+  function renderLib() {
+    const all = [...bundled.map(t => [t, false]), ...imported.map(t => [t, true])];
+    let html = all.map(([t, imp], i) => {
+      const tp = [...new Set(t.questions.map(q => q.topic).filter(Boolean))];
+      return `<div class="card"><div class="q-head" style="margin:0">${imp ? `<span class="tag">Importado · solo en tu navegador</span>` : ""}</div>
+        <h3>${esc(t.title || "Test sin título")}</h3>
+        <p class="hint" style="margin:0">${t.questions.length} preguntas${tp.length ? ` · ${tp.length} temas` : ""}</p>
+        <p class="hint qtext" style="margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${esc(t.desc)}</p>
+        <div class="row"><button class="primary" data-open="${i}" data-m="take">Empezar</button><button data-open="${i}" data-m="edit">Ver / editar</button></div></div>`;
+    }).join("");
+    if (libState === "loading") html = `<div class="card empty">Cargando biblioteca…</div>`;
+    else if (libState === "error" && !all.length) html = `<div class="card empty">No se pudo cargar la biblioteca. Si abriste el archivo con doble clic, súbelo a GitHub Pages o usa un servidor local. Mientras tanto puedes importar un .json.</div>`;
+    $("#lib").innerHTML = html;
+    $("#lib").dataset.all = "";
+    renderLib.all = all;
+  }
+  $("#lib").addEventListener("click", e => {
+    const b = e.target.closest("[data-open]"); if (!b) return;
+    test = structuredClone(renderLib.all[+b.dataset.open][0]); save(); setMode(b.dataset.m);
+  });
+
+  /* ---------- MODE / TOOLBAR ---------- */
+  function setMode(m) {
+    mode = m;
+    document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
+    ["lib", "edit", "take"].forEach(k => $("#" + k + "View").classList.toggle("hidden", k !== m));
+    m === "edit" ? renderEdit() : m === "take" ? showSetup() : renderLib();
+    window.scrollTo(0, 0);
+  }
+  document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  $("#exportBtn").addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(test, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = (test.title.trim().replace(/[^\w\- ]+/g, "").replace(/\s+/g, "_") || "test") + ".json";
+    a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  async function importFileObj(f) {
+    try {
+      const t = norm(JSON.parse(await f.text()));
+      imported.push(t); test = structuredClone(t); save(); setMode("take");
+    } catch (err) { alert("No se pudo importar el archivo: " + err.message); }
+  }
+  $("#importBtn").addEventListener("click", () => $("#importFile").click());
+  $("#importFile").addEventListener("change", e => { const f = e.target.files[0]; e.target.value = ""; if (f) importFileObj(f); });
+  const drop = $("#drop");
+  ["dragenter", "dragover"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
+  ["dragleave", "drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("over"); }));
+  drop.addEventListener("drop", e => { const f = e.dataTransfer.files[0]; if (f) importFileObj(f); });
+
+  /* ---------- THEME ---------- */
+  const root = document.documentElement;
+  const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  const paintTheme = () => { $("#themeBtn").textContent = isDark() ? "☀" : "☾"; };
+  $("#themeBtn").addEventListener("click", () => {
+    root.dataset.theme = isDark() ? "light" : "dark";
+    try { localStorage.setItem("tb-theme", root.dataset.theme); } catch {}
+    paintTheme();
+  });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paintTheme);
+  $("#printBtn").addEventListener("click", () => window.print());
+  $("#clearBtn").addEventListener("click", () => {
+    if (test.questions.length && !confirm("¿Empezar un test nuevo? Exporta antes el actual si quieres conservarlo.")) return;
+    test = blank(); save(); setMode("edit");
+  });
+
+  paintTheme(); setMode("lib"); loadLib();
+})();
+</script>
+</body>
+</html>
