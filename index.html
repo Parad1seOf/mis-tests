@@ -91,6 +91,12 @@
   .choice { transition: border-color .15s, background .15s; }
   .choice:has(input:checked):not(.is-correct):not(.is-wrong) { border-color: var(--accent); background: var(--accent-soft); }
   #takeFooter { position: sticky; bottom: 10px; box-shadow: 0 6px 20px rgba(20,16,50,.2); }
+  .subject { margin-bottom: 18px; }
+  .subject summary { cursor: pointer; font-size: 19px; font-weight: 700; letter-spacing: -.01em; margin: 0 0 12px; list-style: none; display: flex; gap: 8px; align-items: baseline; }
+  .subject summary::-webkit-details-marker { display: none; }
+  .subject summary::before { content: "▾"; color: var(--accent); transition: transform .15s; }
+  .subject:not([open]) summary::before { transform: rotate(-90deg); }
+  .subject summary small { color: var(--muted); font-weight: 500; font-size: 14px; }
   @media print {
     header, .no-print { display: none !important; }
     body { background: #fff; color: #000; }
@@ -116,7 +122,7 @@
   <section id="libView">
     <div class="hero"><h2>Elige un test</h2>
       <p class="hint">Practica con los tests de la biblioteca o importa el tuyo (.json). Lo que importes solo vive en tu navegador y desaparece al cerrar la pestaña.</p></div>
-    <div id="lib" class="grid"></div>
+    <div id="lib"></div>
     <div class="card drop no-print" id="drop"><b>Importar un test</b><span class="hint">Arrastra un archivo .json aquí o</span>
       <button id="importBtn" class="primary">Elegir archivo</button>
       <input id="importFile" type="file" accept=".json,application/json" hidden></div>
@@ -131,6 +137,8 @@
     <div class="card">
       <label class="lbl" for="title">Título del test</label>
       <input id="title" type="text" placeholder="p. ej. Test del tema 3">
+      <label class="lbl" for="subject" style="margin-top:10px">Asignatura</label>
+      <input id="subject" type="text" placeholder="p. ej. Estudio de casos">
       <label class="lbl" for="desc" style="margin-top:10px">Instrucciones (opcional)</label>
       <textarea id="desc" placeholder="Responde todas las preguntas…"></textarea>
       <div class="row" style="margin-top:10px">
@@ -198,7 +206,7 @@
   /* ---------- EDIT ---------- */
   function renderEdit() {
     $("#title").value = test.title;
-    $("#desc").value = test.desc;
+    $("#desc").value = test.desc; $("#subject").value = test.subject || "";
     $("#shuffleQ").checked = !!test.shuffleQ;
     $("#shuffleO").checked = !!test.shuffleO;
     $("#instant").checked = !!test.instant;
@@ -298,6 +306,7 @@
   }));
 
   $("#title").addEventListener("input", e => { test.title = e.target.value; save(); });
+  $("#subject").addEventListener("input", e => { test.subject = e.target.value.trim(); save(); });
   $("#desc").addEventListener("input", e => { test.desc = e.target.value; save(); });
   $("#shuffleQ").addEventListener("change", e => { test.shuffleQ = e.target.checked; save(); });
   $("#shuffleO").addEventListener("change", e => { test.shuffleO = e.target.checked; save(); });
@@ -441,23 +450,30 @@
   async function loadLib() {
     try {
       const idx = await (await fetch("tests/index.json", { cache: "no-cache" })).json();
-      bundled = (await Promise.all(idx.map(f => fetch("tests/" + encodeURI(f), { cache: "no-cache" }).then(r => r.json()).then(norm).catch(() => null)))).filter(Boolean);
+      bundled = (await Promise.all(idx.map(e => { const o = typeof e === "string" ? { file: e } : e; return fetch("tests/" + encodeURI(o.file), { cache: "no-cache" }).then(r => r.json()).then(norm).then(t => { if (o.subject) t.subject = o.subject; return t; }).catch(() => null); }))).filter(Boolean);
       libState = "ok";
     } catch { libState = "error"; }
     if (mode === "lib") renderLib();
   }
   function renderLib() {
     const all = [...bundled.map(t => [t, false]), ...imported.map(t => [t, true])];
-    let html = all.map(([t, imp], i) => {
+    const card = ([t, imp], i) => {
       const tp = [...new Set(t.questions.map(q => q.topic).filter(Boolean))];
-      return `<div class="card"><div class="q-head" style="margin:0">${imp ? `<span class="tag">Importado · solo en tu navegador</span>` : ""}</div>
+      return `<div class="card">
         <h3>${esc(t.title || "Test sin título")}</h3>
         <p class="hint" style="margin:0">${t.questions.length} preguntas${tp.length ? ` · ${tp.length} temas` : ""}</p>
         <p class="hint qtext" style="margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${esc(t.desc)}</p>
         <div class="row"><button class="primary" data-open="${i}" data-m="take">Empezar</button><button data-open="${i}" data-m="edit">Ver / editar</button></div></div>`;
-    }).join("");
-    if (libState === "loading") html = `<div class="card empty">Cargando biblioteca…</div>`;
-    else if (libState === "error" && !all.length) html = `<div class="card empty">No se pudo cargar la biblioteca. Si abriste el archivo con doble clic, súbelo a GitHub Pages o usa un servidor local. Mientras tanto puedes importar un .json.</div>`;
+    };
+    const groups = new Map();
+    all.forEach((x, i) => {
+      const k = x[1] ? "Importados · solo en tu navegador" : (x[0].subject || "Sin asignatura");
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(card(x, i));
+    });
+    let html = [...groups].map(([k, cs]) => `<details class="subject" open><summary>${esc(k)} <small>${cs.length}</small></summary><div class="grid">${cs.join("")}</div></details>`).join("");
+    if (libState === "loading") html = `<div class="card empty" style="margin-bottom:14px">Cargando biblioteca…</div>`;
+    else if (libState === "error" && !all.length) html = `<div class="card empty" style="margin-bottom:14px">No se pudo cargar la biblioteca. Si abriste el archivo con doble clic, súbelo a GitHub Pages o usa un servidor local. Mientras tanto puedes importar un .json.</div>`;
     $("#lib").innerHTML = html;
     $("#lib").dataset.all = "";
     renderLib.all = all;
