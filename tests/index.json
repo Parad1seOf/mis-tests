@@ -1,3 +1,10 @@
 [
-  { "file": "test_temas4-6.json", "subject": "Empreses. Estudi de casos" }
+  {
+    "file": "test_temas4-6.json",
+    "subject": "Empreses. Estudi de casos"
+  },
+  {
+    "file": "test1_analisis_de_dades.json",
+    "subject": "Anàlisi de Dades"
+  }
 ]

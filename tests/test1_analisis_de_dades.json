@@ -1,0 +1,415 @@
+{
+ "title": "Test 1 · Anàlisi de Dades",
+ "desc": "Confusion matrix, decision trees, regression and K-NN. Each question is worth 1 point and has a single correct answer.",
+ "shuffleQ": false,
+ "shuffleO": false,
+ "instant": false,
+ "questions": [
+  {
+   "id": "q001",
+   "type": "mc",
+   "text": "Given the confusion matrix, the overall accuracy is:",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "table": [
+    [
+     "",
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "a",
+     10,
+     2,
+     0,
+     0
+    ],
+    [
+     "b",
+     1,
+     15,
+     0,
+     1
+    ],
+    [
+     "c",
+     0,
+     2,
+     12,
+     2
+    ],
+    [
+     "d",
+     3,
+     3,
+     0,
+     29
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference",
+   "options": [
+    {
+     "id": "q001o1",
+     "text": "82.5%",
+     "correct": true
+    },
+    {
+     "id": "q001o2",
+     "text": "71.4%",
+     "correct": false
+    },
+    {
+     "id": "q001o3",
+     "text": "66.0%",
+     "correct": false
+    },
+    {
+     "id": "q001o4",
+     "text": "80.0%",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q002",
+   "type": "mc",
+   "text": "Given the confusion matrix, the accuracy of class c is:",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "table": [
+    [
+     "",
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "a",
+     10,
+     2,
+     0,
+     0
+    ],
+    [
+     "b",
+     1,
+     15,
+     0,
+     1
+    ],
+    [
+     "c",
+     0,
+     2,
+     12,
+     2
+    ],
+    [
+     "d",
+     3,
+     3,
+     0,
+     29
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference",
+   "options": [
+    {
+     "id": "q002o1",
+     "text": "100%",
+     "correct": true
+    },
+    {
+     "id": "q002o2",
+     "text": "75%",
+     "correct": false
+    },
+    {
+     "id": "q002o3",
+     "text": "12%",
+     "correct": false
+    },
+    {
+     "id": "q002o4",
+     "text": "0%",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q003",
+   "type": "mc",
+   "text": "In a decision tree, what does each internal node represent?",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q003o1",
+     "text": "A final prediction.",
+     "correct": false
+    },
+    {
+     "id": "q003o2",
+     "text": "A question about one feature.",
+     "correct": true
+    },
+    {
+     "id": "q003o3",
+     "text": "A training error.",
+     "correct": false
+    },
+    {
+     "id": "q003o4",
+     "text": "A random guess.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q004",
+   "type": "mc",
+   "text": "What is found at the leaves of a decision tree?",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q004o1",
+     "text": "More questions.",
+     "correct": false
+    },
+    {
+     "id": "q004o2",
+     "text": "The final decision / prediction.",
+     "correct": true
+    },
+    {
+     "id": "q004o3",
+     "text": "The input error.",
+     "correct": false
+    },
+    {
+     "id": "q004o4",
+     "text": "The splitting formula.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q005",
+   "type": "mc",
+   "text": "Which of the following sentences is true regarding classification and regression?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q005o1",
+     "text": "Both in regression and classification, the dependent variable is numerical.",
+     "correct": false
+    },
+    {
+     "id": "q005o2",
+     "text": "Both regression and classification can be assessed with R².",
+     "correct": false
+    },
+    {
+     "id": "q005o3",
+     "text": "In regression, the dependent variable is numerical and in classification, categorical.",
+     "correct": true
+    },
+    {
+     "id": "q005o4",
+     "text": "Regression analysis requires omission of categorical variables.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q006",
+   "type": "mc",
+   "text": "In a regression model, if R² = 0.70, how should you interpret it?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q006o1",
+     "text": "70% of the independent variables is predicted correctly.",
+     "correct": false
+    },
+    {
+     "id": "q006o2",
+     "text": "70% of the variance in the dependent variable is explained by the model.",
+     "correct": true
+    },
+    {
+     "id": "q006o3",
+     "text": "The correlation is 0.70.",
+     "correct": false
+    },
+    {
+     "id": "q006o4",
+     "text": "A negative slope.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q007",
+   "type": "mc",
+   "text": "In a linear regression model, what does an R² value of 0 mean?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q007o1",
+     "text": "Perfect fit.",
+     "correct": false
+    },
+    {
+     "id": "q007o2",
+     "text": "A strong correlation between the dependent variable and the independent variable.",
+     "correct": false
+    },
+    {
+     "id": "q007o3",
+     "text": "The independent variable does not influence the dependent variable.",
+     "correct": true
+    },
+    {
+     "id": "q007o4",
+     "text": "A negative slope.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q008",
+   "type": "mc",
+   "text": "Select the correct answer regarding dummy variables in regression analysis:",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q008o1",
+     "text": "Dummy variables are variables that are originally categorical and part of the independent set of variables in a regression model.",
+     "correct": true
+    },
+    {
+     "id": "q008o2",
+     "text": "Dummy variables are numerical variables whose coefficient is equal to 0.",
+     "correct": false
+    },
+    {
+     "id": "q008o3",
+     "text": "Dummy variables are numerical variables that have no significance in the regression model.",
+     "correct": false
+    },
+    {
+     "id": "q008o4",
+     "text": "Dummy variables are categorical variables that are called “dummy” because they can’t be included in a regression model.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q009",
+   "type": "mc",
+   "text": "Select the correct answer regarding linear regression analysis:",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q009o1",
+     "text": "The intercept of the linear model is always 0.",
+     "correct": false
+    },
+    {
+     "id": "q009o2",
+     "text": "Linear regression always produces a perfect fit to the data if enough points are provided.",
+     "correct": false
+    },
+    {
+     "id": "q009o3",
+     "text": "An algorithm called Ordinary Least Squares is in charge of computing the best values for the coefficients so that the line fits the points of the dataset with the minimum possible error.",
+     "correct": true
+    },
+    {
+     "id": "q009o4",
+     "text": "The coefficients of the regression line are always positive.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q010",
+   "type": "mc",
+   "text": "In K-NN classification, what is the role of K?",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q010o1",
+     "text": "It chooses which features are included in the model.",
+     "correct": false
+    },
+    {
+     "id": "q010o2",
+     "text": "It fixes the number of classes in the data set.",
+     "correct": false
+    },
+    {
+     "id": "q010o3",
+     "text": "It determines how many nearest neighbors vote to assign the class.",
+     "correct": true
+    },
+    {
+     "id": "q010o4",
+     "text": "It sets the learning rate of the algorithm.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q011",
+   "type": "mc",
+   "text": "The K-NN algorithm classifies an example based on:",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q011o1",
+     "text": "Clustering",
+     "correct": false
+    },
+    {
+     "id": "q011o2",
+     "text": "Heuristics",
+     "correct": false
+    },
+    {
+     "id": "q011o3",
+     "text": "The minority class",
+     "correct": false
+    },
+    {
+     "id": "q011o4",
+     "text": "Similarity",
+     "correct": true
+    }
+   ]
+  }
+ ]
+}
