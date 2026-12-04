@@ -6,5 +6,13 @@
   {
     "file": "test1_analisis_de_dades.json",
     "subject": "Anàlisi de Dades"
+  },
+  {
+    "file": "test2_analisis_de_dades.json",
+    "subject": "Anàlisi de Dades"
+  },
+  {
+    "file": "test3_analisis_de_dades.json",
+    "subject": "Anàlisi de Dades"
   }
 ]

@@ -1,0 +1,357 @@
+{
+ "title": "Test 2 · Anàlisi de Dades (Fundamentos, Estadística y Métricas)",
+ "desc": "CRISP-DM, Descriptive Statistics, Visualization, Game Metrics and Inferential Statistics. Each question is worth 1 point and has a single correct answer.",
+ "shuffleQ": false,
+ "shuffleO": false,
+ "instant": false,
+ "questions": [
+  {
+   "id": "q001",
+   "type": "mc",
+   "text": "According to the CRISP-DM methodology, what are the six phases of the Data Mining life cycle in order?",
+   "topic": "Introduction & CRISP-DM",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q001o1",
+     "text": "Business Understanding, Data Understanding, Data Preparation, Modeling, Evaluation, Deployment.",
+     "correct": true
+    },
+    {
+     "id": "q001o2",
+     "text": "Data Collection, Data Cleaning, Feature Selection, Modeling, Testing, Maintenance.",
+     "correct": false
+    },
+    {
+     "id": "q001o3",
+     "text": "Business Understanding, Modeling, Data Preparation, Evaluation, Visualization, Deployment.",
+     "correct": false
+    },
+    {
+     "id": "q001o4",
+     "text": "Data Understanding, Business Understanding, Data Transformation, Clustering, Validation, Reporting.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q002",
+   "type": "mc",
+   "text": "Which of the following is considered a 'Robust' measure of central tendency because it is NOT affected by extreme values (outliers)?",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q002o1",
+     "text": "Mean",
+     "correct": false
+    },
+    {
+     "id": "q002o2",
+     "text": "Median",
+     "correct": true
+    },
+    {
+     "id": "q002o3",
+     "text": "Range",
+     "correct": false
+    },
+    {
+     "id": "q002o4",
+     "text": "Standard Deviation",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q003",
+   "type": "mc",
+   "text": "According to Tukey's rule, how are outliers detected in a dataset?",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q003o1",
+     "text": "Values below Q1 - 1.5 × IQR or above Q3 + 1.5 × IQR.",
+     "correct": true
+    },
+    {
+     "id": "q003o2",
+     "text": "Values below Mean - 2 × SD or above Mean + 2 × SD.",
+     "correct": false
+    },
+    {
+     "id": "q003o3",
+     "text": "Values below Min + 1.5 × Range or above Max - 1.5 × Range.",
+     "correct": false
+    },
+    {
+     "id": "q003o4",
+     "text": "Values outside the interval [Q1, Q3].",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q004",
+   "type": "mc",
+   "text": "Which type of visualization is best suited to represent the flow, movement, or budget allocation from one state to another using arrows whose width is proportional to the flow rate?",
+   "topic": "Data Visualization",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q004o1",
+     "text": "Boxplot",
+     "correct": false
+    },
+    {
+     "id": "q004o2",
+     "text": "Histogram",
+     "correct": false
+    },
+    {
+     "id": "q004o3",
+     "text": "Sankey diagram",
+     "correct": true
+    },
+    {
+     "id": "q004o4",
+     "text": "Scatter plot",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q005",
+   "type": "mc",
+   "text": "In an experimental design where a researcher randomly assigns participants into a 'treatment' group and a 'control' group to measure the effect of an intervention, what method is being used?",
+   "topic": "Research Methodology",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q005o1",
+     "text": "Longitudinal Analysis",
+     "correct": false
+    },
+    {
+     "id": "q005o2",
+     "text": "Comparative Analysis",
+     "correct": false
+    },
+    {
+     "id": "q005o3",
+     "text": "Randomised Controlled Trial (RCT)",
+     "correct": true
+    },
+    {
+     "id": "q005o4",
+     "text": "Clustering Analysis",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q006",
+   "type": "mc",
+   "text": "In Game Analytics, how are 'Source', 'Sink', and 'Flow' defined in the context of in-game economy?",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q006o1",
+     "text": "Sources are where users spend currency, Sinks are where users earn currency, and Flow is the conversion rate.",
+     "correct": false
+    },
+    {
+     "id": "q006o2",
+     "text": "Sources are where users earn virtual currency, Sinks are where users spend it, and Flow is the total balance of earned and spent currency.",
+     "correct": true
+    },
+    {
+     "id": "q006o3",
+     "text": "Sources are new user acquisitions, Sinks are churned users, and Flow is the DAU/MAU ratio.",
+     "correct": false
+    },
+    {
+     "id": "q006o4",
+     "text": "Sources are level starts, Sinks are level fails, and Flow is level completion time.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q007",
+   "type": "mc",
+   "text": "A free-to-play game has 50,000 active users in a month, 2,500 paying users, and generates $10,000 in total revenue during that month. What are the Conversion Rate, ARPU, and ARPPU respectively?",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q007o1",
+     "text": "Conversion Rate = 5%, ARPU = $0.20, ARPPU = $4.00",
+     "correct": true
+    },
+    {
+     "id": "q007o2",
+     "text": "Conversion Rate = 20%, ARPU = $4.00, ARPPU = $0.20",
+     "correct": false
+    },
+    {
+     "id": "q007o3",
+     "text": "Conversion Rate = 5%, ARPU = $4.00, ARPPU = $0.20",
+     "correct": false
+    },
+    {
+     "id": "q007o4",
+     "text": "Conversion Rate = 2.5%, ARPU = $0.50, ARPPU = $10.00",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q008",
+   "type": "mc",
+   "text": "Given the cohort table below, what is the overall Day 7 retention rate (d7) and the overall Day 7 churn rate?",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "table": [
+    [
+     "Cohort",
+     "New Users (Day 0)",
+     "Day 7 Active"
+    ],
+    [
+     "Day 1",
+     "200",
+     "80"
+    ],
+    [
+     "Day 2",
+     "300",
+     "70"
+    ]
+   ],
+   "tableCaption": "Cohort retention data",
+   "options": [
+    {
+     "id": "q008o1",
+     "text": "d7 Retention = 30%, Churn Rate = 70%",
+     "correct": true
+    },
+    {
+     "id": "q008o2",
+     "text": "d7 Retention = 31.67%, Churn Rate = 68.33%",
+     "correct": false
+    },
+    {
+     "id": "q008o3",
+     "text": "d7 Retention = 70%, Churn Rate = 30%",
+     "correct": false
+    },
+    {
+     "id": "q008o4",
+     "text": "d7 Retention = 15%, Churn Rate = 85%",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q009",
+   "type": "mc",
+   "text": "In statistical hypothesis testing, when do we reject the Null Hypothesis (H0) using the p-value approach?",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q009o1",
+     "text": "When p-value > significance level (α).",
+     "correct": false
+    },
+    {
+     "id": "q009o2",
+     "text": "When p-value < significance level (α).",
+     "correct": true
+    },
+    {
+     "id": "q009o3",
+     "text": "When p-value = confidence level (1 - α).",
+     "correct": false
+    },
+    {
+     "id": "q009o4",
+     "text": "Whenever the sample mean is greater than 0.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q010",
+   "type": "mc",
+   "text": "Which statistical distribution should be used for one-sample hypothesis testing when the sample size is small (n < 30) and the population standard deviation (σ) is unknown?",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q010o1",
+     "text": "Standard Normal distribution (Z)",
+     "correct": false
+    },
+    {
+     "id": "q010o2",
+     "text": "Student's t-distribution with n - 1 degrees of freedom",
+     "correct": true
+    },
+    {
+     "id": "q010o3",
+     "text": "Uniform distribution",
+     "correct": false
+    },
+    {
+     "id": "q010o4",
+     "text": "Student's t-distribution with n + 1 degrees of freedom",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q011",
+   "type": "mc",
+   "text": "In R, you want to run an A/B test to check if the same group of 15 players improved their reaction times AFTER a training session compared to BEFORE. Which test should you apply?",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "q011o1",
+     "text": "Two-sample t-test for independent (non-paired) samples.",
+     "correct": false
+    },
+    {
+     "id": "q011o2",
+     "text": "Two-sample paired t-test (paired = TRUE).",
+     "correct": true
+    },
+    {
+     "id": "q011o3",
+     "text": "K-means clustering with K = 2.",
+     "correct": false
+    },
+    {
+     "id": "q011o4",
+     "text": "One-sample Z-test with known population variance.",
+     "correct": false
+    }
+   ]
+  }
+ ]
+}
