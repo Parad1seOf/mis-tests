@@ -97,6 +97,10 @@
   .subject summary::before { content: "▾"; color: var(--accent); transition: transform .15s; }
   .subject:not([open]) summary::before { transform: rotate(-90deg); }
   .subject summary small { color: var(--muted); font-weight: 500; font-size: 14px; }
+  .qtable-wrap { overflow-x: auto; margin: 4px 0 10px; }
+  .qtable { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .qtable th, .qtable td { border: 1px solid var(--border); padding: 5px 16px; text-align: center; min-width: 40px; }
+  .qtable th { background: var(--accent-soft); color: var(--accent); }
   @media print {
     header, .no-print { display: none !important; }
     body { background: #fff; color: #000; }
@@ -186,6 +190,7 @@
   const uid = () => Math.random().toString(36).slice(2, 10);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+  const tbl = q => !q.table ? "" : `<div class="qtable-wrap">${q.tableCaption ? `<div class="hint">${esc(q.tableCaption)}</div>` : ""}<table class="qtable">${q.table.map((r, i) => `<tr>${r.map((c, j) => { const t = i === 0 || j === 0 ? "th" : "td"; return `<${t}>${esc(String(c))}</${t}>`; }).join("")}</tr>`).join("")}</table></div>`;
   const blank = () => ({ title: "", desc: "", shuffleQ: false, shuffleO: false, instant: false, questions: [] });
   let test = load();
   let mode = "edit";
@@ -225,7 +230,7 @@
           <button class="icon" data-act="dup" title="Duplicar">⧉</button>
           <button class="icon danger" data-act="del" title="Borrar">✕</button>
         </div>
-        <textarea data-f="text" placeholder="Texto de la pregunta">${esc(q.text)}</textarea>
+        <textarea data-f="text" placeholder="Texto de la pregunta">${esc(q.text)}</textarea>${tbl(q)}
         ${q.type === "mc" ? `
           <label class="hint row" style="margin-top:8px"><input type="checkbox" data-f="multi" ${q.multi ? "checked" : ""}> Permitir varias respuestas correctas</label>
           ${q.options.map((o, j) => `
@@ -328,7 +333,7 @@
     $("#takeForm").innerHTML = order.map(({ q, opts }, i) => `
       <div class="card" data-q="${q.id}">
         <div class="q-head"><span class="q-num">${i + 1}.</span>${q.topic ? `<span class="tag">${esc(q.topic)}</span>` : ""}<span class="spacer"></span><span class="hint">${q.points} pt${q.points != 1 ? "s" : ""}</span><span class="result"></span></div>
-        <p class="qtext">${esc(q.text) || "<em class='hint'>(pregunta sin texto)</em>"}</p>
+        <p class="qtext">${esc(q.text) || "<em class='hint'>(pregunta sin texto)</em>"}</p>${tbl(q)}
         ${q.type === "mc" ? `
           ${q.multi ? `<p class="hint" style="margin:0">Selecciona todas las correctas.</p>` : ""}
           ${opts.map((o, j) => `
