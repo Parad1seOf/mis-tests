@@ -1,0 +1,1380 @@
+{
+ "title": "Test 2 · Anàlisi de Dades (Fundamentos, Estadística y Métricas — 45 Preguntas)",
+ "desc": "Banco ampliado: CRISP-DM, Estadística Descriptiva, Visualización, Métricas de Videojuegos y Estadística Inferencial / A/B Testing. Cada pregunta vale 1 punto y tiene una única respuesta correcta.",
+ "shuffleQ": false,
+ "shuffleO": false,
+ "instant": false,
+ "questions": [
+  {
+   "id": "q001",
+   "type": "mc",
+   "topic": "Introduction & CRISP-DM",
+   "points": 1,
+   "multi": false,
+   "text": "What are the six phases of the CRISP-DM methodology in their standard sequential order?",
+   "options": [
+    {
+     "id": "q001o1",
+     "text": "Business Understanding, Data Understanding, Data Preparation, Modeling, Evaluation, Deployment.",
+     "correct": true
+    },
+    {
+     "id": "q001o2",
+     "text": "Data Collection, Data Cleaning, Feature Engineering, Modeling, Validation, Production.",
+     "correct": false
+    },
+    {
+     "id": "q001o3",
+     "text": "Business Understanding, Modeling, Data Preparation, Evaluation, Visualization, Deployment.",
+     "correct": false
+    },
+    {
+     "id": "q001o4",
+     "text": "Data Understanding, Business Understanding, Transformation, Clustering, Testing, Reporting.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q002",
+   "type": "mc",
+   "topic": "Introduction & CRISP-DM",
+   "points": 1,
+   "multi": false,
+   "text": "In CRISP-DM, which phase focuses on constructing the final dataset from raw data (selecting tables/attributes, cleaning, constructing new attributes, integrating, and formatting)?",
+   "options": [
+    {
+     "id": "q002o1",
+     "text": "Data Preparation",
+     "correct": true
+    },
+    {
+     "id": "q002o2",
+     "text": "Data Understanding",
+     "correct": false
+    },
+    {
+     "id": "q002o3",
+     "text": "Modeling",
+     "correct": false
+    },
+    {
+     "id": "q002o4",
+     "text": "Evaluation",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q003",
+   "type": "mc",
+   "topic": "Introduction & CRISP-DM",
+   "points": 1,
+   "multi": false,
+   "text": "In the CRISP-DM life cycle, which two phases have a direct bidirectional feedback loop allowing analysts to refine business objectives based on initial data findings?",
+   "options": [
+    {
+     "id": "q003o1",
+     "text": "Business Understanding and Data Understanding",
+     "correct": true
+    },
+    {
+     "id": "q003o2",
+     "text": "Modeling and Deployment",
+     "correct": false
+    },
+    {
+     "id": "q003o3",
+     "text": "Data Preparation and Deployment",
+     "correct": false
+    },
+    {
+     "id": "q003o4",
+     "text": "Evaluation and Data Understanding",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q004",
+   "type": "mc",
+   "topic": "Introduction & CRISP-DM",
+   "points": 1,
+   "multi": false,
+   "text": "In a Data Mining context, what is the primary difference between 'Evaluation' and 'Deployment' in CRISP-DM?",
+   "options": [
+    {
+     "id": "q004o1",
+     "text": "Evaluation assesses whether the model meets business objectives before operational use; Deployment organizes and presents the knowledge/model for the customer to use.",
+     "correct": true
+    },
+    {
+     "id": "q004o2",
+     "text": "Evaluation checks syntax errors in R code; Deployment deletes the training dataset.",
+     "correct": false
+    },
+    {
+     "id": "q004o3",
+     "text": "Evaluation is performed before Modeling; Deployment is performed before Data Preparation.",
+     "correct": false
+    },
+    {
+     "id": "q004o4",
+     "text": "There is no difference; both terms refer to calculating the confusion matrix.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q005",
+   "type": "mc",
+   "topic": "Introduction & CRISP-DM",
+   "points": 1,
+   "multi": false,
+   "text": "Which research methodology involves randomly assigning participants into a 'treatment' group and a 'control' group to isolate the causal effect of an intervention?",
+   "options": [
+    {
+     "id": "q005o1",
+     "text": "Randomised Controlled Trial (RCT)",
+     "correct": true
+    },
+    {
+     "id": "q005o2",
+     "text": "Longitudinal Observational Study",
+     "correct": false
+    },
+    {
+     "id": "q005o3",
+     "text": "Cross-sectional Survey",
+     "correct": false
+    },
+    {
+     "id": "q005o4",
+     "text": "Unsupervised Clustering",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q006",
+   "type": "mc",
+   "topic": "Introduction & CRISP-DM",
+   "points": 1,
+   "multi": false,
+   "text": "What characterizes a Longitudinal Analysis compared to a Cross-Sectional Analysis?",
+   "options": [
+    {
+     "id": "q006o1",
+     "text": "Longitudinal analysis tracks the same subjects repeatedly over an extended period of time, whereas cross-sectional analysis observes different subjects at a single point in time.",
+     "correct": true
+    },
+    {
+     "id": "q006o2",
+     "text": "Longitudinal analysis only uses categorical variables, while cross-sectional uses continuous variables.",
+     "correct": false
+    },
+    {
+     "id": "q006o3",
+     "text": "Longitudinal analysis is strictly unsupervised, while cross-sectional is supervised.",
+     "correct": false
+    },
+    {
+     "id": "q006o4",
+     "text": "Longitudinal analysis never involves time-series data.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q007",
+   "type": "mc",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "How are 'Ordinal' categorical variables distinguished from 'Nominal' categorical variables?",
+   "options": [
+    {
+     "id": "q007o1",
+     "text": "Ordinal variables have a meaningful intrinsic order or ranking (e.g., Low, Medium, High), while Nominal variables have no inherent order (e.g., Eye color, Genre).",
+     "correct": true
+    },
+    {
+     "id": "q007o2",
+     "text": "Ordinal variables can only take two values (0 and 1), while Nominal variables take infinite values.",
+     "correct": false
+    },
+    {
+     "id": "q007o3",
+     "text": "Ordinal variables are continuous measurements, while Nominal variables are integers.",
+     "correct": false
+    },
+    {
+     "id": "q007o4",
+     "text": "Nominal variables have a true zero point, while Ordinal variables do not.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q008",
+   "type": "mc",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "Which pair of statistics represents 'Robust' measures of central tendency and spread (i.e., resistant to outliers)?",
+   "options": [
+    {
+     "id": "q008o1",
+     "text": "Median and Interquartile Range (IQR)",
+     "correct": true
+    },
+    {
+     "id": "q008o2",
+     "text": "Mean and Standard Deviation",
+     "correct": false
+    },
+    {
+     "id": "q008o3",
+     "text": "Mean and Range",
+     "correct": false
+    },
+    {
+     "id": "q008o4",
+     "text": "Variance and Range",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q009",
+   "type": "mc",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "Given the ordered dataset: {4, 7, 8, 10, 12, 15, 18, 20, 95}, what are the Median and the Interquartile Range (IQR = Q3 - Q1) using standard quartile positions?",
+   "options": [
+    {
+     "id": "q009o1",
+     "text": "Median = 12, IQR = 11.5 (Q1 = 7.5, Q3 = 19)",
+     "correct": true
+    },
+    {
+     "id": "q009o2",
+     "text": "Median = 21, IQR = 91",
+     "correct": false
+    },
+    {
+     "id": "q009o3",
+     "text": "Median = 12, IQR = 91",
+     "correct": false
+    },
+    {
+     "id": "q009o4",
+     "text": "Median = 15, IQR = 8",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q010",
+   "type": "mc",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "According to Tukey's rule for outlier detection, if Q1 = 20 and Q3 = 40, what are the lower and upper fences beyond which observations are flagged as outliers?",
+   "options": [
+    {
+     "id": "q010o1",
+     "text": "Lower fence = -10, Upper fence = 70",
+     "correct": true
+    },
+    {
+     "id": "q010o2",
+     "text": "Lower fence = 0, Upper fence = 60",
+     "correct": false
+    },
+    {
+     "id": "q010o3",
+     "text": "Lower fence = 10, Upper fence = 50",
+     "correct": false
+    },
+    {
+     "id": "q010o4",
+     "text": "Lower fence = -20, Upper fence = 80",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q011",
+   "type": "mc",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "If a continuous distribution is strongly right-skewed (positively skewed, with a long tail to the right), what is the typical relationship between the Mean and the Median?",
+   "options": [
+    {
+     "id": "q011o1",
+     "text": "Mean > Median",
+     "correct": true
+    },
+    {
+     "id": "q011o2",
+     "text": "Mean < Median",
+     "correct": false
+    },
+    {
+     "id": "q011o3",
+     "text": "Mean = Median",
+     "correct": false
+    },
+    {
+     "id": "q011o4",
+     "text": "Mean = 0",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q012",
+   "type": "mc",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "What does a Pearson correlation coefficient of r = -0.88 between two numerical variables X and Y indicate?",
+   "options": [
+    {
+     "id": "q012o1",
+     "text": "A strong negative linear relationship: as X increases, Y tends to decrease.",
+     "correct": true
+    },
+    {
+     "id": "q012o2",
+     "text": "A weak negative relationship with almost no linear trend.",
+     "correct": false
+    },
+    {
+     "id": "q012o3",
+     "text": "That X causes Y to decrease by 88%.",
+     "correct": false
+    },
+    {
+     "id": "q012o4",
+     "text": "A strong positive linear relationship.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q013",
+   "type": "mc",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "Why is the sample variance divided by (n - 1) instead of n?",
+   "options": [
+    {
+     "id": "q013o1",
+     "text": "To provide an unbiased estimator of the population variance (Bessel's correction for degrees of freedom).",
+     "correct": true
+    },
+    {
+     "id": "q013o2",
+     "text": "To avoid division by zero when n = 10.",
+     "correct": false
+    },
+    {
+     "id": "q013o3",
+     "text": "Because the sample standard deviation is always larger than the mean.",
+     "correct": false
+    },
+    {
+     "id": "q013o4",
+     "text": "To normalize the variance between 0 and 1.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q014",
+   "type": "mc",
+   "topic": "Descriptive Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "What is the key difference between Covariance and Pearson Correlation?",
+   "options": [
+    {
+     "id": "q014o1",
+     "text": "Covariance depends on the scale/units of the variables, whereas Correlation is standardized to lie strictly between -1 and +1.",
+     "correct": true
+    },
+    {
+     "id": "q014o2",
+     "text": "Covariance measures non-linear relationships, whereas Correlation measures linear ones.",
+     "correct": false
+    },
+    {
+     "id": "q014o3",
+     "text": "Correlation is always positive, whereas Covariance can be negative.",
+     "correct": false
+    },
+    {
+     "id": "q014o4",
+     "text": "Covariance is used for categorical variables, whereas Correlation is used for numeric variables.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q015",
+   "type": "mc",
+   "topic": "Data Visualization",
+   "points": 1,
+   "multi": false,
+   "text": "What distinguishes a Histogram from a Bar Chart?",
+   "options": [
+    {
+     "id": "q015o1",
+     "text": "A histogram displays the frequency distribution of a continuous numerical variable grouped into contiguous bins, while a bar chart compares discrete categories with gaps between bars.",
+     "correct": true
+    },
+    {
+     "id": "q015o2",
+     "text": "A histogram is only used for categorical variables, while a bar chart is for continuous variables.",
+     "correct": false
+    },
+    {
+     "id": "q015o3",
+     "text": "A histogram always has horizontal bars, while a bar chart always has vertical bars.",
+     "correct": false
+    },
+    {
+     "id": "q015o4",
+     "text": "There is no difference; they are synonyms.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q016",
+   "type": "mc",
+   "topic": "Data Visualization",
+   "points": 1,
+   "multi": false,
+   "text": "In a standard Boxplot, what do the bottom edge of the box, the horizontal line inside the box, and the top edge of the box represent respectively?",
+   "options": [
+    {
+     "id": "q016o1",
+     "text": "First quartile (Q1), Median (Q2), and Third quartile (Q3).",
+     "correct": true
+    },
+    {
+     "id": "q016o2",
+     "text": "Minimum, Mean, and Maximum.",
+     "correct": false
+    },
+    {
+     "id": "q016o3",
+     "text": "Mean - SD, Mean, and Mean + SD.",
+     "correct": false
+    },
+    {
+     "id": "q016o4",
+     "text": "Lower whisker, Mode, and Upper whisker.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q017",
+   "type": "mc",
+   "topic": "Data Visualization",
+   "points": 1,
+   "multi": false,
+   "text": "Which visualization is specifically designed to show flows or transitions from one set of values/states to another, where the width of each arrow is proportional to the flow quantity?",
+   "options": [
+    {
+     "id": "q017o1",
+     "text": "Sankey diagram",
+     "correct": true
+    },
+    {
+     "id": "q017o2",
+     "text": "Scatter plot",
+     "correct": false
+    },
+    {
+     "id": "q017o3",
+     "text": "Violin plot",
+     "correct": false
+    },
+    {
+     "id": "q017o4",
+     "text": "QQ-plot",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q018",
+   "type": "mc",
+   "topic": "Data Visualization",
+   "points": 1,
+   "multi": false,
+   "text": "What extra information does a Violin Plot provide compared to a standard Boxplot?",
+   "options": [
+    {
+     "id": "q018o1",
+     "text": "It displays the full kernel density estimation (shape/modality of the distribution) alongside summary statistics.",
+     "correct": true
+    },
+    {
+     "id": "q018o2",
+     "text": "It shows the exact time-series progression of each individual observation.",
+     "correct": false
+    },
+    {
+     "id": "q018o3",
+     "text": "It displays regression coefficients and p-values.",
+     "correct": false
+    },
+    {
+     "id": "q018o4",
+     "text": "It replaces the median with the geometric mean.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q019",
+   "type": "mc",
+   "topic": "Data Visualization",
+   "points": 1,
+   "multi": false,
+   "text": "Which chart type is most appropriate for examining the joint relationship between two continuous variables (e.g., Playtime vs. Total Money Spent)?",
+   "options": [
+    {
+     "id": "q019o1",
+     "text": "Scatter plot",
+     "correct": true
+    },
+    {
+     "id": "q019o2",
+     "text": "Pie chart",
+     "correct": false
+    },
+    {
+     "id": "q019o3",
+     "text": "Stacked bar chart",
+     "correct": false
+    },
+    {
+     "id": "q019o4",
+     "text": "Treemap",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q020",
+   "type": "mc",
+   "topic": "Data Visualization",
+   "points": 1,
+   "multi": false,
+   "text": "Why are Pie Charts generally discouraged in data analytics when comparing many categories or categories with similar values?",
+   "options": [
+    {
+     "id": "q020o1",
+     "text": "Human visual perception is much less accurate at judging angles and areas than comparing lengths along a common baseline (as in a bar chart).",
+     "correct": true
+    },
+    {
+     "id": "q020o2",
+     "text": "Pie charts cannot display percentages summing to 100%.",
+     "correct": false
+    },
+    {
+     "id": "q020o3",
+     "text": "Pie charts require continuous variables on both axes.",
+     "correct": false
+    },
+    {
+     "id": "q020o4",
+     "text": "Pie charts cannot be rendered in R.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q021",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "In Game Analytics, how is the 'Stickiness' of a game calculated, and what does it measure?",
+   "options": [
+    {
+     "id": "q021o1",
+     "text": "DAU / MAU; it measures the proportion of monthly active users who engage with the game on a daily basis.",
+     "correct": true
+    },
+    {
+     "id": "q021o2",
+     "text": "MAU / DAU; it measures how many months a user stays subscribed.",
+     "correct": false
+    },
+    {
+     "id": "q021o3",
+     "text": "Revenue / DAU; it measures daily monetization per player.",
+     "correct": false
+    },
+    {
+     "id": "q021o4",
+     "text": "1 - Churn Rate; it measures first-day tutorial completion.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q022",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "A mobile game has 12,000 Daily Active Users (DAU) and 60,000 Monthly Active Users (MAU). What is its Stickiness ratio?",
+   "options": [
+    {
+     "id": "q022o1",
+     "text": "20% (0.20)",
+     "correct": true
+    },
+    {
+     "id": "q022o2",
+     "text": "5% (0.05)",
+     "correct": false
+    },
+    {
+     "id": "q022o3",
+     "text": "500% (5.0)",
+     "correct": false
+    },
+    {
+     "id": "q022o4",
+     "text": "80% (0.80)",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q023",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "In an in-game virtual economy, what do the terms 'Source', 'Sink', and 'Flow' refer to?",
+   "options": [
+    {
+     "id": "q023o1",
+     "text": "Sources are mechanisms where players earn currency; Sinks are mechanisms where players spend/remove currency; Flow is the net balance between earned and spent currency.",
+     "correct": true
+    },
+    {
+     "id": "q023o2",
+     "text": "Sources are marketing channels; Sinks are app store uninstalls; Flow is server bandwidth.",
+     "correct": false
+    },
+    {
+     "id": "q023o3",
+     "text": "Sources are paying whales; Sinks are free-to-play users; Flow is conversion rate.",
+     "correct": false
+    },
+    {
+     "id": "q023o4",
+     "text": "Sources are tutorial levels; Sinks are boss fights; Flow is frames per second.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q024",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "What happens to a game's virtual economy if 'Sources' consistently and heavily exceed 'Sinks' over time?",
+   "options": [
+    {
+     "id": "q024o1",
+     "text": "Currency inflation occurs, devaluing the virtual currency and reducing players' incentive to earn or purchase it.",
+     "correct": true
+    },
+    {
+     "id": "q024o2",
+     "text": "Currency deflation occurs, making items impossible to buy.",
+     "correct": false
+    },
+    {
+     "id": "q024o3",
+     "text": "ARPPU automatically doubles every month.",
+     "correct": false
+    },
+    {
+     "id": "q024o4",
+     "text": "Day-1 retention drops to 0%.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q025",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "A Free-to-Play game records 40,000 active players in a month, of whom 1,600 make an in-app purchase, generating $8,000 in total revenue. What are the Conversion Rate, ARPU, and ARPPU?",
+   "options": [
+    {
+     "id": "q025o1",
+     "text": "Conversion Rate = 4%, ARPU = $0.20, ARPPU = $5.00",
+     "correct": true
+    },
+    {
+     "id": "q025o2",
+     "text": "Conversion Rate = 4%, ARPU = $5.00, ARPPU = $0.20",
+     "correct": false
+    },
+    {
+     "id": "q025o3",
+     "text": "Conversion Rate = 20%, ARPU = $0.20, ARPPU = $5.00",
+     "correct": false
+    },
+    {
+     "id": "q025o4",
+     "text": "Conversion Rate = 2.5%, ARPU = $0.40, ARPPU = $8.00",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q026",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "Given the cohort table below, calculate the overall Day-1 retention rate (d1) and overall Day-7 retention rate (d7).",
+   "table": [
+    [
+     "Cohort",
+     "New Users (d0)",
+     "Active d1",
+     "Active d7"
+    ],
+    [
+     "Cohort A",
+     "400",
+     "180",
+     "60"
+    ],
+    [
+     "Cohort B",
+     "600",
+     "220",
+     "90"
+    ]
+   ],
+   "tableCaption": "Player Cohort Retention",
+   "options": [
+    {
+     "id": "q026o1",
+     "text": "d1 = 40%, d7 = 15%",
+     "correct": true
+    },
+    {
+     "id": "q026o2",
+     "text": "d1 = 40.83%, d7 = 15%",
+     "correct": false
+    },
+    {
+     "id": "q026o3",
+     "text": "d1 = 60%, d7 = 85%",
+     "correct": false
+    },
+    {
+     "id": "q026o4",
+     "text": "d1 = 36.67%, d7 = 15%",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q027",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "If a game's Day-30 retention rate is 12%, what is its Day-30 Churn Rate?",
+   "options": [
+    {
+     "id": "q027o1",
+     "text": "88%",
+     "correct": true
+    },
+    {
+     "id": "q027o2",
+     "text": "12%",
+     "correct": false
+    },
+    {
+     "id": "q027o3",
+     "text": "8.33%",
+     "correct": false
+    },
+    {
+     "id": "q027o4",
+     "text": "Cannot be determined without knowing ARPU",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q028",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "In Free-to-Play (F2P) monetization segmentation, how are players typically categorized based on spending behavior?",
+   "options": [
+    {
+     "id": "q028o1",
+     "text": "Non-payers (0 spend), Minnows (small spenders), Dolphins (moderate spenders), and Whales (top spenders generating a large share of revenue).",
+     "correct": true
+    },
+    {
+     "id": "q028o2",
+     "text": "Casuals, Hardcore, Speedrunners, and Modders.",
+     "correct": false
+    },
+    {
+     "id": "q028o3",
+     "text": "DAU, WAU, MAU, and LTV.",
+     "correct": false
+    },
+    {
+     "id": "q028o4",
+     "text": "Alpha, Beta, Gamma, and Delta testers.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q029",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "What does LTV (Lifetime Value) represent in Game Analytics?",
+   "options": [
+    {
+     "id": "q029o1",
+     "text": "The total cumulative revenue a single user is expected to generate over their entire lifespan playing the game.",
+     "correct": true
+    },
+    {
+     "id": "q029o2",
+     "text": "The average time in seconds it takes to load a level.",
+     "correct": false
+    },
+    {
+     "id": "q029o3",
+     "text": "The cost of acquiring one new user through paid ads (CPI).",
+     "correct": false
+    },
+    {
+     "id": "q029o4",
+     "text": "The maximum level achievable by a free-to-play user.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q030",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "For a game's user acquisition strategy to be profitable in the long run, which inequality must hold between Customer Acquisition Cost (CAC / CPI) and Lifetime Value (LTV)?",
+   "options": [
+    {
+     "id": "q030o1",
+     "text": "LTV > CAC",
+     "correct": true
+    },
+    {
+     "id": "q030o2",
+     "text": "CAC > LTV",
+     "correct": false
+    },
+    {
+     "id": "q030o3",
+     "text": "CAC = 0",
+     "correct": false
+    },
+    {
+     "id": "q030o4",
+     "text": "LTV < ARPU",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q031",
+   "type": "mc",
+   "topic": "Game Metrics",
+   "points": 1,
+   "multi": false,
+   "text": "Which metric is best suited to identify a sudden difficulty spike where players repeatedly fail and abandon a game during its progression?",
+   "options": [
+    {
+     "id": "q031o1",
+     "text": "Funnel / Level-by-level progression and fail rate analysis.",
+     "correct": true
+    },
+    {
+     "id": "q031o2",
+     "text": "Overall monthly ARPPU.",
+     "correct": false
+    },
+    {
+     "id": "q031o3",
+     "text": "Pearson correlation between age and country.",
+     "correct": false
+    },
+    {
+     "id": "q031o4",
+     "text": "Total server uptime.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q032",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "What does the Central Limit Theorem (CLT) state about the sampling distribution of the sample mean as the sample size n becomes sufficiently large (typically n >= 30)?",
+   "options": [
+    {
+     "id": "q032o1",
+     "text": "It approximates a Normal distribution regardless of the shape of the original population distribution.",
+     "correct": true
+    },
+    {
+     "id": "q032o2",
+     "text": "The original population distribution automatically becomes Normal.",
+     "correct": false
+    },
+    {
+     "id": "q032o3",
+     "text": "The sample variance becomes equal to zero.",
+     "correct": false
+    },
+    {
+     "id": "q032o4",
+     "text": "Every individual observation in the sample equals the population mean.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q033",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "How is the Standard Error (SE) of the sample mean affected if the sample size n is quadrupled (multiplied by 4)?",
+   "options": [
+    {
+     "id": "q033o1",
+     "text": "The Standard Error is halved (divided by 2), because SE = s / sqrt(n).",
+     "correct": true
+    },
+    {
+     "id": "q033o2",
+     "text": "The Standard Error is divided by 4.",
+     "correct": false
+    },
+    {
+     "id": "q033o3",
+     "text": "The Standard Error doubles.",
+     "correct": false
+    },
+    {
+     "id": "q033o4",
+     "text": "The Standard Error remains unchanged.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q034",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "What is the correct interpretation of a 95% Confidence Interval [14.2, 18.6] for the population mean session duration (in minutes)?",
+   "options": [
+    {
+     "id": "q034o1",
+     "text": "If we repeated the sampling process many times, 95% of the constructed intervals would contain the true population mean.",
+     "correct": true
+    },
+    {
+     "id": "q034o2",
+     "text": "95% of all players in the game have session durations between 14.2 and 18.6 minutes.",
+     "correct": false
+    },
+    {
+     "id": "q034o3",
+     "text": "There is a 95% probability that the sample mean lies outside [14.2, 18.6].",
+     "correct": false
+    },
+    {
+     "id": "q034o4",
+     "text": "The median session duration is guaranteed to be 16.4 minutes.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q035",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "In hypothesis testing, what is a Type I Error (False Positive)?",
+   "options": [
+    {
+     "id": "q035o1",
+     "text": "Rejecting the Null Hypothesis (H0) when H0 is actually true (its probability is bounded by α).",
+     "correct": true
+    },
+    {
+     "id": "q035o2",
+     "text": "Failing to reject the Null Hypothesis (H0) when H0 is actually false.",
+     "correct": false
+    },
+    {
+     "id": "q035o3",
+     "text": "Using a one-tailed test instead of a two-tailed test.",
+     "correct": false
+    },
+    {
+     "id": "q035o4",
+     "text": "Calculating the p-value incorrectly when n > 30.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q036",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "What is a Type II Error (β) in hypothesis testing, and how is 'Statistical Power' defined?",
+   "options": [
+    {
+     "id": "q036o1",
+     "text": "Type II Error is failing to reject a false H0; Statistical Power is 1 - β (the probability of correctly rejecting a false H0).",
+     "correct": true
+    },
+    {
+     "id": "q036o2",
+     "text": "Type II Error is rejecting a true H0; Statistical Power is 1 - α.",
+     "correct": false
+    },
+    {
+     "id": "q036o3",
+     "text": "Type II Error is α + β; Statistical Power is p-value / α.",
+     "correct": false
+    },
+    {
+     "id": "q036o4",
+     "text": "Type II Error only occurs in Z-tests; Statistical Power is always 0.95.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q037",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "What is the exact definition of a p-value?",
+   "options": [
+    {
+     "id": "q037o1",
+     "text": "The probability of observing a test statistic at least as extreme as the one obtained from the sample, assuming the Null Hypothesis (H0) is true.",
+     "correct": true
+    },
+    {
+     "id": "q037o2",
+     "text": "The probability that the Null Hypothesis (H0) is true given the observed data.",
+     "correct": false
+    },
+    {
+     "id": "q037o3",
+     "text": "The probability that the Alternative Hypothesis (H1) is false.",
+     "correct": false
+    },
+    {
+     "id": "q037o4",
+     "text": "The percentage of variance explained by the hypothesis test.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q038",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "You test H0: μ = 50 against H1: μ != 50 at a significance level of α = 0.05. Your analysis yields a p-value of 0.032. What is the correct statistical decision?",
+   "options": [
+    {
+     "id": "q038o1",
+     "text": "Reject H0, because p-value (0.032) < α (0.05); there is statistically significant evidence that μ differs from 50.",
+     "correct": true
+    },
+    {
+     "id": "q038o2",
+     "text": "Fail to reject H0, because p-value (0.032) < α (0.05).",
+     "correct": false
+    },
+    {
+     "id": "q038o3",
+     "text": "Accept H0 as 100% proven true.",
+     "correct": false
+    },
+    {
+     "id": "q038o4",
+     "text": "Increase α to 0.10 so that H0 can be accepted.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q039",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "A sample of n = 25 players has a mean score of 106 with a sample standard deviation of s = 15. We want to test H0: μ = 100. What is the value of the t-statistic?",
+   "options": [
+    {
+     "id": "q039o1",
+     "text": "t = 2.0",
+     "correct": true
+    },
+    {
+     "id": "q039o2",
+     "text": "t = 0.4",
+     "correct": false
+    },
+    {
+     "id": "q039o3",
+     "text": "t = 10.0",
+     "correct": false
+    },
+    {
+     "id": "q039o4",
+     "text": "t = -2.0",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q040",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "When comparing the means of two groups in an A/B test, when should you use a Paired t-test instead of an Independent Two-Sample t-test?",
+   "options": [
+    {
+     "id": "q040o1",
+     "text": "When the observations in both groups come from the exact same subjects (e.g., before-and-after measurements on the same players) or matched pairs.",
+     "correct": true
+    },
+    {
+     "id": "q040o2",
+     "text": "When Group A has 100 users and Group B has 500 different users.",
+     "correct": false
+    },
+    {
+     "id": "q040o3",
+     "text": "Whenever the population standard deviation is known.",
+     "correct": false
+    },
+    {
+     "id": "q040o4",
+     "text": "When the target variable is categorical.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q041",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "In R, what does the function `t.test(x, y, alternative = 'greater', var.equal = FALSE)` perform?",
+   "options": [
+    {
+     "id": "q041o1",
+     "text": "A one-sided Welch two-sample t-test testing whether the true mean of x is greater than the true mean of y without assuming equal variances.",
+     "correct": true
+    },
+    {
+     "id": "q041o2",
+     "text": "A paired two-sided t-test assuming equal variances.",
+     "correct": false
+    },
+    {
+     "id": "q041o3",
+     "text": "A one-sample Z-test testing if mean(x) > 0.",
+     "correct": false
+    },
+    {
+     "id": "q041o4",
+     "text": "A linear regression of y on x.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q042",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "If you test H0: μ <= 10 vs H1: μ > 10 (right-tailed test) using a Z-test at α = 0.05, where is the rejection region located?",
+   "options": [
+    {
+     "id": "q042o1",
+     "text": "In the upper tail where Z > 1.645.",
+     "correct": true
+    },
+    {
+     "id": "q042o2",
+     "text": "In both tails where |Z| > 1.96.",
+     "correct": false
+    },
+    {
+     "id": "q042o3",
+     "text": "In the lower tail where Z < -1.645.",
+     "correct": false
+    },
+    {
+     "id": "q042o4",
+     "text": "In the center where -1.96 < Z < 1.96.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q043",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "In an online A/B test comparing two checkout UI designs (Control A vs Variant B), why is random assignment of users to A and B critical?",
+   "options": [
+    {
+     "id": "q043o1",
+     "text": "It eliminates selection bias and balances confounding variables (device type, region, skill) across both groups so differences can be attributed to the UI change.",
+     "correct": true
+    },
+    {
+     "id": "q043o2",
+     "text": "It guarantees that both groups will have the exact same conversion rate.",
+     "correct": false
+    },
+    {
+     "id": "q043o3",
+     "text": "It allows the test to be stopped after the first 5 users.",
+     "correct": false
+    },
+    {
+     "id": "q043o4",
+     "text": "It converts a paired test into a regression model.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q044",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "What is 'p-hacking' (or peeking) in A/B testing?",
+   "options": [
+    {
+     "id": "q044o1",
+     "text": "Continuously monitoring p-values during an experiment and stopping as soon as p < 0.05, which artificially inflates the false positive (Type I error) rate.",
+     "correct": true
+    },
+    {
+     "id": "q044o2",
+     "text": "Calculating the sample size before starting the A/B test.",
+     "correct": false
+    },
+    {
+     "id": "q044o3",
+     "text": "Using a two-tailed test instead of a one-tailed test.",
+     "correct": false
+    },
+    {
+     "id": "q044o4",
+     "text": "Applying Bonferroni correction when running multiple comparisons.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q045",
+   "type": "mc",
+   "topic": "Inferential Statistics",
+   "points": 1,
+   "multi": false,
+   "text": "When calculating a 99% confidence interval instead of a 95% confidence interval from the exact same sample data, what happens to the width of the interval?",
+   "options": [
+    {
+     "id": "q045o1",
+     "text": "The 99% confidence interval is wider because a larger critical value (Z or t) is required to achieve higher confidence.",
+     "correct": true
+    },
+    {
+     "id": "q045o2",
+     "text": "The 99% confidence interval is narrower because we are more certain.",
+     "correct": false
+    },
+    {
+     "id": "q045o3",
+     "text": "Both intervals have the exact same width.",
+     "correct": false
+    },
+    {
+     "id": "q045o4",
+     "text": "The sample mean shifts to the right.",
+     "correct": false
+    }
+   ]
+  }
+ ]
+}

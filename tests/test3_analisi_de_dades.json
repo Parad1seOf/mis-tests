@@ -1,0 +1,1392 @@
+{
+ "title": "Test 3 · Anàlisi de Dades (Data Mining, Regresión, K-NN, Árboles y Clustering — 45 Preguntas)",
+ "desc": "Banco ampliado: KDD/Data Mining, Regresión Lineal Múltiple y Dummy Variables, K-NN, Árboles de Decisión/ID3, Matrices de Confusión y Clustering K-Means. Cada pregunta vale 1 punto y tiene una única respuesta correcta.",
+ "shuffleQ": false,
+ "shuffleO": false,
+ "instant": false,
+ "questions": [
+  {
+   "id": "q001",
+   "type": "mc",
+   "topic": "Data Mining Intro",
+   "points": 1,
+   "multi": false,
+   "text": "In the KDD (Knowledge Discovery in Databases) process, where does 'Data Mining' fit?",
+   "options": [
+    {
+     "id": "q001o1",
+     "text": "It is a specific step within the KDD process where intelligent algorithms are applied to transformed data to extract patterns.",
+     "correct": true
+    },
+    {
+     "id": "q001o2",
+     "text": "It is the very first step before data selection and cleaning.",
+     "correct": false
+    },
+    {
+     "id": "q001o3",
+     "text": "It refers exclusively to hardware database administration.",
+     "correct": false
+    },
+    {
+     "id": "q001o4",
+     "text": "It is the final step after knowledge deployment.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q002",
+   "type": "mc",
+   "topic": "Data Mining Intro",
+   "points": 1,
+   "multi": false,
+   "text": "Which of the following pairs consists exclusively of Predictive (Supervised) Data Mining tasks?",
+   "options": [
+    {
+     "id": "q002o1",
+     "text": "Classification and Regression",
+     "correct": true
+    },
+    {
+     "id": "q002o2",
+     "text": "Clustering and Association Rule Mining",
+     "correct": false
+    },
+    {
+     "id": "q002o3",
+     "text": "Classification and Clustering",
+     "correct": false
+    },
+    {
+     "id": "q002o4",
+     "text": "Regression and Anomaly Detection without labels",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q003",
+   "type": "mc",
+   "topic": "Data Mining Intro",
+   "points": 1,
+   "multi": false,
+   "text": "What is the fundamental distinction between Classification and Regression?",
+   "options": [
+    {
+     "id": "q003o1",
+     "text": "Classification predicts a discrete/categorical class label, whereas Regression predicts a continuous numerical value.",
+     "correct": true
+    },
+    {
+     "id": "q003o2",
+     "text": "Classification is unsupervised, whereas Regression is supervised.",
+     "correct": false
+    },
+    {
+     "id": "q003o3",
+     "text": "Classification uses only numerical features, whereas Regression uses only categorical features.",
+     "correct": false
+    },
+    {
+     "id": "q003o4",
+     "text": "Classification is evaluated with R², whereas Regression is evaluated with Confusion Matrices.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q004",
+   "type": "mc",
+   "topic": "Data Mining Intro",
+   "points": 1,
+   "multi": false,
+   "text": "Why do we split a dataset into a Training set and a Test set in supervised machine learning?",
+   "options": [
+    {
+     "id": "q004o1",
+     "text": "To evaluate the model's generalization performance on unseen data and detect overfitting.",
+     "correct": true
+    },
+    {
+     "id": "q004o2",
+     "text": "To reduce the computation time by throwing away 30% of the data permanently.",
+     "correct": false
+    },
+    {
+     "id": "q004o3",
+     "text": "Because algorithms in R crash if given more than 70% of the rows.",
+     "correct": false
+    },
+    {
+     "id": "q004o4",
+     "text": "To normalize the target variable.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q005",
+   "type": "mc",
+   "topic": "Data Mining Intro",
+   "points": 1,
+   "multi": false,
+   "text": "What is 'Overfitting' in predictive modeling?",
+   "options": [
+    {
+     "id": "q005o1",
+     "text": "When a model learns the noise and specific details of the training data so closely that it performs poorly on new, unseen test data.",
+     "correct": true
+    },
+    {
+     "id": "q005o2",
+     "text": "When a model is too simple to capture the underlying trend in either training or test data.",
+     "correct": false
+    },
+    {
+     "id": "q005o3",
+     "text": "When the training dataset has more columns than rows.",
+     "correct": false
+    },
+    {
+     "id": "q005o4",
+     "text": "When test accuracy is much higher than training accuracy.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q006",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "In Simple Linear Regression Y = β0 + β1*X + ε, how are the coefficients β0 and β1 estimated by Ordinary Least Squares (OLS)?",
+   "options": [
+    {
+     "id": "q006o1",
+     "text": "By minimizing the Residual Sum of Squares (RSS / ESS), i.e., the sum of squared vertical distances between observed y_i and predicted ŷ_i.",
+     "correct": true
+    },
+    {
+     "id": "q006o2",
+     "text": "By maximizing the sum of residuals.",
+     "correct": false
+    },
+    {
+     "id": "q006o3",
+     "text": "By setting the slope β1 equal to the sample mean of Y.",
+     "correct": false
+    },
+    {
+     "id": "q006o4",
+     "text": "By minimizing the Euclidean distance to K centroids.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q007",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "A simple linear regression model yields: Revenue = 120 + 4.5 * AdSpend. How should the slope 4.5 be interpreted?",
+   "options": [
+    {
+     "id": "q007o1",
+     "text": "For each additional unit increase in AdSpend, expected Revenue increases by 4.5 units on average.",
+     "correct": true
+    },
+    {
+     "id": "q007o2",
+     "text": "When AdSpend is 0, Revenue is 4.5.",
+     "correct": false
+    },
+    {
+     "id": "q007o3",
+     "text": "4.5% of the variance in Revenue is explained by AdSpend.",
+     "correct": false
+    },
+    {
+     "id": "q007o4",
+     "text": "For every 4.5 units of AdSpend, Revenue increases by 120 units.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q008",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "In linear regression, if Total Sum of Squares (TSS) = 500 and Error/Residual Sum of Squares (ESS) = 125, what is the Coefficient of Determination (R²)?",
+   "options": [
+    {
+     "id": "q008o1",
+     "text": "0.75 (75%)",
+     "correct": true
+    },
+    {
+     "id": "q008o2",
+     "text": "0.25 (25%)",
+     "correct": false
+    },
+    {
+     "id": "q008o3",
+     "text": "375",
+     "correct": false
+    },
+    {
+     "id": "q008o4",
+     "text": "0.80 (80%)",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q009",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "Why do we prefer Adjusted R² over standard R² when comparing multiple linear regression models with different numbers of predictors?",
+   "options": [
+    {
+     "id": "q009o1",
+     "text": "Standard R² never decreases when adding new variables (even useless ones), whereas Adjusted R² penalizes the addition of predictors that do not improve the model sufficiently.",
+     "correct": true
+    },
+    {
+     "id": "q009o2",
+     "text": "Adjusted R² can exceed 1.0, allowing better ranking.",
+     "correct": false
+    },
+    {
+     "id": "q009o3",
+     "text": "Standard R² can only be computed for simple regression with 1 predictor.",
+     "correct": false
+    },
+    {
+     "id": "q009o4",
+     "text": "Adjusted R² ignores the residual sum of squares.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q010",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "If a categorical predictor 'Platform' has 4 levels (PC, PS5, Xbox, Switch), how many dummy (indicator) variables are created to include it in a linear regression model without multicollinearity?",
+   "options": [
+    {
+     "id": "q010o1",
+     "text": "3 dummy variables (one level acts as the reference baseline).",
+     "correct": true
+    },
+    {
+     "id": "q010o2",
+     "text": "4 dummy variables.",
+     "correct": false
+    },
+    {
+     "id": "q010o3",
+     "text": "1 dummy variable taking values 1, 2, 3, and 4.",
+     "correct": false
+    },
+    {
+     "id": "q010o4",
+     "text": "2 dummy variables.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q011",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "Consider the fitted model: Rating = 6.0 + 0.5*HoursPlayed + 1.2*IsMultiplayer - 0.8*GenreHorror (where reference genre is Action, and IsMultiplayer is 1 for Yes, 0 for No). What is the predicted Rating for a single-player Horror game with 4 HoursPlayed?",
+   "options": [
+    {
+     "id": "q011o1",
+     "text": "7.2",
+     "correct": true
+    },
+    {
+     "id": "q011o2",
+     "text": "8.4",
+     "correct": false
+    },
+    {
+     "id": "q011o3",
+     "text": "8.0",
+     "correct": false
+    },
+    {
+     "id": "q011o4",
+     "text": "9.2",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q012",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "In the R `summary(lm_model)` output, what does the t-test p-value (`Pr(>|t|)`) next to a specific predictor's coefficient test?",
+   "options": [
+    {
+     "id": "q012o1",
+     "text": "H0: β_j = 0 (whether that specific predictor has a statistically significant linear effect on Y, holding other predictors constant).",
+     "correct": true
+    },
+    {
+     "id": "q012o2",
+     "text": "H0: R² = 1 (whether the model fits the data perfectly).",
+     "correct": false
+    },
+    {
+     "id": "q012o3",
+     "text": "H0: Residuals are normally distributed.",
+     "correct": false
+    },
+    {
+     "id": "q012o4",
+     "text": "H0: All predictors in the model are simultaneously equal to 1.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q013",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "What is 'Multicollinearity' in multiple linear regression, and why is it problematic?",
+   "options": [
+    {
+     "id": "q013o1",
+     "text": "When two or more predictor variables are highly correlated with each other, making coefficient estimates unstable and inflating their standard errors.",
+     "correct": true
+    },
+    {
+     "id": "q013o2",
+     "text": "When the target variable Y is correlated with a predictor X.",
+     "correct": false
+    },
+    {
+     "id": "q013o3",
+     "text": "When the residuals have constant variance (homoscedasticity).",
+     "correct": false
+    },
+    {
+     "id": "q013o4",
+     "text": "When there are more observations than predictors.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q014",
+   "type": "mc",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "text": "What are the four classic linear regression assumptions regarding the error terms (residuals) ε_i?",
+   "options": [
+    {
+     "id": "q014o1",
+     "text": "Linearity, Independence, Homoscedasticity (constant variance), and Normality.",
+     "correct": true
+    },
+    {
+     "id": "q014o2",
+     "text": "Skewness, Kurtosis, Multicollinearity, and Heteroscedasticity.",
+     "correct": false
+    },
+    {
+     "id": "q014o3",
+     "text": "Purity, Entropy, Information Gain, and Gini Index.",
+     "correct": false
+    },
+    {
+     "id": "q014o4",
+     "text": "Homogeneity, Separation, Cohesion, and Silhouette.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q015",
+   "type": "mc",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "text": "Why is K-NN (K-Nearest Neighbors) referred to as a 'Lazy Learner' (instance-based learning)?",
+   "options": [
+    {
+     "id": "q015o1",
+     "text": "It does not build an explicit generalized model during training; it simply stores the training data and defers all distance computations until prediction time.",
+     "correct": true
+    },
+    {
+     "id": "q015o2",
+     "text": "It randomly skips 50% of the training instances to save memory.",
+     "correct": false
+    },
+    {
+     "id": "q015o3",
+     "text": "It only works when K = 1.",
+     "correct": false
+    },
+    {
+     "id": "q015o4",
+     "text": "It cannot classify multi-class datasets.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q016",
+   "type": "mc",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "text": "What is the Euclidean distance between two points A = (2, 5) and B = (6, 2)?",
+   "options": [
+    {
+     "id": "q016o1",
+     "text": "5",
+     "correct": true
+    },
+    {
+     "id": "q016o2",
+     "text": "7",
+     "correct": false
+    },
+    {
+     "id": "q016o3",
+     "text": "25",
+     "correct": false
+    },
+    {
+     "id": "q016o4",
+     "text": "3.5",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q017",
+   "type": "mc",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "text": "What is the Manhattan (L1) distance between the same two points A = (2, 5) and B = (6, 2)?",
+   "options": [
+    {
+     "id": "q017o1",
+     "text": "7",
+     "correct": true
+    },
+    {
+     "id": "q017o2",
+     "text": "5",
+     "correct": false
+    },
+    {
+     "id": "q017o3",
+     "text": "1",
+     "correct": false
+    },
+    {
+     "id": "q017o4",
+     "text": "12",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q018",
+   "type": "mc",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "text": "Using Min-Max normalization to scale values to [0, 1], if an attribute 'Income' has min = 20,000 and max = 100,000, what is the normalized value for an Income of 40,000?",
+   "options": [
+    {
+     "id": "q018o1",
+     "text": "0.25",
+     "correct": true
+    },
+    {
+     "id": "q018o2",
+     "text": "0.40",
+     "correct": false
+    },
+    {
+     "id": "q018o3",
+     "text": "0.20",
+     "correct": false
+    },
+    {
+     "id": "q018o4",
+     "text": "0.50",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q019",
+   "type": "mc",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "text": "When normalizing test data before applying K-NN, which parameters must be used to scale the test set?",
+   "options": [
+    {
+     "id": "q019o1",
+     "text": "The min/max (or mean/sd) computed strictly from the TRAINING set, to prevent data leakage.",
+     "correct": true
+    },
+    {
+     "id": "q019o2",
+     "text": "The min/max computed independently from the TEST set.",
+     "correct": false
+    },
+    {
+     "id": "q019o3",
+     "text": "Always divide by 100 regardless of the training range.",
+     "correct": false
+    },
+    {
+     "id": "q019o4",
+     "text": "Test data should never be normalized.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q020",
+   "type": "mc",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "text": "What happens in K-NN classification when K is chosen to be very small (e.g., K = 1) versus very large (e.g., K = N)?",
+   "options": [
+    {
+     "id": "q020o1",
+     "text": "K = 1 leads to high variance / overfitting (sensitive to noisy points); very large K leads to high bias / underfitting (predicting the global majority class).",
+     "correct": true
+    },
+    {
+     "id": "q020o2",
+     "text": "K = 1 causes underfitting; K = N causes overfitting.",
+     "correct": false
+    },
+    {
+     "id": "q020o3",
+     "text": "K = 1 always produces 100% accuracy on the test set.",
+     "correct": false
+    },
+    {
+     "id": "q020o4",
+     "text": "The choice of K has no effect on the decision boundary.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q021",
+   "type": "mc",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "text": "Why is it common practice to choose an odd number for K (e.g., K = 3, 5, 7) in binary K-NN classification?",
+   "options": [
+    {
+     "id": "q021o1",
+     "text": "To avoid tied majority votes between the two classes.",
+     "correct": true
+    },
+    {
+     "id": "q021o2",
+     "text": "Because Euclidean distance is only defined for odd numbers.",
+     "correct": false
+    },
+    {
+     "id": "q021o3",
+     "text": "Because R's `knn()` function throws an error on even values of K.",
+     "correct": false
+    },
+    {
+     "id": "q021o4",
+     "text": "To guarantee zero false negatives.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q022",
+   "type": "mc",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "text": "Given the training data below, what class does K-NN (K = 3, unnormalized Euclidean distance) predict for a new observation X = (Age = 30, GamesOwned = 10)?",
+   "table": [
+    [
+     "Age",
+     "GamesOwned",
+     "Subscriber"
+    ],
+    [
+     "28",
+     "10",
+     "Yes"
+    ],
+    [
+     "30",
+     "14",
+     "Yes"
+    ],
+    [
+     "25",
+     "10",
+     "No"
+    ],
+    [
+     "40",
+     "20",
+     "No"
+    ],
+    [
+     "31",
+     "11",
+     "No"
+    ]
+   ],
+   "tableCaption": "Subscriber Dataset",
+   "options": [
+    {
+     "id": "q022o1",
+     "text": "Yes",
+     "correct": true
+    },
+    {
+     "id": "q022o2",
+     "text": "No",
+     "correct": false
+    },
+    {
+     "id": "q022o3",
+     "text": "Tie",
+     "correct": false
+    },
+    {
+     "id": "q022o4",
+     "text": "Undefined",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q023",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "In the ID3 Decision Tree algorithm, how is Information Gain IG(S, A) defined when splitting dataset S on attribute A?",
+   "options": [
+    {
+     "id": "q023o1",
+     "text": "IG(S, A) = Entropy(S) - Σ (|S_v| / |S|) * Entropy(S_v), measuring the expected reduction in entropy.",
+     "correct": true
+    },
+    {
+     "id": "q023o2",
+     "text": "IG(S, A) = Entropy(S) + Σ Entropy(S_v).",
+     "correct": false
+    },
+    {
+     "id": "q023o3",
+     "text": "IG(S, A) = 1 - Accuracy(S).",
+     "correct": false
+    },
+    {
+     "id": "q023o4",
+     "text": "IG(S, A) = TSS - ESS.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q024",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "For a binary classification dataset S containing 8 Positive examples and 8 Negative examples, what is the Shannon Entropy H(S)?",
+   "options": [
+    {
+     "id": "q024o1",
+     "text": "1.0",
+     "correct": true
+    },
+    {
+     "id": "q024o2",
+     "text": "0.0",
+     "correct": false
+    },
+    {
+     "id": "q024o3",
+     "text": "0.5",
+     "correct": false
+    },
+    {
+     "id": "q024o4",
+     "text": "16.0",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q025",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "What is the Shannon Entropy H(S) of a node containing 10 Positive examples and 0 Negative examples?",
+   "options": [
+    {
+     "id": "q025o1",
+     "text": "0.0",
+     "correct": true
+    },
+    {
+     "id": "q025o2",
+     "text": "1.0",
+     "correct": false
+    },
+    {
+     "id": "q025o3",
+     "text": "10.0",
+     "correct": false
+    },
+    {
+     "id": "q025o4",
+     "text": "0.1",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q026",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "Why does standard Information Gain in ID3 exhibit a bias toward attributes with many distinct values (such as 'User_ID' or 'Exact_Timestamp')?",
+   "options": [
+    {
+     "id": "q026o1",
+     "text": "Because splitting on a unique identifier creates many tiny pure leaves (Entropy = 0), yielding maximum Information Gain despite having zero generalization power.",
+     "correct": true
+    },
+    {
+     "id": "q026o2",
+     "text": "Because ID3 cannot process binary attributes.",
+     "correct": false
+    },
+    {
+     "id": "q026o3",
+     "text": "Because attributes with many values always have Entropy = 1.",
+     "correct": false
+    },
+    {
+     "id": "q026o4",
+     "text": "Because ID3 minimizes Information Gain instead of maximizing it.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q027",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "How does the C4.5 algorithm solve ID3's bias toward multi-valued attributes?",
+   "options": [
+    {
+     "id": "q027o1",
+     "text": "By using Gain Ratio, which normalizes Information Gain by Split Information (Intrinsic Value).",
+     "correct": true
+    },
+    {
+     "id": "q027o2",
+     "text": "By replacing Entropy with Euclidean Distance.",
+     "correct": false
+    },
+    {
+     "id": "q027o3",
+     "text": "By forcing all trees to have a maximum depth of 1.",
+     "correct": false
+    },
+    {
+     "id": "q027o4",
+     "text": "By converting all attributes into linear regression slopes.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q028",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "What is the primary purpose of 'Pruning' (pre-pruning or post-pruning) in Decision Trees?",
+   "options": [
+    {
+     "id": "q028o1",
+     "text": "To reduce tree complexity and prevent overfitting to noise in the training data.",
+     "correct": true
+    },
+    {
+     "id": "q028o2",
+     "text": "To increase the number of leaf nodes until training error is strictly 0.",
+     "correct": false
+    },
+    {
+     "id": "q028o3",
+     "text": "To normalize continuous predictors to [0, 1].",
+     "correct": false
+    },
+    {
+     "id": "q028o4",
+     "text": "To compute distances between centroids.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q029",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "A binary classifier produces the following Confusion Matrix on 100 test instances: TP = 30, FN = 10, FP = 20, TN = 40. What are the Accuracy, Precision, and Recall (Sensitivity)?",
+   "options": [
+    {
+     "id": "q029o1",
+     "text": "Accuracy = 70%, Precision = 60%, Recall = 75%",
+     "correct": true
+    },
+    {
+     "id": "q029o2",
+     "text": "Accuracy = 70%, Precision = 75%, Recall = 60%",
+     "correct": false
+    },
+    {
+     "id": "q029o3",
+     "text": "Accuracy = 80%, Precision = 60%, Recall = 75%",
+     "correct": false
+    },
+    {
+     "id": "q029o4",
+     "text": "Accuracy = 70%, Precision = 50%, Recall = 66.7%",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q030",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "Using the same Confusion Matrix (TP = 30, FN = 10, FP = 20, TN = 40), what is the Specificity (True Negative Rate) and the F1-Score?",
+   "options": [
+    {
+     "id": "q030o1",
+     "text": "Specificity = 66.7% (40/60), F1-Score = 66.7% (2 * 0.60 * 0.75 / (0.60 + 0.75))",
+     "correct": true
+    },
+    {
+     "id": "q030o2",
+     "text": "Specificity = 80% (40/50), F1-Score = 67.5%",
+     "correct": false
+    },
+    {
+     "id": "q030o3",
+     "text": "Specificity = 75% (30/40), F1-Score = 70%",
+     "correct": false
+    },
+    {
+     "id": "q030o4",
+     "text": "Specificity = 50% (20/40), F1-Score = 60%",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q031",
+   "type": "mc",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "text": "Why can 'Classification Accuracy' be misleading when evaluating a model on an imbalanced dataset (e.g., 98% non-cheaters and 2% cheaters)?",
+   "options": [
+    {
+     "id": "q031o1",
+     "text": "A trivial model that predicts 'non-cheater' for everyone achieves 98% accuracy while failing to detect a single cheater (Recall = 0%).",
+     "correct": true
+    },
+    {
+     "id": "q031o2",
+     "text": "Accuracy cannot be computed when class proportions are unequal.",
+     "correct": false
+    },
+    {
+     "id": "q031o3",
+     "text": "Accuracy is always lower than Precision on imbalanced datasets.",
+     "correct": false
+    },
+    {
+     "id": "q031o4",
+     "text": "Because Confusion Matrices require equal row sums.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q032",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "What is the primary goal of Clustering as an unsupervised learning task?",
+   "options": [
+    {
+     "id": "q032o1",
+     "text": "To partition unlabeled objects into groups (clusters) such that objects in the same cluster are highly similar (homogeneity) and objects in different clusters are dissimilar (separation).",
+     "correct": true
+    },
+    {
+     "id": "q032o2",
+     "text": "To predict a known discrete target label using historical labeled examples.",
+     "correct": false
+    },
+    {
+     "id": "q032o3",
+     "text": "To fit a continuous hyperplane minimizing squared residuals.",
+     "correct": false
+    },
+    {
+     "id": "q032o4",
+     "text": "To compute the p-value between two experimental groups.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q033",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "What are the iterative steps of Lloyd's K-Means algorithm after choosing K initial centroids?",
+   "options": [
+    {
+     "id": "q033o1",
+     "text": "1) Assign each object to its closest centroid; 2) Recalculate each centroid as the mean of all objects assigned to that cluster; repeat until centroids stop changing.",
+     "correct": true
+    },
+    {
+     "id": "q033o2",
+     "text": "1) Split nodes by Information Gain; 2) Prune leaf nodes; repeat until Entropy = 0.",
+     "correct": false
+    },
+    {
+     "id": "q033o3",
+     "text": "1) Compute K-nearest neighbors; 2) Take majority vote; repeat K times.",
+     "correct": false
+    },
+    {
+     "id": "q033o4",
+     "text": "1) Merge the two closest clusters; 2) Build a dendrogram; repeat until 1 cluster remains.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q034",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "A cluster currently contains three 2D points: P1 = (2, 4), P2 = (4, 6), and P3 = (6, 2). What are the coordinates of the updated centroid for this cluster?",
+   "options": [
+    {
+     "id": "q034o1",
+     "text": "(4, 4)",
+     "correct": true
+    },
+    {
+     "id": "q034o2",
+     "text": "(6, 6)",
+     "correct": false
+    },
+    {
+     "id": "q034o3",
+     "text": "(3, 3)",
+     "correct": false
+    },
+    {
+     "id": "q034o4",
+     "text": "(12, 12)",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q035",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "What objective function does K-Means seek to minimize?",
+   "options": [
+    {
+     "id": "q035o1",
+     "text": "Within-Cluster Sum of Squares (WCSS / Inertia): the sum of squared distances from each point to its assigned cluster centroid.",
+     "correct": true
+    },
+    {
+     "id": "q035o2",
+     "text": "Between-Cluster Sum of Squares (BCSS).",
+     "correct": false
+    },
+    {
+     "id": "q035o3",
+     "text": "Shannon Entropy across all clusters.",
+     "correct": false
+    },
+    {
+     "id": "q035o4",
+     "text": "The number of clusters K.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q036",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "Which of the following is a known limitation of the standard K-Means algorithm?",
+   "options": [
+    {
+     "id": "q036o1",
+     "text": "It requires specifying K in advance, is sensitive to outliers, and can get stuck in local optima depending on initial centroid placement.",
+     "correct": true
+    },
+    {
+     "id": "q036o2",
+     "text": "It can only be applied to datasets with fewer than 50 rows.",
+     "correct": false
+    },
+    {
+     "id": "q036o3",
+     "text": "It requires ground-truth class labels for every point.",
+     "correct": false
+    },
+    {
+     "id": "q036o4",
+     "text": "It can only find non-convex, ring-shaped clusters.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q037",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "How does the 'Elbow Method' help determine an appropriate number of clusters K in K-Means?",
+   "options": [
+    {
+     "id": "q037o1",
+     "text": "By plotting Within-Cluster Sum of Squares (WCSS) against K and picking the point where the rate of decrease sharply bends (diminishing returns).",
+     "correct": true
+    },
+    {
+     "id": "q037o2",
+     "text": "By choosing the K where WCSS reaches 0 (K = N).",
+     "correct": false
+    },
+    {
+     "id": "q037o3",
+     "text": "By selecting the K that maximizes Information Gain.",
+     "correct": false
+    },
+    {
+     "id": "q037o4",
+     "text": "By picking the K where the p-value is less than 0.05.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q038",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "What is the key difference between K-Means and K-Medoids (PAM)?",
+   "options": [
+    {
+     "id": "q038o1",
+     "text": "K-Medoids restricts cluster centers (medoids) to be actual observed data points from the dataset, making it much more robust to outliers than K-Means.",
+     "correct": true
+    },
+    {
+     "id": "q038o2",
+     "text": "K-Medoids is a supervised classifier, while K-Means is unsupervised.",
+     "correct": false
+    },
+    {
+     "id": "q038o3",
+     "text": "K-Medoids does not require specifying K.",
+     "correct": false
+    },
+    {
+     "id": "q038o4",
+     "text": "K-Medoids always uses cosine similarity instead of distances.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q039",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "How is the Davies-Bouldin Index (an internal clustering evaluation metric) interpreted?",
+   "options": [
+    {
+     "id": "q039o1",
+     "text": "Lower values indicate better clustering (compact clusters with small intra-cluster scatter that are well-separated from each other).",
+     "correct": true
+    },
+    {
+     "id": "q039o2",
+     "text": "Higher values indicate better clustering, with 1.0 being the theoretical maximum.",
+     "correct": false
+    },
+    {
+     "id": "q039o3",
+     "text": "It measures the percentage of points matching external ground-truth labels.",
+     "correct": false
+    },
+    {
+     "id": "q039o4",
+     "text": "It equals 0 only when K = 1.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q040",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "What distinguishes an 'Internal' clustering validation criterion (e.g., Silhouette, Davies-Bouldin) from an 'External' validation criterion (e.g., Rand Index, Purity)?",
+   "options": [
+    {
+     "id": "q040o1",
+     "text": "Internal criteria evaluate cluster quality using only the intrinsic geometry/distances of the clustered data, whereas External criteria compare the clusters against known ground-truth labels.",
+     "correct": true
+    },
+    {
+     "id": "q040o2",
+     "text": "Internal criteria are computed on the training set, while External criteria are computed on the test set.",
+     "correct": false
+    },
+    {
+     "id": "q040o3",
+     "text": "Internal criteria apply only to Hierarchical Clustering, while External criteria apply only to K-Means.",
+     "correct": false
+    },
+    {
+     "id": "q040o4",
+     "text": "Internal criteria require R, while External criteria require Python.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q041",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "What is the key structural difference between Hierarchical Clustering (Agglomerative) and Partitional Clustering (K-Means)?",
+   "options": [
+    {
+     "id": "q041o1",
+     "text": "Hierarchical clustering builds a nested tree of clusters (dendrogram) across all granularities without requiring K upfront, whereas K-Means partitions data into K flat, non-overlapping clusters.",
+     "correct": true
+    },
+    {
+     "id": "q041o2",
+     "text": "Hierarchical clustering requires labeled target variables, whereas K-Means does not.",
+     "correct": false
+    },
+    {
+     "id": "q041o3",
+     "text": "Hierarchical clustering only works on 1-dimensional variables.",
+     "correct": false
+    },
+    {
+     "id": "q041o4",
+     "text": "K-Means builds a dendrogram from top to bottom.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q042",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "In R, what is the purpose of setting `nstart = 25` inside `kmeans(data, centers = 4, nstart = 25)`?",
+   "options": [
+    {
+     "id": "q042o1",
+     "text": "It runs K-Means 25 times with different random initial centroid sets and returns the solution with the lowest total within-cluster sum of squares.",
+     "correct": true
+    },
+    {
+     "id": "q042o2",
+     "text": "It tests all values of K from 1 to 25 and automatically selects the best K.",
+     "correct": false
+    },
+    {
+     "id": "q042o3",
+     "text": "It limits the maximum number of iterations per run to 25.",
+     "correct": false
+    },
+    {
+     "id": "q042o4",
+     "text": "It removes the first 25 outliers from the dataset before clustering.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q043",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "Why should numerical features be standardized (e.g., using `scale()` in R) before running K-Means clustering?",
+   "options": [
+    {
+     "id": "q043o1",
+     "text": "Because K-Means relies on Euclidean distance, so variables with larger numeric scales (e.g., Total Spent in euros vs. Sessions per week) would dominate cluster assignments.",
+     "correct": true
+    },
+    {
+     "id": "q043o2",
+     "text": "Because `kmeans()` in R fails if any variable has a mean greater than 10.",
+     "correct": false
+    },
+    {
+     "id": "q043o3",
+     "text": "To ensure that every cluster contains the exact same number of observations.",
+     "correct": false
+    },
+    {
+     "id": "q043o4",
+     "text": "To convert categorical strings into dummy variables automatically.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q044",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "A Silhouette coefficient s(i) for an observation i ranges from -1 to +1. What does a value close to +1 indicate?",
+   "options": [
+    {
+     "id": "q044o1",
+     "text": "The observation is well-matched to its own cluster (small intra-cluster distance) and poorly matched to neighboring clusters (large nearest-cluster distance).",
+     "correct": true
+    },
+    {
+     "id": "q044o2",
+     "text": "The observation has likely been assigned to the wrong cluster.",
+     "correct": false
+    },
+    {
+     "id": "q044o3",
+     "text": "The observation lies directly on the decision boundary between two clusters.",
+     "correct": false
+    },
+    {
+     "id": "q044o4",
+     "text": "The number of clusters K is equal to the sample size N.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "q045",
+   "type": "mc",
+   "topic": "Clustering",
+   "points": 1,
+   "multi": false,
+   "text": "Suppose you cluster 100 players into 3 clusters. Cluster 1 has 40 players (30 Casual, 10 Hardcore), Cluster 2 has 35 players (30 Hardcore, 5 Social), and Cluster 3 has 25 players (20 Social, 5 Casual). What is the external 'Purity' of this clustering?",
+   "options": [
+    {
+     "id": "q045o1",
+     "text": "80% (0.80)",
+     "correct": true
+    },
+    {
+     "id": "q045o2",
+     "text": "75% (0.75)",
+     "correct": false
+    },
+    {
+     "id": "q045o3",
+     "text": "85% (0.85)",
+     "correct": false
+    },
+    {
+     "id": "q045o4",
+     "text": "33.3% (0.33)",
+     "correct": false
+    }
+   ]
+  }
+ ]
+}
