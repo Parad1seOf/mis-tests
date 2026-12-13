@@ -106,6 +106,45 @@
   .qtable { border-collapse: collapse; font-variant-numeric: tabular-nums; }
   .qtable th, .qtable td { border: 1px solid var(--border); padding: 5px 16px; text-align: center; min-width: 40px; }
   .qtable th { background: var(--accent-soft); color: var(--accent); }
+  /* Guides */
+  .card.guide-card { border-color: var(--accent); background: linear-gradient(180deg, var(--accent-soft), var(--card) 70%); }
+  .kind { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .progress { height: 6px; border-radius: 99px; background: var(--border); overflow: hidden; }
+  .progress > i { display: block; height: 100%; background: var(--ok); width: 0; transition: width .2s; }
+  .g-top { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
+  .g-toc { position: sticky; top: 58px; z-index: 4; display: flex; gap: 6px; overflow-x: auto; padding: 8px 0; margin-bottom: 10px; background: var(--bg); scrollbar-width: thin; }
+  .g-toc a { flex: none; font-size: 13px; text-decoration: none; color: var(--text); padding: 4px 10px; border: 1px solid var(--border); border-radius: 99px; background: var(--card); white-space: nowrap; }
+  .g-toc a.done { border-color: var(--ok); color: var(--ok); }
+  .g-toc a.done::before { content: "✓ "; }
+  details.g-sec { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 14px; scroll-margin-top: 110px; box-shadow: 0 1px 2px rgba(30,20,80,.05); }
+  details.g-sec > summary { cursor: pointer; list-style: none; padding: 14px 16px; display: flex; gap: 10px; align-items: center; font-weight: 700; font-size: 17px; }
+  details.g-sec > summary::-webkit-details-marker { display: none; }
+  details.g-sec > summary::before { content: "▾"; color: var(--accent); transition: transform .15s; }
+  details.g-sec:not([open]) > summary::before { transform: rotate(-90deg); }
+  details.g-sec.done > summary .g-num { background: var(--ok); color: #fff; }
+  .g-num { flex: none; width: 26px; height: 26px; border-radius: 99px; display: grid; place-items: center; font-size: 13px; background: var(--accent-soft); color: var(--accent); }
+  .g-body { padding: 0 16px 16px; }
+  .g-body h3 { font-size: 16px; margin: 18px 0 6px; }
+  .g-body p, .g-body li { margin: 6px 0; }
+  .g-body ul, .g-body ol { padding-left: 22px; }
+  .g-body table { border-collapse: collapse; font-size: 14px; margin: 8px 0; width: 100%; }
+  .g-body th, .g-body td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  .g-body th { background: var(--accent-soft); color: var(--accent); }
+  .g-body .tw { overflow-x: auto; }
+  .g-body code, .g-body pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 13px; }
+  .g-body pre { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px; overflow-x: auto; line-height: 1.4; }
+  .g-body .f { display: block; text-align: center; font-size: 16px; padding: 8px; margin: 8px 0; background: var(--bg); border-radius: 8px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; }
+  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 3px; }
+  .frac > span:first-child { border-bottom: 1px solid currentColor; padding: 0 4px; }
+  .g-body .key { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 8px 12px; border-radius: 0 8px 8px 0; margin: 10px 0; }
+  .g-body .warn { border-left: 3px solid var(--bad); background: var(--bad-soft); padding: 8px 12px; border-radius: 0 8px 8px 0; margin: 10px 0; }
+  .g-body details.sol { border: 1px dashed var(--ok); border-radius: 8px; padding: 6px 10px; margin: 8px 0 14px; }
+  .g-body details.sol > summary { cursor: pointer; color: var(--ok); font-weight: 600; }
+  .g-foot { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; border-top: 1px solid var(--border); margin-top: 14px; padding-top: 12px; }
+  @media print {
+    details.g-sec { break-inside: auto; }
+    .g-toc { display: none; }
+  }
   @media print {
     header, .no-print { display: none !important; }
     body { background: #fff; color: #000; }
@@ -162,6 +201,25 @@
       <button class="primary" data-add="tf">+ Verdadero / Falso</button>
     </div>
     <p class="hint" style="text-align:center;margin-top:12px" id="summary"></p>
+  </section>
+
+  <!-- GUIDE READER -->
+  <section id="guideView" class="hidden">
+    <div class="card">
+      <div class="g-top no-print">
+        <button id="guideBack" type="button">← Biblioteca</button>
+        <span class="spacer"></span>
+        <button id="guideOpenAll" type="button">Abrir todo</button>
+        <button id="guideCloseAll" type="button">Cerrar todo</button>
+        <button id="guidePrint" type="button">Imprimir</button>
+      </div>
+      <span class="kind">Guía de estudio</span>
+      <h2 id="gTitle" style="margin:2px 0 4px"></h2>
+      <p id="gDesc" class="hint qtext" style="margin:0 0 10px"></p>
+      <div class="row"><div class="progress spacer"><i id="gBar"></i></div><span class="hint" id="gProg"></span></div>
+    </div>
+    <nav class="g-toc no-print" id="gToc"></nav>
+    <div id="gBody"></div>
   </section>
 
   <!-- TAKE MODE -->
@@ -460,11 +518,69 @@
   async function loadLib() {
     try {
       const idx = await (await fetch("tests/index.json", { cache: "no-cache" })).json();
-      bundled = (await Promise.all(idx.map(e => { const o = typeof e === "string" ? { file: e } : e; return fetch("tests/" + encodeURI(o.file), { cache: "no-cache" }).then(r => r.json()).then(norm).then(t => { if (o.subject) t.subject = o.subject; return t; }).catch(() => null); }))).filter(Boolean);
+      bundled = (await Promise.all(idx.map(e => { const o = typeof e === "string" ? { file: e } : e; return fetch("tests/" + encodeURI(o.file), { cache: "no-cache" }).then(r => r.json()).then(norm).then(t => { if (o.subject) t.subject = o.subject; t._file = o.file; return t; }).catch(() => null); }))).filter(Boolean);
       libState = "ok";
     } catch { libState = "error"; }
+    try {
+      const gidx = await (await fetch("guides/index.json", { cache: "no-cache" })).json();
+      guides = (await Promise.all(gidx.map(g => fetch("guides/" + encodeURI(g.file), { cache: "no-cache" }).then(r => r.ok ? r.text() : null).then(html => html && { ...g, html }).catch(() => null)))).filter(Boolean);
+    } catch { guides = []; }
     if (mode === "lib") renderLib();
   }
+
+  /* ---------- GUIDES ---------- */
+  let guides = [], curGuide = null;
+  const doneKey = g => "tb-guide-done:" + g.file;
+  const getDone = g => { try { return JSON.parse(localStorage.getItem(doneKey(g))) || []; } catch { return []; } };
+  const setDone = (g, arr) => { try { localStorage.setItem(doneKey(g), JSON.stringify(arr)); } catch {} };
+  const guideSections = g => { const t = document.createElement("template"); t.innerHTML = g.html; return [...t.content.querySelectorAll("section[data-id]")]; };
+
+  function openGuide(i) {
+    curGuide = guides[i]; setMode("guide");
+    $("#gTitle").textContent = curGuide.title; $("#gDesc").textContent = curGuide.desc || "";
+    const secs = guideSections(curGuide);
+    $("#gBody").innerHTML = secs.map((s, k) => {
+      const pr = s.dataset.practice ? JSON.parse(s.dataset.practice) : [];
+      const btns = pr.map(p => `<button type="button" class="primary" data-practice='${esc(JSON.stringify(p))}'>Practicar: ${esc(p.label)}</button>`).join("");
+      return `<details class="g-sec" id="g-${esc(s.dataset.id)}" data-sec="${esc(s.dataset.id)}">
+        <summary><span class="g-num">${k + 1}</span><span>${esc(s.dataset.title)}</span></summary>
+        <div class="g-body">${s.innerHTML}
+          <div class="g-foot no-print">${btns}<span class="spacer"></span><label class="row hint"><input type="checkbox" data-done> Estudiado</label></div>
+        </div></details>`;
+    }).join("");
+    $("#gToc").innerHTML = secs.map((s, k) => `<a href="#g-${esc(s.dataset.id)}" data-sec="${esc(s.dataset.id)}">${k + 1}. ${esc(s.dataset.short || s.dataset.title)}</a>`).join("");
+    const first = $("#gBody details"); if (first) first.open = true;
+    paintDone();
+  }
+  function paintDone() {
+    const done = getDone(curGuide), secs = [...document.querySelectorAll("#gBody details.g-sec")];
+    secs.forEach(d => { const on = done.includes(d.dataset.sec); d.classList.toggle("done", on); d.querySelector("[data-done]").checked = on; });
+    document.querySelectorAll("#gToc a").forEach(a => a.classList.toggle("done", done.includes(a.dataset.sec)));
+    const n = secs.filter(d => done.includes(d.dataset.sec)).length;
+    $("#gBar").style.width = (secs.length ? n / secs.length * 100 : 0) + "%";
+    $("#gProg").textContent = `${n}/${secs.length} estudiadas`;
+  }
+  $("#gBody").addEventListener("change", e => {
+    if (!e.target.matches("[data-done]")) return;
+    const id = e.target.closest("[data-sec]").dataset.sec; let done = getDone(curGuide).filter(x => x !== id);
+    if (e.target.checked) done.push(id); setDone(curGuide, done); paintDone();
+  });
+  $("#gToc").addEventListener("click", e => {
+    const a = e.target.closest("a[data-sec]"); if (!a) return; e.preventDefault();
+    const d = document.getElementById("g-" + a.dataset.sec); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  $("#gBody").addEventListener("click", e => {
+    const b = e.target.closest("[data-practice]"); if (!b) return;
+    const p = JSON.parse(b.dataset.practice), t = bundled.find(x => x._file === p.file);
+    if (!t) { alert("No encuentro el test " + p.file + " en la biblioteca."); return; }
+    test = structuredClone(t); test.instant = true; save(); setMode("take");
+    if (p.topics && p.topics.length) { document.querySelectorAll("#topics input").forEach(i => i.checked = p.topics.includes(i.value)); updateAvail(); }
+  });
+  $("#guideBack").addEventListener("click", () => setMode("lib"));
+  $("#guideOpenAll").addEventListener("click", () => document.querySelectorAll("#gBody details").forEach(d => d.open = true));
+  $("#guideCloseAll").addEventListener("click", () => document.querySelectorAll("#gBody details").forEach(d => d.open = false));
+  $("#guidePrint").addEventListener("click", () => { document.querySelectorAll("#gBody details").forEach(d => d.open = true); window.print(); });
+
   function renderLib() {
     const all = [...bundled.map(t => [t, false]), ...imported.map(t => [t, true])];
     const card = ([t, imp], i) => {
@@ -476,6 +592,15 @@
         <div class="row"><button class="primary" data-open="${i}" data-m="take">Empezar</button><button data-open="${i}" data-m="edit">Ver / editar</button></div></div>`;
     };
     const groups = new Map();
+    guides.forEach((g, i) => {
+      const k = g.subject || "Sin asignatura"; if (!groups.has(k)) groups.set(k, []);
+      const n = guideSections(g).length, d = getDone(g).length;
+      groups.get(k).push(`<div class="card guide-card"><span class="kind">Guía de estudio</span>
+        <h3>${esc(g.title)}</h3>
+        <p class="hint qtext" style="margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${esc(g.desc || "")}</p>
+        <div class="row"><div class="progress spacer"><i style="width:${n ? d / n * 100 : 0}%"></i></div><span class="hint">${d}/${n}</span></div>
+        <div class="row"><button class="primary" data-guide="${i}">${d ? "Seguir leyendo" : "Leer guía"}</button></div></div>`);
+    });
     all.forEach((x, i) => {
       const k = x[1] ? "Importados · solo en tu navegador" : (x[0].subject || "Sin asignatura");
       if (!groups.has(k)) groups.set(k, []);
@@ -489,6 +614,7 @@
     renderLib.all = all;
   }
   $("#lib").addEventListener("click", e => {
+    const g = e.target.closest("[data-guide]"); if (g) { openGuide(+g.dataset.guide); return; }
     const b = e.target.closest("[data-open]"); if (!b) return;
     test = structuredClone(renderLib.all[+b.dataset.open][0]); save(); setMode(b.dataset.m);
   });
@@ -497,8 +623,8 @@
   function setMode(m) {
     mode = m;
     document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
-    ["lib", "edit", "take"].forEach(k => $("#" + k + "View").classList.toggle("hidden", k !== m));
-    m === "edit" ? renderEdit() : m === "take" ? showSetup() : renderLib();
+    ["lib", "edit", "take", "guide"].forEach(k => $("#" + k + "View").classList.toggle("hidden", k !== m));
+    m === "edit" ? renderEdit() : m === "take" ? showSetup() : m === "guide" ? null : renderLib();
     window.scrollTo(0, 0);
   }
   document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));

@@ -1,0 +1,407 @@
+<!-- Study guide · Anàlisi de Dades. Each <section data-id> becomes one collapsible block in the reader.
+     data-practice = list of {file, topics, label}: buttons that open that test filtered to those topics. -->
+
+<section data-id="examen" data-title="What the exam looks like" data-short="El examen">
+<p><b>Wednesday 16 December, 6 pm, room TCM1-212.</b> Calculator only. Written part + multiple-choice part. Ester will use the stress dataset in one or more exercises and show you <b>precomputed outputs</b>: your job is to choose the method, read the numbers and interpret them.</p>
+<div class="key">Every past exam has the same shape: a big hypothesis test (≈5 points), then regression, then classification (confusion matrix, K-NN, decision tree), then short definitions (metrics, descriptive stats).</div>
+<div class="tw"><table>
+<tr><th>Exam</th><th>Ex. 1 (biggest)</th><th>Ex. 2</th><th>Ex. 3</th><th>Ex. 4</th></tr>
+<tr><td>2023-24 (A)</td><td>Two independent samples on anxiety by hand + redesign as pre-post (paired)</td><td>Confusion matrix from a K-NN table, accuracy per class, effect of K</td><td>Decision tree (Titanic): best rule, compare groups, rough accuracy</td><td>Define ARPPU, LTV, retention, MAUU</td></tr>
+<tr><td>2022-23</td><td>Two independent samples on neuroticism, one- then two-tailed</td><td>Read an R <code>lm</code> output: variables, significance, formula, prediction, R²</td><td>—</td><td>—</td></tr>
+<tr><td>2021-22</td><td>Interpret tests quoted in a paper (paired vs independent, p-values)</td><td><code>lm</code> with dummy variables</td><td>Three tests from a table of means and SDs</td><td>LTV, five numbers, mean, boxplot</td></tr>
+<tr><td>2020</td><td>A/B test (Netflix images), one- and two-tailed</td><td>Design an experiment (one-sample test)</td><td>Normal distribution probability</td><td>Barplot, DAU/MAU, ARPU/ARPPU, conversion</td></tr>
+</table></div>
+<h3>What the stress dataset lets her ask</h3>
+<ul>
+<li><b>Paired test</b> (same students, T1 vs T2): did stress/anxiety decrease? did mindfulness/well-being increase?</li>
+<li><b>Independent samples</b> between groups: meditators vs not, women vs men, work experience, entrepreneurs.</li>
+<li><b>Regression</b>: predict well-being (or stress at T2); gender, meditation… become dummies.</li>
+<li><b>Classification</b>: predict a category (high/low stress) with a tree or K-NN; read a confusion matrix.</li>
+<li><b>Clustering</b>: k-means on the four scores; describe the profiles.</li>
+</ul>
+<h3>How she marks</h3>
+<p>Research question → H0/H1 → name the test precisely ("two paired samples, one-tailed, lower tail") → formula with numbers → observed value, critical value, p-value → decision using <i>both</i> → answer the research question in words → reflection (sample size, variance, design). Missing justification loses points.</p>
+</section>
+
+<section data-id="hipotesis" data-title="Hypothesis testing (the 5-point exercise)" data-short="Contraste de hipótesis"
+ data-practice='[{"file":"test2_analisis_de_dades.json","topics":["Inferential Statistics"],"label":"Inferencial (Test 2)"},{"file":"test4_analisis_de_dades.json","topics":["Hypothesis testing"],"label":"Contrastes (Test 4)"}]'>
+<h3>The eight steps</h3>
+<ol>
+<li><b>Research question</b> in words.</li>
+<li><b>Hypotheses</b> about the population (μ, never x̄). "more/increase" → H1: &gt;; "less/decrease" → H1: &lt;; "different" → H1: ≠. H0 is the equality.</li>
+<li><b>Confidence level and α</b>: 95% → 0.05 · 99% → 0.01 · 98% → 0.02 · 90% → 0.10.</li>
+<li><b>Type of test</b>: one sample / two paired / two independent; one-tailed (upper/lower) or two-tailed; t-Student (small n) or normal.</li>
+<li><b>Observed value</b>: formula, then numbers.</li>
+<li><b>Critical value</b> from the table (two-tailed: α/2 each side, ±).</li>
+<li><b>p-value</b> from the table (two-tailed: ×2).</li>
+<li><b>Decision + answer</b>: reject H0 if the observed value is in the rejection region and p &lt; α. Answer the question "at 95% confidence level".</li>
+</ol>
+<h3>Which test?</h3>
+<div class="tw"><table>
+<tr><th>Situation</th><th>Test</th><th>Stress dataset example</th></tr>
+<tr><td>One group vs a known value</td><td>One sample</td><td>Is mean stress different from the scale midpoint?</td></tr>
+<tr><td>Same people twice (pre-post) or matched pairs</td><td><b>Paired</b>: compute d = T2 − T1, then a one-sample test with μ₀ = 0</td><td>Did stress decrease from T1 to T2?</td></tr>
+<tr><td>Two different groups</td><td><b>Independent</b> samples (A/B test)</td><td>Do meditators have higher mindfulness?</td></tr>
+<tr><td>More than two groups</td><td>ANOVA (only named)</td><td>Stress across student statuses</td></tr>
+</table></div>
+<h3>Formulas</h3>
+<span class="f">One sample: t = <span class="frac"><span>x̄ − μ₀</span><span>s / √n</span></span> &nbsp;&nbsp;·&nbsp;&nbsp; Paired: t = <span class="frac"><span>d̄ − 0</span><span>s<sub>d</sub> / √n</span></span></span>
+<span class="f">Independent, unequal variances (Welch): t = <span class="frac"><span>x̄₁ − x̄₂</span><span>√( s₁²/n₁ + s₂²/n₂ )</span></span></span>
+<span class="f">Independent, pooled: s = √<span class="frac"><span>(n₁−1)s₁² + (n₂−1)s₂²</span><span>n₁ + n₂ − 2</span></span> &nbsp;&nbsp; t = <span class="frac"><span>x̄₁ − x̄₂</span><span>s · √(1/n₁ + 1/n₂)</span></span></span>
+<span class="f">Sample variance: s² = <span class="frac"><span>Σ (xᵢ − x̄)²</span><span>n − 1</span></span> &nbsp;&nbsp; s = √s²</span>
+<p>2023-24 solution and slides use Welch; 2022-23 and 2021-22 use pooled. If she says "use the normal distribution", use the <b>z</b> row.</p>
+<h3>Reading the cheat-sheet table</h3>
+<p>The table gives <b>right-tail</b> areas. Row = df (n − 1 for one-sample/paired; n₁ + n₂ − 2 for two samples unless told otherwise). Last row <b>z</b> = normal.</p>
+<div class="tw"><table>
+<tr><th>Right-tail area</th><th>0.10</th><th>0.05</th><th>0.025</th><th>0.01</th><th>0.005</th></tr>
+<tr><td>z (normal)</td><td>1.282</td><td>1.645</td><td>1.960</td><td>2.326</td><td>2.576</td></tr>
+<tr><td>t, df = 7</td><td>1.415</td><td>1.895</td><td>2.365</td><td>2.998</td><td>3.499</td></tr>
+<tr><td>t, df = 9</td><td>1.383</td><td>1.833</td><td>2.262</td><td>2.821</td><td>3.250</td></tr>
+<tr><td>t, df = 23</td><td>1.319</td><td>1.714</td><td>2.069</td><td>2.500</td><td>2.807</td></tr>
+</table></div>
+<ul>
+<li><b>Critical value</b>: upper → +value at α; lower → −value at α; two-tailed → ±value at α/2 (95% → ±1.96).</li>
+<li><b>p-value by bracketing</b>: find the two columns |t| falls between. z = 2.02 is between 1.960 and 2.326 → 0.01 &lt; p &lt; 0.025. Two-tailed: double both bounds.</li>
+<li><b>Negative t</b>: the curve is symmetrical, P(T &lt; −2.6) = P(T &gt; 2.6).</li>
+</ul>
+<h3>The drawing</h3>
+<p>Bell curve centred at 0; mark the critical value(s) and shade the rejection region; mark t<sub>obs</sub>; the p-value is the area beyond t<sub>obs</sub> in the direction of H1 (both tails if two-tailed).</p>
+<h3>Reflection questions she always asks</h3>
+<ul>
+<li><b>Means differ but H0 not rejected?</b> Small samples, high variance or small difference. Bigger n or smaller s → bigger |t|.</li>
+<li><b>One- → two-tailed</b>: same t<sub>obs</sub>; critical moves out (1.645 → 1.96); p doubles. Harder to reject.</li>
+<li><b>Control group</b>: the group without the intervention.</li>
+<li><b>Redesign with one group</b>: pre-post → paired test.</li>
+<li><b>Stress dataset</b>: no control group → a T1–T2 change does not prove the course <i>caused</i> it.</li>
+</ul>
+<div class="warn">Say "we cannot reject H0 / we didn't find evidence", never "we accept H0".</div>
+</section>
+
+<section data-id="regresion" data-title="Regression: reading an R lm output" data-short="Regresión"
+ data-practice='[{"file":"test1_analisis_de_dades.json","topics":["Regression"],"label":"Regresión (Test 1)"},{"file":"test3_analisis_de_dades.json","topics":["Regression"],"label":"Regresión (Test 3)"}]'>
+<p>Regression predicts a <b>numerical</b> dependent variable. She gives you the R output; the answers are always in the same places.</p>
+<div class="tw"><table>
+<tr><th>Question</th><th>Where</th><th>What to write</th></tr>
+<tr><td>Method?</td><td><code>lm(formula = …)</code></td><td>Linear regression; coefficients by <b>Ordinary Least Squares</b> (minimise squared errors).</td></tr>
+<tr><td>Dependent / independent</td><td><code>y ~ x1 + x2</code></td><td>Left of ~ = dependent; right = independent.</td></tr>
+<tr><td>Significant variables</td><td><code>Pr(&gt;|t|)</code>, stars</td><td>p &lt; 0.05 → coefficient ≠ 0 → real effect. "." = p &lt; 0.1 (weak).</td></tr>
+<tr><td>Effect</td><td><code>Estimate</code></td><td>Each extra unit of x changes y by the estimate, others held constant.</td></tr>
+<tr><td>Formula</td><td>Estimates</td><td>y = intercept + b₁x₁ + b₂x₂ + … (dummies too)</td></tr>
+<tr><td>Prediction</td><td>Formula</td><td>Plug values; dummy = 1 if in that category, 0 if reference.</td></tr>
+<tr><td>Quality</td><td><code>Multiple R-squared</code></td><td>Share of the variance of y explained (0–1).</td></tr>
+</table></div>
+<h3>R² in one paragraph</h3>
+<p>R² = explained / total variation = Reg SS / Total SS, with Total SS = Reg SS + Residual SS. R² = 1 → perfect fit; R² = 0 → x tells nothing about y. R² = 0.47 → "the model explains 47% of the variance of y" (never "47% correct predictions"). Low R² is common for human behaviour; significant variables can still be interpreted. To improve: add relevant variables.</p>
+<h3>Dummy variables</h3>
+<p>A categorical predictor becomes 0/1 variables for every category except the <b>reference level</b> (absorbed in the intercept). <code>genderM</code> = men vs women, other things equal. Four seasons with summer as reference → 3 dummies, each read "compared with summer".</p>
+<h3>Worked example (2022-23)</h3>
+<p><code>ltv = 3.29 + 0.175·age + 2.23·genderM + 1.57·minutes</code>, R² = 0.47. Only <code>minutes</code> clearly significant; age borderline (p = 0.074). Woman, 50, 10 min/day: 3.29 + 0.175·50 + 0 + 1.57·10 ≈ 27.7 (Ester rounds to 27.49).</p>
+<h3>Assumptions</h3>
+<p>Linear relation; residuals roughly normal and centred on 0 (Residuals line: median ≈ 0, Min/Max symmetrical); constant variance; independent observations.</p>
+</section>
+
+<section data-id="clasificacion" data-title="Classification: confusion matrix, K-NN, decision trees" data-short="Clasificación"
+ data-practice='[{"file":"test1_analisis_de_dades.json","topics":["Confusion matrix","Decision trees","K-NN"],"label":"Test 1"},{"file":"test3_analisis_de_dades.json","topics":["K-NN","Decision trees"],"label":"K-NN y árboles (Test 3)"}]'>
+<div class="tw"><table>
+<tr><th></th><th>Regression</th><th>Classification</th></tr>
+<tr><td>Output</td><td>Numerical</td><td>Categories (binary or more)</td></tr>
+<tr><td>Question</td><td>How much will the customer spend?</td><td>Will the customer churn?</td></tr>
+<tr><td>Algorithms</td><td>Linear regression, regression trees, K-NN, neural nets</td><td>Decision trees, K-NN, neural nets</td></tr>
+<tr><td>Model fit</td><td>R², error</td><td>Accuracy, confusion matrix</td></tr>
+</table></div>
+<p>Both are <b>supervised</b> (learn from labelled data). Clustering is <b>unsupervised</b>.</p>
+<h3>Confusion matrix</h3>
+<ul>
+<li><b>Overall accuracy</b> = diagonal / total.</li>
+<li><b>Accuracy per class</b> (Ester's definition) = correct of that class / <b>actual</b> total of that class (the reference column).</li>
+<li>Lowest per-class accuracy = hardest class.</li>
+<li>In her exams: rows = prediction, columns = actual.</li>
+</ul>
+<p>2023-24: 10 players, actual C = 5, S = 5; correct C = 3, S = 2. Overall 50%; C = 60%; S = 40% → S hardest.</p>
+<h3>K-NN</h3>
+<ol><li>Learning = storing the data.</li><li>New example: distance to every stored example.</li><li>Take the K nearest; assign the <b>majority class</b>. K-NN classifies by <b>similarity</b>.</li></ol>
+<span class="f">d(x, y) = √ Σ (xᵢ − yᵢ)²</span>
+<ul>
+<li><b>K</b> = how many neighbours vote. Accuracy tends to rise with K, then falls (slides ≈ 5–7, her solution ≈ 11). Odd K avoids ties.</li>
+<li><b>Normalise</b> (min-max: x' = (x − min)/(max − min)) or the attribute with the bigger range dominates.</li>
+<li>Pros: simple, numerical + categorical, good baseline. Cons: black box, depends on K, needs normalisation, slow prediction, no attribute importance.</li>
+</ul>
+<h3>Decision trees</h3>
+<ul>
+<li><b>Internal node</b> = test on one attribute · <b>branch</b> = a value · <b>leaf</b> = predicted class.</li>
+<li>ID3/C4.5: top-down, greedy; pick the attribute with the highest <b>information gain</b>. No backtracking.</li>
+<li>C4.5 adds numerical attributes and <b>pruning</b> against <b>overfitting</b> (100% on training ≠ good).</li>
+<li>Pros: white box (rules), no normalisation, fast. Cons: overfits easily; optimal tree is expensive.</li>
+</ul>
+<span class="f">Entropy(S) = − Σ pᵢ log₂ pᵢ &nbsp;&nbsp;·&nbsp;&nbsp; Gain(S, A) = Entropy(S) − Σ <span class="frac"><span>|S<sub>v</sub>|</span><span>|S|</span></span> Entropy(S<sub>v</sub>)</span>
+<p>Pure node → 0; 50/50 node → 1. Calculator: log₂(p) = ln(p) / ln(2).</p>
+<h3>Reading an rpart plot (Titanic)</h3>
+<ul>
+<li>Node shows class, proportion of the second class (0.19 = 19% survived) and % of all examples.</li>
+<li><b>Most important rule</b>: leaf with the largest % of examples → "IF sex = male AND age ≥ 9.5 THEN died" (61% of passengers, 83% accuracy).</li>
+<li><b>Rough accuracy</b>: Σ (% of leaf × purity). Ester: (0.61·0.83 + 0.19·0.93)/(0.61 + 0.19) ≈ 85%.</li>
+</ul>
+</section>
+
+<section data-id="clustering" data-title="Clustering: k-means" data-short="Clustering"
+ data-practice='[{"file":"test3_analisis_de_dades.json","topics":["Clustering"],"label":"Clustering (Test 3)"}]'>
+<p>Groups <b>unlabelled</b> data so that members are close (<b>homogeneity</b>) and groups are far apart (<b>separation</b>). Unsupervised.</p>
+<h3>Algorithm</h3>
+<ol><li>Choose K and initial centroids.</li><li>Assign each point to the nearest centroid.</li><li>Recompute each centroid as the mean of its points.</li><li>Repeat 2–3 until nothing changes.</li></ol>
+<p>Minimises the squared error; reaches a <b>local</b> minimum (run several times). Sensitive to outliers; numerical variables only; <b>normalise</b> first.</p>
+<h3>Choosing K and evaluating</h3>
+<ul>
+<li>K: "fundamental problem of cluster validity" → expertise, plots, indices.</li>
+<li>Internal: compactness = within / between distances (smaller better); Davies-Bouldin (smaller better).</li>
+<li>External: compare with known classes (accuracy, Rand index = (TP + TN)/|D|).</li>
+</ul>
+<p>Applications: market segmentation, player profiles, student profiles in the stress dataset.</p>
+</section>
+
+<section data-id="descriptiva" data-title="Descriptive statistics and game metrics" data-short="Descriptiva y métricas"
+ data-practice='[{"file":"test2_analisis_de_dades.json","topics":["Descriptive Statistics","Data Visualization"],"label":"Descriptiva (Test 2)"},{"file":"test2_analisis_de_dades.json","topics":["Game Metrics","Introduction & CRISP-DM"],"label":"Métricas y CRISP-DM (Test 2)"}]'>
+<h3>Descriptive statistics</h3>
+<ul>
+<li><b>Mean</b> = sum / n · <b>Median</b> = middle of sorted data · <b>Mode</b> = most frequent.</li>
+<li><b>Five numbers</b>: min, Q1, median, Q3, max (R <code>fivenum</code>: Q1/Q3 = medians of lower/upper halves, median included in both when n is odd).</li>
+<li><b>IQR</b> = Q3 − Q1 (robust to outliers). <b>Outliers</b>: below Q1 − 1.5·IQR or above Q3 + 1.5·IQR.</li>
+<li><b>Variance</b> (squared units), <b>sd</b> (same units), <b>CV</b> = sd / mean.</li>
+<li>Plots: barplot (categories), pie (parts of a whole), histogram (one numerical variable), boxplot (compare groups, e.g. T1 vs T2), scatterplot (two numerical).</li>
+</ul>
+<h3>Game metrics</h3>
+<div class="tw"><table>
+<tr><th>Metric</th><th>Meaning / formula</th></tr>
+<tr><td>DAU / MAU / MAUU</td><td>Daily / monthly active users; MAUU counts each user once a month</td></tr>
+<tr><td>DAU/MAU (stickiness)</td><td>0.9 = very engaged; 0.1 = weak engagement</td></tr>
+<tr><td>Retention dn</td><td>Active on day n / installed on day 0 (d1, d3, d7, d30)</td></tr>
+<tr><td>Churn</td><td>1 − retention</td></tr>
+<tr><td>ARPU</td><td>Revenue / all users</td></tr>
+<tr><td>ARPPU</td><td>Revenue / <b>paying</b> users</td></tr>
+<tr><td>Conversion</td><td>Paying / all users = ARPU / ARPPU</td></tr>
+<tr><td>LTV</td><td>Total a user spends during their life in the game</td></tr>
+<tr><td>Avg. session</td><td>Total playtime / number of sessions</td></tr>
+</table></div>
+<p>2020: ARPU 0.1, ARPPU 14.3, N 10,000 → revenue 1,000; paying 69.9; conversion 0.70%.</p>
+<p>Economy: <b>sources</b> (earn), <b>sinks</b> (spend), <b>flow</b> (balance, should be stable). Families: gameplay, customer, community, performance, process metrics.</p>
+<h3>Concepts for multiple choice</h3>
+<ul>
+<li><b>CRISP-DM</b>: business understanding → data understanding → data preparation → modelling → evaluation → deployment.</li>
+<li><b>KDD</b>: valid, novel, potentially useful, understandable patterns.</li>
+<li><b>Statistics</b>: descriptive, probability, inferential, regression · <b>Data mining</b>: classification, regression, association, clustering.</li>
+</ul>
+</section>
+
+<section data-id="test1" data-title="Multiple choice: Test 1 answers explained" data-short="Test 1 resuelto"
+ data-practice='[{"file":"test1_analisis_de_dades.json","topics":[],"label":"Hacer Test 1"},{"file":"test4_analisis_de_dades.json","topics":["MC practice"],"label":"15 preguntas extra"}]'>
+<p><b>1a, 2a, 3b, 4b, 5c, 6b, 7c, 8a, 9c, 10c, 11d.</b></p>
+<div class="tw"><table>
+<tr><th>Q</th><th>Answer</th><th>Why</th></tr>
+<tr><td>1</td><td>82.5%</td><td>Diagonal 10+15+12+29 = 66; total 80.</td></tr>
+<tr><td>2</td><td>100%</td><td>Correct c / <b>actual</b> c (column: 0, 0, 12, 0) = 12/12. Trap: 75% = 12/16 divides by the predicted row.</td></tr>
+<tr><td>3</td><td>A question about one feature</td><td>Internal node = test.</td></tr>
+<tr><td>4</td><td>The final decision</td><td>Leaves = prediction.</td></tr>
+<tr><td>5</td><td>Numerical vs categorical</td><td>Regression → number; classification → category.</td></tr>
+<tr><td>6</td><td>70% of the variance explained</td><td>Correlation would be √0.70 ≈ 0.84.</td></tr>
+<tr><td>7</td><td>x does not influence y</td><td>R² = 0.</td></tr>
+<tr><td>8</td><td>Categorical independent vars</td><td>Recoded 0/1.</td></tr>
+<tr><td>9</td><td>Ordinary Least Squares</td><td>Minimises squared error.</td></tr>
+<tr><td>10</td><td>Number of neighbours voting</td><td>Role of K.</td></tr>
+<tr><td>11</td><td>Similarity</td><td>Distance-based.</td></tr>
+</table></div>
+</section>
+
+<section data-id="muestra" data-title="Real stress sample (T1, 24 students): computed results" data-short="Muestra real (T1)"
+ data-practice='[{"file":"test4_analisis_de_dades.json","topics":["Stress dataset"],"label":"Preguntas del dataset (Test 4)"}]'>
+<p>Computed from <code>Stress_sample.xlsx</code>: 24 students, <b>first measurement only (T1)</b>. With no T2 there is no paired test yet; everything else can be practised.</p>
+<h3>How the scores were built</h3>
+<div class="tw"><table>
+<tr><th>Variable</th><th>Questionnaire</th><th>Range</th><th>Scoring used here</th></tr>
+<tr><td>Stress</td><td>PSS-4 (4 items)</td><td>0–16</td><td>Never 0 … Very often 4; items 2 and 3 reversed</td></tr>
+<tr><td>Anxiety</td><td>GAD-7 (7 items)</td><td>0–21</td><td>0–3 per item; mean × 7 if ≤ 2 items missing</td></tr>
+<tr><td>Well-being</td><td>WHO-5 (5 items)</td><td>0–100</td><td>Sum of 0–5 × 4</td></tr>
+<tr><td>Mindfulness</td><td>CAMS-R (12 items)</td><td>12–48</td><td>1–4 per item; items 2, 6, 7 reversed</td></tr>
+</table></div>
+<div class="warn"><b>Data problems in the sheet</b>: 14 GAD-7 answers are "Columna 5" (form error → treated as missing; 2 students excluded from anxiety, n = 22). The PSS labels carry wrong codes ("Sometimes (1)", "Fairly Often (2)"), so they were rescored with the standard 0–4 scale. One student status is a joke answer. Only 4 women vs 20 men. Ester's composite scores may be built differently, so treat these numbers as practice.</div>
+<h3>Descriptive statistics</h3>
+<div class="tw"><table>
+<tr><th>Variable</th><th>n</th><th>Mean</th><th>SD</th><th>Min</th><th>Q1</th><th>Median</th><th>Q3</th><th>Max</th></tr>
+<tr><td>Stress</td><td>24</td><td>5.92</td><td>3.36</td><td>0</td><td>3.75</td><td>6</td><td>8</td><td>16</td></tr>
+<tr><td>Anxiety</td><td>22</td><td>8.83</td><td>5.03</td><td>1</td><td>4.17</td><td>9</td><td>12.75</td><td>17.5</td></tr>
+<tr><td>Well-being</td><td>24</td><td>53.83</td><td>16.13</td><td>12</td><td>47</td><td>52</td><td>68</td><td>80</td></tr>
+<tr><td>Mindfulness</td><td>24</td><td>31.17</td><td>6.18</td><td>18</td><td>27.75</td><td>31</td><td>34.25</td><td>44</td></tr>
+</table></div>
+<p>Outliers (1.5·IQR rule): stress 16 (upper fence 8 + 1.5·4.25 = 14.4) and well-being 12 (lower fence 47 − 1.5·21 = 15.5). Both belong to the same student (FCE437), who also left 6 anxiety items blank.</p>
+<h3>Q1 · Do students who meditate have higher mindfulness?</h3>
+<p>Meditation = "Occasionally" or "Regularly in the past" (n = 7) vs "Never" or "Once or twice" (n = 17).</p>
+<div class="tw"><table><tr><th>Group</th><th>n</th><th>Mean</th><th>SD</th></tr><tr><td>Meditate</td><td>7</td><td>32.71</td><td>7.50</td></tr><tr><td>Don't</td><td>17</td><td>30.53</td><td>5.69</td></tr></table></div>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>H0: μ<sub>med</sub> ≤ μ<sub>no</sub> · H1: μ<sub>med</sub> &gt; μ<sub>no</sub>. Two independent samples, one-tailed upper.</li>
+<li>√(7.50²/7 + 5.69²/17) = √(8.04 + 1.90) = 3.15. t = (32.71 − 30.53)/3.15 = <b>0.69</b>.</li>
+<li>Critical 1.645 (normal). 0.69 &lt; 1.645 → acceptance region. p ≈ 0.25 (0.69 is below 1.282 → p &gt; 0.10).</li>
+<li>No evidence that meditators are more mindful. Reflection: only 7 meditators and a large SD.</li>
+</ul></details>
+<h3>Q2 · Do women and men differ in anxiety?</h3>
+<div class="tw"><table><tr><th>Group</th><th>n</th><th>Mean</th><th>SD</th></tr><tr><td>Women</td><td>4</td><td>13.00</td><td>2.58</td></tr><tr><td>Men</td><td>18</td><td>7.91</td><td>5.00</td></tr></table></div>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>H0: μ<sub>F</sub> = μ<sub>M</sub> · H1: μ<sub>F</sub> ≠ μ<sub>M</sub>. Two independent samples, two-tailed.</li>
+<li>√(2.58²/4 + 5.00²/18) = √(1.66 + 1.39) = 1.75. t = (13.00 − 7.91)/1.75 = <b>2.91</b>.</li>
+<li>Critical ±1.96. 2.91 &gt; 1.96 → reject. p: 2.91 is between 2.576 and 3.29 → one tail 0.0005–0.005, two-tailed 0.001–0.01 (Welch t-test: p = 0.017).</li>
+<li>At 95%, women report more anxiety. Big caveat: only 4 women; one extra student could change it.</li>
+</ul></details>
+<h3>Q3 · Is students' stress below the scale midpoint (8)?</h3>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>One sample, H1: μ &lt; 8, one-tailed lower, df = 23.</li>
+<li>t = (5.92 − 8)/(3.36/√24) = −2.08/0.686 = <b>−3.04</b>. Critical −1.714. Reject.</li>
+<li>p: 3.04 is between 2.807 (0.005) and 3.768 (0.0005) → 0.0005 &lt; p &lt; 0.005 (exact 0.003). Average stress at the start of the course is low-moderate.</li>
+</ul></details>
+<h3>Correlations</h3>
+<div class="tw"><table>
+<tr><th></th><th>Stress</th><th>Anxiety</th><th>Well-being</th><th>Mindfulness</th></tr>
+<tr><td>Stress</td><td>1</td><td>0.67</td><td>−0.64</td><td>−0.68</td></tr>
+<tr><td>Anxiety</td><td>0.67</td><td>1</td><td>−0.80</td><td>−0.62</td></tr>
+<tr><td>Well-being</td><td>−0.64</td><td>−0.80</td><td>1</td><td>0.74</td></tr>
+<tr><td>Mindfulness</td><td>−0.68</td><td>−0.62</td><td>0.74</td><td>1</td></tr>
+</table></div>
+<h3>Q4 · Regression: what explains well-being?</h3>
+<pre>lm(formula = wellbeing ~ stress + mindfulness + meditation + gender)
+
+Residuals:
+    Min      1Q  Median      3Q     Max
+-11.949  -9.742  -1.574   4.186  29.388
+
+Coefficients:
+              Estimate Std. Error t value Pr(&gt;|t|)
+(Intercept)    10.7220    20.8800   0.514   0.6140
+stress         -1.1291     0.9570  -1.180   0.2530
+mindfulness     1.4759     0.5330   2.767   0.0122 *
+meditationYes  -0.5007     5.3080  -0.094   0.9260
+genderMale      4.7268     6.4630   0.731   0.4730
+---
+Residual standard error: 11.27 on 19 degrees of freedom
+Multiple R-squared: 0.5970, Adjusted R-squared: 0.5122
+F-statistic: 7.036 on 4 and 19 DF, p-value: 0.00119</pre>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>Dependent: well-being. Independent: stress, mindfulness, meditation (dummy, ref = No), gender (dummy, ref = Female).</li>
+<li>Only <b>mindfulness</b> is significant (p = 0.012): +1 mindfulness point → +1.48 well-being points.</li>
+<li>wellbeing = 10.72 − 1.13·stress + 1.48·mindfulness − 0.50·meditationYes + 4.73·genderMale.</li>
+<li>Prediction, man, no meditation, stress 6, mindfulness 31: 10.72 − 6.77 + 45.75 + 0 + 4.73 = <b>54.4</b>.</li>
+<li>R² = 0.597 → 59.7% of the variance explained.</li>
+<li>Why is stress not significant? Alone, <code>wellbeing ~ stress</code> gives wellbeing = 71.88 − 3.05·stress (R² = 0.40, p = 0.0008). Stress and mindfulness are correlated (−0.68), so once mindfulness is in the model stress adds little (multicollinearity) and n = 24 is small.</li>
+<li>Residuals are not symmetrical (Max 29.4 vs Min −11.9): one badly predicted student.</li>
+</ul></details>
+<h3>Q5 · Decision tree: predicting high stress (PSS ≥ 7)</h3>
+<pre>n = 22 (7 High, 15 Low)
+mindfulness &lt;= 26                    → High   (3 High, 0 Low)
+mindfulness &gt; 26 and &lt;= 33.5         → Low    (4 High, 7 Low)
+mindfulness &gt; 33.5                   → Low    (0 High, 8 Low)</pre>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>Confusion matrix (rows predicted, columns actual): Pred High: 3 High, 0 Low · Pred Low: 4 High, 15 Low.</li>
+<li>Accuracy (3 + 15)/22 = <b>81.8%</b>. High: 3/7 = 42.9%. Low: 15/15 = 100% → High is the hard class.</li>
+<li>Most important rule: IF mindfulness &gt; 33.5 THEN Low (8 students, 100% pure). Low mindfulness goes with high stress.</li>
+</ul></details>
+<h3>Q6 · K-NN on the same problem (leave-one-out)</h3>
+<div class="tw"><table><tr><th>K</th><th>1</th><th>3</th><th>5</th><th>7</th><th>9</th></tr><tr><td>Accuracy</td><td>59.1%</td><td>54.5%</td><td>63.6%</td><td>63.6%</td><td>68.2%</td></tr></table></div>
+<details class="sol"><summary>Solution</summary>
+<p>At K = 9 the model predicts <b>Low for everyone</b>: accuracy 15/22 = 68.2%, but High accuracy = 0%. That is exactly the majority-class share. With unbalanced classes, look at per-class accuracy, not only overall accuracy. Large K → majority class wins.</p></details>
+<h3>Q7 · K-means (K = 2, normalised scores, n = 22)</h3>
+<div class="tw"><table>
+<tr><th>Cluster</th><th>n</th><th>Stress</th><th>Anxiety</th><th>Well-being</th><th>Mindfulness</th><th>Meditate</th></tr>
+<tr><td>1</td><td>9</td><td>3.1</td><td>3.7</td><td>68.0</td><td>36.3</td><td>3 of 9</td></tr>
+<tr><td>2</td><td>13</td><td>6.9</td><td>12.4</td><td>48.9</td><td>29.1</td><td>4 of 13</td></tr>
+</table></div>
+<details class="sol"><summary>Solution</summary>
+<p>Cluster 1 = "calm and well": low stress/anxiety, high well-being and mindfulness. Cluster 2 = "stressed": the opposite. Meditation is spread evenly across both, consistent with Q1. Normalised first because well-being (0–100) would otherwise dominate.</p></details>
+<h3>When T2 arrives</h3>
+<p>Compute d = T2 − T1 per student and run a paired test for each variable: stress and anxiety (H1: d̄ &lt; 0), mindfulness and well-being (H1: d̄ &gt; 0). Remember: no control group → change over the course, not proof the course caused it.</p>
+</section>
+
+<section data-id="practica" data-title="Practice exam with T1 and T2 (made-up numbers)" data-short="Examen de práctica"
+ data-practice='[{"file":"test4_analisis_de_dades.json","topics":["Hypothesis testing","Stress dataset"],"label":"Test 4"}]'>
+<p>Invented numbers shaped like the full dataset (stress 0–40 here), so you can practise the paired test and the rest by hand.</p>
+<h3>Ex. 1 · Did stress decrease? (paired)</h3>
+<div class="tw"><table>
+<tr><th>Student</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr>
+<tr><td>T1</td><td>28</td><td>22</td><td>31</td><td>25</td><td>19</td><td>27</td><td>33</td><td>24</td></tr>
+<tr><td>T2</td><td>24</td><td>21</td><td>26</td><td>26</td><td>17</td><td>22</td><td>30</td><td>25</td></tr>
+<tr><td>d</td><td>−4</td><td>−1</td><td>−5</td><td>+1</td><td>−2</td><td>−5</td><td>−3</td><td>+1</td></tr>
+</table></div>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>H0: μ<sub>d</sub> ≥ 0 · H1: μ<sub>d</sub> &lt; 0. Paired → one-sample on d; lower tail; df = 7.</li>
+<li>d̄ = −18/8 = −2.25; s<sub>d</sub> = √(41.5/7) = 2.43. t = −2.25/(2.43/√8) = <b>−2.61</b>.</li>
+<li>Critical −1.895 → reject. p between 0.01 and 0.025 (exact 0.017).</li>
+<li>Two-tailed: ±2.365; still reject; p 0.02–0.05. Normal table: critical −1.645; p &lt; 0.005.</li>
+<li>Stress decreased at 95%. No control group → can't claim the course caused it.</li>
+</ul></details>
+<h3>Ex. 2 · Meditators vs non-meditators (independent)</h3>
+<p>Mindfulness: meditators 3.90 (s 0.62, n 12); others 3.45 (s 0.70, n 28). Normal distribution, 95%.</p>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>H1: μ<sub>med</sub> &gt; μ<sub>no</sub>; upper tail. √(0.62²/12 + 0.70²/28) = 0.2226. z = 0.45/0.2226 = <b>2.02</b> &gt; 1.645 → reject; 0.01 &lt; p &lt; 0.025.</li>
+<li>Two-tailed: 2.02 &gt; 1.96, still reject (p ≈ 0.043). Pooled formula gives t = 1.92 → not rejected two-tailed: borderline results depend on choices.</li>
+</ul></details>
+<h3>Ex. 3 · Regression</h3>
+<pre>lm(formula = wellbeing_T2 ~ stress_T2 + mindfulness_T2 + gender + meditation)
+              Estimate Std. Error t value Pr(&gt;|t|)
+(Intercept)    42.1710     7.0320   5.997 7.79e-07 ***
+stress_T2      -0.7199     0.1629  -4.419 9.14e-05 ***
+mindfulness_T2  4.1499     1.5607   2.659   0.0117 *
+genderM         0.3224     1.8540   0.174   0.8629
+meditationYes   5.6847     2.2450   2.533   0.0159 *
+Multiple R-squared: 0.6451, Adjusted R-squared: 0.6045</pre>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>Significant: stress (−0.72/point), mindfulness (+4.15/point), meditation (+5.68 vs non-meditators). Gender not.</li>
+<li>Woman, no meditation, stress 30, mindfulness 3: 42.17 − 21.60 + 12.45 = <b>33.0</b>.</li>
+<li>R² = 0.645 → 64.5% of variance explained.</li>
+</ul></details>
+<h3>Ex. 4 · Tree + entropy</h3>
+<pre>root 40 (22 High, 18 Low)
+stress_T1 &gt;= 25                         22 → High (17 H, 5 L)
+stress_T1 &lt; 25 and mindfulness &gt;= 3.5   12 → Low  (1 H, 11 L)
+stress_T1 &lt; 25 and mindfulness &lt; 3.5     6 → High (4 H, 2 L)</pre>
+<details class="sol"><summary>Solution</summary>
+<ul>
+<li>Pred High: 21 High, 7 Low · Pred Low: 1 High, 11 Low. Accuracy 32/40 = 80%. High 21/22 = 95.5%; Low 11/18 = 61.1%.</li>
+<li>Root entropy 0.993; children 0.773 and 0.852 → Gain = 0.184. Meditation split (Yes 3H/9L, No 19H/9L) gain = 0.115 → stress goes at the root.</li>
+</ul></details>
+<h3>Ex. 5 · K-NN by hand (K = 3)</h3>
+<p>New student (stress 30, mindfulness 3.0). A (34, 2.8) High · B (18, 4.5) Low · C (29, 3.6) Low · D (26, 2.5) High · E (31, 4.2) Low. Then min-max (stress 10–40, mindfulness 1–6).</p>
+<details class="sol"><summary>Solution</summary>
+<p>Raw: C 1.17, E 1.56, A 4.00 → <b>Low</b>. Normalised: C 0.125, A 0.139, D 0.167 → <b>High</b>. The answer flips: without normalisation stress dominates.</p></details>
+<h3>Ex. 6 · K-means by hand</h3>
+<p>(anxiety, well-being): S1 (8, 70), S2 (6, 75), S3 (15, 40), S4 (17, 35), S5 (7, 60), S6 (14, 50). K = 2, c1 = (8, 70), c2 = (15, 40).</p>
+<details class="sol"><summary>Solution</summary>
+<p>{S1, S2, S5} and {S3, S4, S6}. New centroids (7.0, 68.3) and (15.3, 41.7). Second pass: no change → stop. "Low anxiety, high well-being" vs "high anxiety, low well-being".</p></details>
+<h3>Ex. 7 · Five numbers</h3>
+<p>12, 18, 21, 22, 24, 25, 27, 30, 38.</p>
+<details class="sol"><summary>Solution</summary>
+<p>Min 12, Q1 21, median 24, Q3 27, max 38; mean 24.1; sd 7.37. IQR 6; fences 12 and 36 → 38 is an outlier.</p></details>
+</section>
+
+<section data-id="checklist" data-title="Last-minute checklist" data-short="Checklist">
+<ul>
+<li>Look at the real dataset on Moodle: variable names, categories, ranges at T1 and T2.</li>
+<li>For each pair of variables, say which method you'd use.</li>
+<li>Redo Ex. 1 and 2 by hand with the cheat-sheet table, including the drawing.</li>
+<li>Practise bracketing p-values, one- and two-tailed.</li>
+<li>Re-read the 2022-23 and 2023-24 solutions: her wording is what she expects.</li>
+<li>Learn ARPU, ARPPU, LTV, retention, churn, DAU/MAU, conversion.</li>
+</ul>
+<h3>Mistakes that cost points</h3>
+<ul>
+<li>Hypotheses with x̄ instead of μ.</li>
+<li>Paired vs independent mixed up (same students T1/T2 = paired).</li>
+<li>Forgetting α/2 or doubling the p-value in two-tailed tests.</li>
+<li>Deciding only with the p-value (she wants the critical value too).</li>
+<li>"We accept H0".</li>
+<li>Per-class accuracy divided by the predicted total.</li>
+<li>R² read as "% of correct predictions".</li>
+<li>Not answering the research question in words.</li>
+</ul>
+</section>

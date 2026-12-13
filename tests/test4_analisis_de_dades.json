@@ -1,0 +1,1158 @@
+{
+ "title": "Test 4 · Anàlisi de Dades (Práctica de la guía + dataset de estrés)",
+ "desc": "Preguntas de la guía de examen: 15 de tipo test generales, contrastes de hipótesis con números y preguntas sobre la muestra real de estrés (T1). Cada pregunta vale 1 punto.",
+ "shuffleQ": false,
+ "shuffleO": true,
+ "instant": false,
+ "questions": [
+  {
+   "id": "t4q001",
+   "type": "mc",
+   "text": "A researcher measures students' stress at the start and at the end of the course. Which test?",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q001o1",
+     "text": "One sample",
+     "correct": false
+    },
+    {
+     "id": "t4q001o2",
+     "text": "Two independent samples",
+     "correct": false
+    },
+    {
+     "id": "t4q001o3",
+     "text": "Two paired samples",
+     "correct": true
+    },
+    {
+     "id": "t4q001o4",
+     "text": "ANOVA",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q002",
+   "type": "mc",
+   "text": "p-value = 0.08 and α = 0.05. What do you conclude?",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q002o1",
+     "text": "Reject H0",
+     "correct": false
+    },
+    {
+     "id": "t4q002o2",
+     "text": "We cannot reject H0",
+     "correct": true
+    },
+    {
+     "id": "t4q002o3",
+     "text": "Accept H1",
+     "correct": false
+    },
+    {
+     "id": "t4q002o4",
+     "text": "Reject H0 at both 95% and 90%",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q003",
+   "type": "mc",
+   "text": "The p-value is:",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q003o1",
+     "text": "The probability that H0 is true",
+     "correct": false
+    },
+    {
+     "id": "t4q003o2",
+     "text": "The probability, assuming H0 is true, of a result as extreme as the one observed",
+     "correct": true
+    },
+    {
+     "id": "t4q003o3",
+     "text": "The significance level",
+     "correct": false
+    },
+    {
+     "id": "t4q003o4",
+     "text": "1 − confidence level",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q004",
+   "type": "mc",
+   "text": "Changing a test from one-tailed to two-tailed (same data):",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q004o1",
+     "text": "The observed value doubles",
+     "correct": false
+    },
+    {
+     "id": "t4q004o2",
+     "text": "The p-value doubles",
+     "correct": true
+    },
+    {
+     "id": "t4q004o3",
+     "text": "The critical value gets closer to 0",
+     "correct": false
+    },
+    {
+     "id": "t4q004o4",
+     "text": "Nothing changes",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q005",
+   "type": "mc",
+   "text": "Which makes it easier to reject H0 (if a real difference exists)?",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q005o1",
+     "text": "A smaller sample",
+     "correct": false
+    },
+    {
+     "id": "t4q005o2",
+     "text": "A larger variance",
+     "correct": false
+    },
+    {
+     "id": "t4q005o3",
+     "text": "A larger sample",
+     "correct": true
+    },
+    {
+     "id": "t4q005o4",
+     "text": "A higher confidence level",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q006",
+   "type": "mc",
+   "text": "K-means is:",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q006o1",
+     "text": "Supervised classification",
+     "correct": false
+    },
+    {
+     "id": "t4q006o2",
+     "text": "Unsupervised clustering",
+     "correct": true
+    },
+    {
+     "id": "t4q006o3",
+     "text": "Regression",
+     "correct": false
+    },
+    {
+     "id": "t4q006o4",
+     "text": "A decision tree",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q007",
+   "type": "mc",
+   "text": "In k-means, after assigning each point to a cluster, the next step is:",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q007o1",
+     "text": "Increase K",
+     "correct": false
+    },
+    {
+     "id": "t4q007o2",
+     "text": "Recompute each centroid as the mean of its points",
+     "correct": true
+    },
+    {
+     "id": "t4q007o3",
+     "text": "Normalise the data",
+     "correct": false
+    },
+    {
+     "id": "t4q007o4",
+     "text": "Compute the entropy",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q008",
+   "type": "mc",
+   "text": "Why normalise attributes before K-NN?",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q008o1",
+     "text": "To make K odd",
+     "correct": false
+    },
+    {
+     "id": "t4q008o2",
+     "text": "So attributes with large ranges don't dominate the distance",
+     "correct": true
+    },
+    {
+     "id": "t4q008o3",
+     "text": "To remove outliers",
+     "correct": false
+    },
+    {
+     "id": "t4q008o4",
+     "text": "Because decision trees require it",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q009",
+   "type": "mc",
+   "text": "A decision tree with 100% accuracy on the training data probably:",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q009o1",
+     "text": "Is perfect",
+     "correct": false
+    },
+    {
+     "id": "t4q009o2",
+     "text": "Overfits",
+     "correct": true
+    },
+    {
+     "id": "t4q009o3",
+     "text": "Has K too small",
+     "correct": false
+    },
+    {
+     "id": "t4q009o4",
+     "text": "Has R² = 1",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q010",
+   "type": "mc",
+   "text": "Entropy of a node with 50% of each of two classes:",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q010o1",
+     "text": "0",
+     "correct": false
+    },
+    {
+     "id": "t4q010o2",
+     "text": "0.5",
+     "correct": false
+    },
+    {
+     "id": "t4q010o3",
+     "text": "1",
+     "correct": true
+    },
+    {
+     "id": "t4q010o4",
+     "text": "2",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q011",
+   "type": "mc",
+   "text": "In lm(wellbeing ~ stress + gender), genderM has estimate 2.1. Meaning:",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q011o1",
+     "text": "Men score 2.1 more well-being than women, holding stress constant",
+     "correct": true
+    },
+    {
+     "id": "t4q011o2",
+     "text": "2.1% of men are stressed",
+     "correct": false
+    },
+    {
+     "id": "t4q011o3",
+     "text": "Gender is not significant",
+     "correct": false
+    },
+    {
+     "id": "t4q011o4",
+     "text": "Women score 2.1 more than men",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q012",
+   "type": "mc",
+   "text": "DAU/MAU = 0.1 means:",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q012o1",
+     "text": "10% of the monthly active users play on a given day",
+     "correct": true
+    },
+    {
+     "id": "t4q012o2",
+     "text": "10 users per day",
+     "correct": false
+    },
+    {
+     "id": "t4q012o3",
+     "text": "Retention is 10%",
+     "correct": false
+    },
+    {
+     "id": "t4q012o4",
+     "text": "Churn is 90%",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q013",
+   "type": "mc",
+   "text": "ARPPU divides revenue by:",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q013o1",
+     "text": "All users",
+     "correct": false
+    },
+    {
+     "id": "t4q013o2",
+     "text": "Paying users",
+     "correct": true
+    },
+    {
+     "id": "t4q013o3",
+     "text": "Daily active users",
+     "correct": false
+    },
+    {
+     "id": "t4q013o4",
+     "text": "Installs",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q014",
+   "type": "mc",
+   "text": "Churn rate =",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q014o1",
+     "text": "1 − retention",
+     "correct": true
+    },
+    {
+     "id": "t4q014o2",
+     "text": "Retention / DAU",
+     "correct": false
+    },
+    {
+     "id": "t4q014o3",
+     "text": "ARPU / ARPPU",
+     "correct": false
+    },
+    {
+     "id": "t4q014o4",
+     "text": "DAU / MAU",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q015",
+   "type": "mc",
+   "text": "Which measure is robust to outliers?",
+   "topic": "MC practice",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q015o1",
+     "text": "Mean",
+     "correct": false
+    },
+    {
+     "id": "t4q015o2",
+     "text": "Standard deviation",
+     "correct": false
+    },
+    {
+     "id": "t4q015o3",
+     "text": "IQR",
+     "correct": true
+    },
+    {
+     "id": "t4q015o4",
+     "text": "Variance",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q016",
+   "type": "mc",
+   "text": "8 students: mean of differences d = T2 − T1 is −2.25 with s_d = 2.43. What is t_obs?",
+   "topic": "Hypothesis testing",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q016o1",
+     "text": "−0.93",
+     "correct": false
+    },
+    {
+     "id": "t4q016o2",
+     "text": "−2.61",
+     "correct": true
+    },
+    {
+     "id": "t4q016o3",
+     "text": "−7.39",
+     "correct": false
+    },
+    {
+     "id": "t4q016o4",
+     "text": "−2.25",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q017",
+   "type": "mc",
+   "text": "Paired test, df = 7, one-tailed lower, α = 0.05. Critical value?",
+   "topic": "Hypothesis testing",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q017o1",
+     "text": "−1.645",
+     "correct": false
+    },
+    {
+     "id": "t4q017o2",
+     "text": "−1.895",
+     "correct": true
+    },
+    {
+     "id": "t4q017o3",
+     "text": "−2.365",
+     "correct": false
+    },
+    {
+     "id": "t4q017o4",
+     "text": "−2.998",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q018",
+   "type": "mc",
+   "text": "t_obs = −2.61 with df = 7 (one-tailed). Using the table, the p-value is:",
+   "topic": "Hypothesis testing",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q018o1",
+     "text": "p > 0.10",
+     "correct": false
+    },
+    {
+     "id": "t4q018o2",
+     "text": "0.05 < p < 0.10",
+     "correct": false
+    },
+    {
+     "id": "t4q018o3",
+     "text": "0.01 < p < 0.025",
+     "correct": true
+    },
+    {
+     "id": "t4q018o4",
+     "text": "p < 0.001",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q019",
+   "type": "mc",
+   "text": "Two-tailed test at 95% using the normal distribution. Critical values?",
+   "topic": "Hypothesis testing",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q019o1",
+     "text": "±1.645",
+     "correct": false
+    },
+    {
+     "id": "t4q019o2",
+     "text": "±1.96",
+     "correct": true
+    },
+    {
+     "id": "t4q019o3",
+     "text": "±2.326",
+     "correct": false
+    },
+    {
+     "id": "t4q019o4",
+     "text": "±2.576",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q020",
+   "type": "mc",
+   "text": "Meditators 3.90 (s 0.62, n 12) vs others 3.45 (s 0.70, n 28). Welch observed value?",
+   "topic": "Hypothesis testing",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q020o1",
+     "text": "0.64",
+     "correct": false
+    },
+    {
+     "id": "t4q020o2",
+     "text": "1.20",
+     "correct": false
+    },
+    {
+     "id": "t4q020o3",
+     "text": "2.02",
+     "correct": true
+    },
+    {
+     "id": "t4q020o4",
+     "text": "4.50",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q021",
+   "type": "mc",
+   "text": "Research question: 'Did well-being increase over the course?' Correct H1 (d = T2 − T1):",
+   "topic": "Hypothesis testing",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q021o1",
+     "text": "μ_d = 0",
+     "correct": false
+    },
+    {
+     "id": "t4q021o2",
+     "text": "μ_d ≠ 0",
+     "correct": false
+    },
+    {
+     "id": "t4q021o3",
+     "text": "μ_d > 0",
+     "correct": true
+    },
+    {
+     "id": "t4q021o4",
+     "text": "x̄_d > 0",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q022",
+   "type": "mc",
+   "text": "Which group is the control group in a game-vs-TV anxiety experiment?",
+   "topic": "Hypothesis testing",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q022o1",
+     "text": "The group that played the game",
+     "correct": false
+    },
+    {
+     "id": "t4q022o2",
+     "text": "The group that watched TV",
+     "correct": true
+    },
+    {
+     "id": "t4q022o3",
+     "text": "Both",
+     "correct": false
+    },
+    {
+     "id": "t4q022o4",
+     "text": "Neither",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q023",
+   "type": "mc",
+   "text": "Stress dropped significantly from T1 to T2, but there was no control group. Correct conclusion:",
+   "topic": "Hypothesis testing",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q023o1",
+     "text": "The course caused the drop",
+     "correct": false
+    },
+    {
+     "id": "t4q023o2",
+     "text": "Stress decreased over the course, but we can't say the course caused it",
+     "correct": true
+    },
+    {
+     "id": "t4q023o3",
+     "text": "H0 is accepted",
+     "correct": false
+    },
+    {
+     "id": "t4q023o4",
+     "text": "The test is invalid",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q024",
+   "type": "mc",
+   "text": "In the real T1 sample, mindfulness of meditators (32.71, s 7.50, n 7) vs others (30.53, s 5.69, n 17) gives t = 0.69. At 95% (one-tailed):",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q024o1",
+     "text": "Reject H0: meditators are more mindful",
+     "correct": false
+    },
+    {
+     "id": "t4q024o2",
+     "text": "Cannot reject H0",
+     "correct": true
+    },
+    {
+     "id": "t4q024o3",
+     "text": "Reject H0 only two-tailed",
+     "correct": false
+    },
+    {
+     "id": "t4q024o4",
+     "text": "Need a paired test",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q025",
+   "type": "mc",
+   "text": "Anxiety: women 13.00 (s 2.58, n 4), men 7.91 (s 5.00, n 18). Observed value (Welch)?",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q025o1",
+     "text": "1.02",
+     "correct": false
+    },
+    {
+     "id": "t4q025o2",
+     "text": "2.91",
+     "correct": true
+    },
+    {
+     "id": "t4q025o3",
+     "text": "5.09",
+     "correct": false
+    },
+    {
+     "id": "t4q025o4",
+     "text": "0.97",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q026",
+   "type": "mc",
+   "text": "With t = 2.91 (two-tailed, 95%, normal), the decision and the main caveat are:",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q026o1",
+     "text": "Cannot reject; sample is large",
+     "correct": false
+    },
+    {
+     "id": "t4q026o2",
+     "text": "Reject H0; but only 4 women",
+     "correct": true
+    },
+    {
+     "id": "t4q026o3",
+     "text": "Reject H0; no caveat",
+     "correct": false
+    },
+    {
+     "id": "t4q026o4",
+     "text": "Cannot reject; variance too small",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q027",
+   "type": "mc",
+   "text": "Regression output (real sample): which variable is significant at 5%?",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q027o1",
+     "text": "stress",
+     "correct": false
+    },
+    {
+     "id": "t4q027o2",
+     "text": "mindfulness",
+     "correct": true
+    },
+    {
+     "id": "t4q027o3",
+     "text": "meditationYes",
+     "correct": false
+    },
+    {
+     "id": "t4q027o4",
+     "text": "genderMale",
+     "correct": false
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Estimate",
+     "Pr(>|t|)"
+    ],
+    [
+     "(Intercept)",
+     10.722,
+     0.614
+    ],
+    [
+     "stress",
+     -1.129,
+     0.253
+    ],
+    [
+     "mindfulness",
+     1.476,
+     0.012
+    ],
+    [
+     "meditationYes",
+     -0.501,
+     0.926
+    ],
+    [
+     "genderMale",
+     4.727,
+     0.473
+    ]
+   ],
+   "tableCaption": "lm(wellbeing ~ stress + mindfulness + meditation + gender) · R² = 0.597"
+  },
+  {
+   "id": "t4q028",
+   "type": "mc",
+   "text": "Same model: R² = 0.597 means:",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q028o1",
+     "text": "59.7% of students are predicted correctly",
+     "correct": false
+    },
+    {
+     "id": "t4q028o2",
+     "text": "59.7% of the variance in well-being is explained",
+     "correct": true
+    },
+    {
+     "id": "t4q028o3",
+     "text": "The correlation is 0.597",
+     "correct": false
+    },
+    {
+     "id": "t4q028o4",
+     "text": "Mindfulness explains 59.7% alone",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q029",
+   "type": "mc",
+   "text": "Alone, wellbeing ~ stress is significant (p = 0.0008), but not in the multiple model. Most likely reason:",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q029o1",
+     "text": "Stress is categorical",
+     "correct": false
+    },
+    {
+     "id": "t4q029o2",
+     "text": "Stress and mindfulness are strongly correlated (multicollinearity) and n is small",
+     "correct": true
+    },
+    {
+     "id": "t4q029o3",
+     "text": "R² is too high",
+     "correct": false
+    },
+    {
+     "id": "t4q029o4",
+     "text": "The intercept is not significant",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q030",
+   "type": "mc",
+   "text": "Using wellbeing = 10.72 − 1.13·stress + 1.48·mindfulness − 0.50·meditationYes + 4.73·genderMale, predict a man, no meditation, stress 6, mindfulness 31:",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q030o1",
+     "text": "49.7",
+     "correct": false
+    },
+    {
+     "id": "t4q030o2",
+     "text": "54.4",
+     "correct": true
+    },
+    {
+     "id": "t4q030o3",
+     "text": "59.1",
+     "correct": false
+    },
+    {
+     "id": "t4q030o4",
+     "text": "45.8",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q031",
+   "type": "mc",
+   "text": "Decision tree for high stress. Overall accuracy?",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q031o1",
+     "text": "68.2%",
+     "correct": false
+    },
+    {
+     "id": "t4q031o2",
+     "text": "81.8%",
+     "correct": true
+    },
+    {
+     "id": "t4q031o3",
+     "text": "42.9%",
+     "correct": false
+    },
+    {
+     "id": "t4q031o4",
+     "text": "100%",
+     "correct": false
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Actual High",
+     "Actual Low"
+    ],
+    [
+     "Pred High",
+     3,
+     0
+    ],
+    [
+     "Pred Low",
+     4,
+     15
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t4q032",
+   "type": "mc",
+   "text": "Same matrix: accuracy of class High?",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q032o1",
+     "text": "100%",
+     "correct": false
+    },
+    {
+     "id": "t4q032o2",
+     "text": "81.8%",
+     "correct": false
+    },
+    {
+     "id": "t4q032o3",
+     "text": "42.9%",
+     "correct": true
+    },
+    {
+     "id": "t4q032o4",
+     "text": "57.1%",
+     "correct": false
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Actual High",
+     "Actual Low"
+    ],
+    [
+     "Pred High",
+     3,
+     0
+    ],
+    [
+     "Pred Low",
+     4,
+     15
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t4q033",
+   "type": "mc",
+   "text": "K-NN with K = 9 gets 68.2% accuracy but predicts 'Low' for every student (15 Low, 7 High). This shows:",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q033o1",
+     "text": "K = 9 is the best model",
+     "correct": false
+    },
+    {
+     "id": "t4q033o2",
+     "text": "With unbalanced classes overall accuracy can hide a useless model",
+     "correct": true
+    },
+    {
+     "id": "t4q033o3",
+     "text": "The data must be clustered first",
+     "correct": false
+    },
+    {
+     "id": "t4q033o4",
+     "text": "Normalisation failed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q034",
+   "type": "mc",
+   "text": "K-means (K = 2) on the four scores gives a 'calm' cluster and a 'stressed' cluster with meditators spread evenly. Why normalise before clustering?",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q034o1",
+     "text": "Well-being (0–100) would dominate the distance",
+     "correct": true
+    },
+    {
+     "id": "t4q034o2",
+     "text": "K-means needs categorical data",
+     "correct": false
+    },
+    {
+     "id": "t4q034o3",
+     "text": "To make K = 2",
+     "correct": false
+    },
+    {
+     "id": "t4q034o4",
+     "text": "To remove outliers",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q035",
+   "type": "mc",
+   "text": "Which analysis needs T2 data and cannot be done with the T1 sample alone?",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q035o1",
+     "text": "Independent test men vs women",
+     "correct": false
+    },
+    {
+     "id": "t4q035o2",
+     "text": "Regression of well-being on stress",
+     "correct": false
+    },
+    {
+     "id": "t4q035o3",
+     "text": "Paired test on the change in stress",
+     "correct": true
+    },
+    {
+     "id": "t4q035o4",
+     "text": "K-means clustering",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "t4q036",
+   "type": "mc",
+   "text": "A student has stress 16 when Q1 = 3.75 and Q3 = 8. By the 1.5·IQR rule this value is:",
+   "topic": "Stress dataset",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t4q036o1",
+     "text": "Normal",
+     "correct": false
+    },
+    {
+     "id": "t4q036o2",
+     "text": "An outlier (above 14.4)",
+     "correct": true
+    },
+    {
+     "id": "t4q036o3",
+     "text": "The median",
+     "correct": false
+    },
+    {
+     "id": "t4q036o4",
+     "text": "Below the lower fence",
+     "correct": false
+    }
+   ]
+  }
+ ]
+}
