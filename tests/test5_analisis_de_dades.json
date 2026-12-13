@@ -1,0 +1,946 @@
+{
+ "title": "Test 5 · Anàlisi de Dades (mismo formato que el Test 1)",
+ "desc": "Preguntas nuevas con el mismo estilo y los mismos temas que el tipo test real (Test 1): matrices de confusión con otros números, árboles, regresión y K-NN. Cada pregunta explica la respuesta.",
+ "shuffleQ": false,
+ "shuffleO": true,
+ "instant": false,
+ "questions": [
+  {
+   "id": "t5q001",
+   "type": "mc",
+   "text": "Given the confusion matrix (stress level predicted by a classifier), the overall accuracy is:",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q001o1",
+     "text": "80%",
+     "correct": true
+    },
+    {
+     "id": "t5q001o2",
+     "text": "85.7%",
+     "correct": false
+    },
+    {
+     "id": "t5q001o3",
+     "text": "76.5%",
+     "correct": false
+    },
+    {
+     "id": "t5q001o4",
+     "text": "70%",
+     "correct": false
+    }
+   ],
+   "explain": "Diagonal 18 + 25 + 13 = 56; total = 70. 56/70 = 80%.",
+   "table": [
+    [
+     "",
+     "low",
+     "medium",
+     "high"
+    ],
+    [
+     "low",
+     18,
+     2,
+     1
+    ],
+    [
+     "medium",
+     3,
+     25,
+     4
+    ],
+    [
+     "high",
+     1,
+     3,
+     13
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t5q002",
+   "type": "mc",
+   "text": "Given the same confusion matrix, the accuracy of class high is:",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q002o1",
+     "text": "18.6%",
+     "correct": false
+    },
+    {
+     "id": "t5q002o2",
+     "text": "100%",
+     "correct": false
+    },
+    {
+     "id": "t5q002o3",
+     "text": "76.5%",
+     "correct": false
+    },
+    {
+     "id": "t5q002o4",
+     "text": "72.2%",
+     "correct": true
+    }
+   ],
+   "explain": "Aciertos de high / ejemplos REALES de high (columna high = Reference): 13 / (1 + 4 + 13) = 13/18 = 72.2%. Trampa: 76.5% divide por la fila (predichos como high).",
+   "table": [
+    [
+     "",
+     "low",
+     "medium",
+     "high"
+    ],
+    [
+     "low",
+     18,
+     2,
+     1
+    ],
+    [
+     "medium",
+     3,
+     25,
+     4
+    ],
+    [
+     "high",
+     1,
+     3,
+     13
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t5q003",
+   "type": "mc",
+   "text": "Given the same confusion matrix, which class is the most difficult to predict?",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q003o1",
+     "text": "low",
+     "correct": false
+    },
+    {
+     "id": "t5q003o2",
+     "text": "medium",
+     "correct": false
+    },
+    {
+     "id": "t5q003o3",
+     "text": "All classes are equally difficult",
+     "correct": false
+    },
+    {
+     "id": "t5q003o4",
+     "text": "high",
+     "correct": true
+    }
+   ],
+   "explain": "Accuracy por clase (columna): low 18/22 = 81.8%, medium 25/30 = 83.3%, high 13/18 = 72.2%. La más baja es high → la más difícil.",
+   "table": [
+    [
+     "",
+     "low",
+     "medium",
+     "high"
+    ],
+    [
+     "low",
+     18,
+     2,
+     1
+    ],
+    [
+     "medium",
+     3,
+     25,
+     4
+    ],
+    [
+     "high",
+     1,
+     3,
+     13
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t5q004",
+   "type": "mc",
+   "text": "A churn classifier gives this confusion matrix. What is the overall accuracy?",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q004o1",
+     "text": "75%",
+     "correct": false
+    },
+    {
+     "id": "t5q004o2",
+     "text": "80%",
+     "correct": true
+    },
+    {
+     "id": "t5q004o3",
+     "text": "87%",
+     "correct": false
+    },
+    {
+     "id": "t5q004o4",
+     "text": "64%",
+     "correct": false
+    }
+   ],
+   "explain": "Diagonal 40 + 24 = 64; total 80 → 64/80 = 80%.",
+   "table": [
+    [
+     "",
+     "churn",
+     "no churn"
+    ],
+    [
+     "churn",
+     40,
+     6
+    ],
+    [
+     "no churn",
+     10,
+     24
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t5q005",
+   "type": "mc",
+   "text": "In the same churn matrix, what is the accuracy of class churn?",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q005o1",
+     "text": "87%",
+     "correct": false
+    },
+    {
+     "id": "t5q005o2",
+     "text": "80%",
+     "correct": true
+    },
+    {
+     "id": "t5q005o3",
+     "text": "50%",
+     "correct": false
+    },
+    {
+     "id": "t5q005o4",
+     "text": "40%",
+     "correct": false
+    }
+   ],
+   "explain": "Columna churn (reales): 40 + 10 = 50; aciertos 40 → 40/50 = 80%. 87% sería 40/46 (dividir por la fila de predichos).",
+   "table": [
+    [
+     "",
+     "churn",
+     "no churn"
+    ],
+    [
+     "churn",
+     40,
+     6
+    ],
+    [
+     "no churn",
+     10,
+     24
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t5q006",
+   "type": "mc",
+   "text": "Given the confusion matrix, the overall accuracy is:",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q006o1",
+     "text": "64%",
+     "correct": false
+    },
+    {
+     "id": "t5q006o2",
+     "text": "82.5%",
+     "correct": false
+    },
+    {
+     "id": "t5q006o3",
+     "text": "80%",
+     "correct": true
+    },
+    {
+     "id": "t5q006o4",
+     "text": "75%",
+     "correct": false
+    }
+   ],
+   "explain": "Diagonal 9 + 20 + 15 + 20 = 64; total 80 → 64/80 = 80%.",
+   "table": [
+    [
+     "",
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "a",
+     9,
+     3,
+     0,
+     1
+    ],
+    [
+     "b",
+     1,
+     20,
+     3,
+     0
+    ],
+    [
+     "c",
+     0,
+     2,
+     15,
+     4
+    ],
+    [
+     "d",
+     0,
+     0,
+     2,
+     20
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t5q007",
+   "type": "mc",
+   "text": "Given the same confusion matrix, the accuracy of class d is:",
+   "topic": "Confusion matrix",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q007o1",
+     "text": "20%",
+     "correct": false
+    },
+    {
+     "id": "t5q007o2",
+     "text": "80%",
+     "correct": true
+    },
+    {
+     "id": "t5q007o3",
+     "text": "90.9%",
+     "correct": false
+    },
+    {
+     "id": "t5q007o4",
+     "text": "84%",
+     "correct": false
+    }
+   ],
+   "explain": "Columna d (reales): 1 + 0 + 4 + 20 = 25; aciertos 20 → 20/25 = 80%. 90.9% sería dividir por la fila d (22).",
+   "table": [
+    [
+     "",
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "a",
+     9,
+     3,
+     0,
+     1
+    ],
+    [
+     "b",
+     1,
+     20,
+     3,
+     0
+    ],
+    [
+     "c",
+     0,
+     2,
+     15,
+     4
+    ],
+    [
+     "d",
+     0,
+     0,
+     2,
+     20
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "t5q008",
+   "type": "mc",
+   "text": "In a decision tree, what does each branch represent?",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q008o1",
+     "text": "The final class.",
+     "correct": false
+    },
+    {
+     "id": "t5q008o2",
+     "text": "The training error of the node.",
+     "correct": false
+    },
+    {
+     "id": "t5q008o3",
+     "text": "A possible value (outcome) of the attribute tested in the node.",
+     "correct": true
+    },
+    {
+     "id": "t5q008o4",
+     "text": "The number of examples in the dataset.",
+     "correct": false
+    }
+   ],
+   "explain": "Nodo interno = pregunta sobre un atributo · rama = cada respuesta posible (valor) · hoja = clase final."
+  },
+  {
+   "id": "t5q009",
+   "type": "mc",
+   "text": "Which attribute is placed at the root of a tree built with ID3?",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q009o1",
+     "text": "The attribute with the highest information gain.",
+     "correct": true
+    },
+    {
+     "id": "t5q009o2",
+     "text": "A randomly chosen attribute.",
+     "correct": false
+    },
+    {
+     "id": "t5q009o3",
+     "text": "The first column of the dataset.",
+     "correct": false
+    },
+    {
+     "id": "t5q009o4",
+     "text": "The attribute with the highest entropy.",
+     "correct": false
+    }
+   ],
+   "explain": "ID3 elige en cada nodo el atributo que más reduce la entropía (máxima ganancia de información). La raíz es el mejor atributo de todos."
+  },
+  {
+   "id": "t5q010",
+   "type": "mc",
+   "text": "A node contains 10 examples of class Yes and 0 of class No. Its entropy is:",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q010o1",
+     "text": "10",
+     "correct": false
+    },
+    {
+     "id": "t5q010o2",
+     "text": "0.5",
+     "correct": false
+    },
+    {
+     "id": "t5q010o3",
+     "text": "0",
+     "correct": true
+    },
+    {
+     "id": "t5q010o4",
+     "text": "1",
+     "correct": false
+    }
+   ],
+   "explain": "Un nodo puro (todos de la misma clase) tiene entropía 0. Con 50% / 50% sería 1."
+  },
+  {
+   "id": "t5q011",
+   "type": "mc",
+   "text": "Why is pruning applied to decision trees?",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q011o1",
+     "text": "To increase the depth of the tree.",
+     "correct": false
+    },
+    {
+     "id": "t5q011o2",
+     "text": "To normalise the attributes.",
+     "correct": false
+    },
+    {
+     "id": "t5q011o3",
+     "text": "To compute the information gain.",
+     "correct": false
+    },
+    {
+     "id": "t5q011o4",
+     "text": "To avoid overfitting the training data.",
+     "correct": true
+    }
+   ],
+   "explain": "Un árbol muy profundo puede acertar el 100% en entrenamiento y generalizar mal (overfitting). La poda lo simplifica."
+  },
+  {
+   "id": "t5q012",
+   "type": "mc",
+   "text": "An advantage of decision trees compared with K-NN is that:",
+   "topic": "Decision trees",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q012o1",
+     "text": "They need the data to be normalised.",
+     "correct": false
+    },
+    {
+     "id": "t5q012o2",
+     "text": "They cannot overfit.",
+     "correct": false
+    },
+    {
+     "id": "t5q012o3",
+     "text": "They are a white box: the model can be read as IF-THEN rules.",
+     "correct": true
+    },
+    {
+     "id": "t5q012o4",
+     "text": "They always reach 100% accuracy.",
+     "correct": false
+    }
+   ],
+   "explain": "Los árboles son interpretables (reglas). K-NN es una caja negra y necesita normalizar; los árboles no."
+  },
+  {
+   "id": "t5q013",
+   "type": "mc",
+   "text": "Which of these questions should be answered with regression rather than classification?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q013o1",
+     "text": "Will the player churn (yes/no)?",
+     "correct": false
+    },
+    {
+     "id": "t5q013o2",
+     "text": "Which of three game genres will the user choose?",
+     "correct": false
+    },
+    {
+     "id": "t5q013o3",
+     "text": "How many minutes will a player play tomorrow?",
+     "correct": true
+    },
+    {
+     "id": "t5q013o4",
+     "text": "Is the student highly stressed (high/low)?",
+     "correct": false
+    }
+   ],
+   "explain": "Regresión → variable dependiente numérica (minutos). Las otras tres predicen una categoría → clasificación."
+  },
+  {
+   "id": "t5q014",
+   "type": "mc",
+   "text": "In a regression model, R² = 0.35. How should you interpret it?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q014o1",
+     "text": "The model is useless because R² < 0.5.",
+     "correct": false
+    },
+    {
+     "id": "t5q014o2",
+     "text": "35% of the variance of the dependent variable is explained by the model.",
+     "correct": true
+    },
+    {
+     "id": "t5q014o3",
+     "text": "The correlation between x and y is 0.35.",
+     "correct": false
+    },
+    {
+     "id": "t5q014o4",
+     "text": "35% of the predictions are correct.",
+     "correct": false
+    }
+   ],
+   "explain": "R² = varianza explicada. Un R² bajo es habitual con comportamiento humano y las variables significativas siguen siendo interpretables."
+  },
+  {
+   "id": "t5q015",
+   "type": "mc",
+   "text": "In a linear regression model, an R² value of 1 means:",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q015o1",
+     "text": "The slope is 1.",
+     "correct": false
+    },
+    {
+     "id": "t5q015o2",
+     "text": "All the points lie on the regression line (perfect fit).",
+     "correct": true
+    },
+    {
+     "id": "t5q015o3",
+     "text": "The independent variable has no influence.",
+     "correct": false
+    },
+    {
+     "id": "t5q015o4",
+     "text": "The intercept is 0.",
+     "correct": false
+    }
+   ],
+   "explain": "R² = 1 → el modelo explica toda la variación: ajuste perfecto. R² = 0 → no explica nada."
+  },
+  {
+   "id": "t5q016",
+   "type": "mc",
+   "text": "A model includes the variable 'season' (winter, spring, summer, autumn) with summer as the reference level. How many dummy variables are created?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q016o1",
+     "text": "0",
+     "correct": false
+    },
+    {
+     "id": "t5q016o2",
+     "text": "3",
+     "correct": true
+    },
+    {
+     "id": "t5q016o3",
+     "text": "4",
+     "correct": false
+    },
+    {
+     "id": "t5q016o4",
+     "text": "1",
+     "correct": false
+    }
+   ],
+   "explain": "Una dummy por categoría menos la de referencia: 4 − 1 = 3 (winter, spring, autumn). Summer queda en el intercepto."
+  },
+  {
+   "id": "t5q017",
+   "type": "mc",
+   "text": "lm(wellbeing ~ stress + gender) gives the coefficient genderM = 3.0. Which interpretation is correct?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q017o1",
+     "text": "Each extra point of stress adds 3 points of well-being.",
+     "correct": false
+    },
+    {
+     "id": "t5q017o2",
+     "text": "Men score 3 points more well-being than women, keeping stress constant.",
+     "correct": true
+    },
+    {
+     "id": "t5q017o3",
+     "text": "Gender is significant because the coefficient is positive.",
+     "correct": false
+    },
+    {
+     "id": "t5q017o4",
+     "text": "Women score 3 points more than men.",
+     "correct": false
+    }
+   ],
+   "explain": "genderM es una dummy (1 = hombre, 0 = mujer, la referencia). Su coeficiente es la diferencia hombres − mujeres con el resto constante. La significación se mira en el p-valor, no en el signo."
+  },
+  {
+   "id": "t5q018",
+   "type": "mc",
+   "text": "In the R output of lm, how do you know whether an independent variable is significant?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q018o1",
+     "text": "The R² is above 0.5.",
+     "correct": false
+    },
+    {
+     "id": "t5q018o2",
+     "text": "Its p-value (Pr(>|t|)) is below 0.05.",
+     "correct": true
+    },
+    {
+     "id": "t5q018o3",
+     "text": "Its estimate is larger than 1.",
+     "correct": false
+    },
+    {
+     "id": "t5q018o4",
+     "text": "Its estimate is positive.",
+     "correct": false
+    }
+   ],
+   "explain": "Pr(>|t|) < 0.05 (una o más estrellas) → el coeficiente es significativamente distinto de 0."
+  },
+  {
+   "id": "t5q019",
+   "type": "mc",
+   "text": "Using wellbeing = 40 − 0.8·stress + 5·mindfulness, what is the predicted well-being for stress = 20 and mindfulness = 3?",
+   "topic": "Regression",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q019o1",
+     "text": "55",
+     "correct": false
+    },
+    {
+     "id": "t5q019o2",
+     "text": "71",
+     "correct": false
+    },
+    {
+     "id": "t5q019o3",
+     "text": "39",
+     "correct": true
+    },
+    {
+     "id": "t5q019o4",
+     "text": "24",
+     "correct": false
+    }
+   ],
+   "explain": "40 − 0.8·20 + 5·3 = 40 − 16 + 15 = 39."
+  },
+  {
+   "id": "t5q020",
+   "type": "mc",
+   "text": "In K-NN with K = 5, the 5 nearest neighbours of a new example are: 3 'Yes' and 2 'No'. The prediction is:",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q020o1",
+     "text": "Yes",
+     "correct": true
+    },
+    {
+     "id": "t5q020o2",
+     "text": "The class of the single closest neighbour",
+     "correct": false
+    },
+    {
+     "id": "t5q020o3",
+     "text": "No",
+     "correct": false
+    },
+    {
+     "id": "t5q020o4",
+     "text": "It cannot be decided",
+     "correct": false
+    }
+   ],
+   "explain": "Gana la clase mayoritaria entre los K vecinos: 3 Yes frente a 2 No → Yes."
+  },
+  {
+   "id": "t5q021",
+   "type": "mc",
+   "text": "Why are attributes normalised before applying K-NN?",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q021o1",
+     "text": "Because K-NN only accepts values between 0 and 1 as classes.",
+     "correct": false
+    },
+    {
+     "id": "t5q021o2",
+     "text": "To reduce the number of classes.",
+     "correct": false
+    },
+    {
+     "id": "t5q021o3",
+     "text": "So that attributes with large ranges do not dominate the distance.",
+     "correct": true
+    },
+    {
+     "id": "t5q021o4",
+     "text": "To choose the value of K.",
+     "correct": false
+    }
+   ],
+   "explain": "K-NN usa distancias. Si un atributo va de 0 a 1000 y otro de 0 a 1, el primero decide todo. Min-max: (x − min)/(max − min)."
+  },
+  {
+   "id": "t5q022",
+   "type": "mc",
+   "text": "What is the Euclidean distance between (1, 2) and (4, 6)?",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q022o1",
+     "text": "7",
+     "correct": false
+    },
+    {
+     "id": "t5q022o2",
+     "text": "5",
+     "correct": true
+    },
+    {
+     "id": "t5q022o3",
+     "text": "25",
+     "correct": false
+    },
+    {
+     "id": "t5q022o4",
+     "text": "3",
+     "correct": false
+    }
+   ],
+   "explain": "√((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = 5."
+  },
+  {
+   "id": "t5q023",
+   "type": "mc",
+   "text": "Why is an odd value of K usually chosen for a problem with two classes?",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q023o1",
+     "text": "To make the algorithm faster.",
+     "correct": false
+    },
+    {
+     "id": "t5q023o2",
+     "text": "Because even values always overfit.",
+     "correct": false
+    },
+    {
+     "id": "t5q023o3",
+     "text": "Because the distance is only defined for odd K.",
+     "correct": false
+    },
+    {
+     "id": "t5q023o4",
+     "text": "To avoid ties in the vote.",
+     "correct": true
+    }
+   ],
+   "explain": "Con 2 clases y K par puede haber empate (p. ej. 2 contra 2). Con K impar siempre hay mayoría."
+  },
+  {
+   "id": "t5q024",
+   "type": "mc",
+   "text": "What does 'learning' consist of in K-NN?",
+   "topic": "K-NN",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "t5q024o1",
+     "text": "Grouping the data into K clusters.",
+     "correct": false
+    },
+    {
+     "id": "t5q024o2",
+     "text": "Storing the training examples.",
+     "correct": true
+    },
+    {
+     "id": "t5q024o3",
+     "text": "Building IF-THEN rules.",
+     "correct": false
+    },
+    {
+     "id": "t5q024o4",
+     "text": "Computing the regression coefficients.",
+     "correct": false
+    }
+   ],
+   "explain": "K-NN no construye un modelo: guarda los datos y calcula distancias al predecir."
+  }
+ ]
+}

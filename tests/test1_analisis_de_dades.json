@@ -1,6 +1,6 @@
 {
  "title": "Test 1 · Anàlisi de Dades",
- "desc": "Confusion matrix, decision trees, regression and K-NN. Each question is worth 1 point and has a single correct answer.",
+ "desc": "El único tipo test real que tenemos del examen: el de verdad será muy parecido. Matriz de confusión, árboles de decisión, regresión y K-NN. Al responder verás por qué cada respuesta es la correcta. Practica también el Test 5, que tiene el mismo formato con números nuevos.",
  "shuffleQ": false,
  "shuffleO": false,
  "instant": false,
@@ -71,7 +71,8 @@
      "text": "80.0%",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Overall accuracy = aciertos (diagonal) / total. Diagonal: 10 + 15 + 12 + 29 = 66. Total de la tabla: 80. 66/80 = 82.5%."
   },
   {
    "id": "q002",
@@ -139,7 +140,8 @@
      "text": "0%",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Accuracy de la clase c = aciertos de c / ejemplos REALES de c (columna c = Reference). Columna c: 0, 0, 12, 0 → 12/12 = 100%. Trampa: 75% sale de dividir por la fila c (12/16 = predichos como c), eso es la precisión, no la accuracy de la clase que usa Ester."
   },
   {
    "id": "q003",
@@ -169,7 +171,8 @@
      "text": "A random guess.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Cada nodo interno es un test (una pregunta) sobre un atributo, p. ej. «sex = male?». Las ramas son los valores posibles y las hojas, la predicción."
   },
   {
    "id": "q004",
@@ -199,7 +202,8 @@
      "text": "The splitting formula.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "En las hojas está la clase final que predice el árbol. Los nodos internos son las preguntas; las ramas, las respuestas."
   },
   {
    "id": "q005",
@@ -229,7 +233,8 @@
      "text": "Regression analysis requires omission of categorical variables.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Regresión → variable dependiente numérica (cuánto gastará). Clasificación → variable dependiente categórica (¿abandonará: sí/no?). R² solo sirve para regresión; la clasificación se evalúa con accuracy y matriz de confusión. Las categóricas sí se pueden usar en regresión, como dummies."
   },
   {
    "id": "q006",
@@ -259,7 +264,8 @@
      "text": "A negative slope.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "R² = proporción de la varianza de la variable dependiente que explica el modelo. 0.70 → 70%. No es una correlación (r sería √0.70 ≈ 0.84) ni un % de aciertos."
   },
   {
    "id": "q007",
@@ -289,7 +295,8 @@
      "text": "A negative slope.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "R² = 0 → el modelo no explica nada de la variación de y: la x no la influye (linealmente). R² = 1 sería ajuste perfecto. El signo de la pendiente no se ve en R²."
   },
   {
    "id": "q008",
@@ -319,7 +326,8 @@
      "text": "Dummy variables are categorical variables that are called “dummy” because they can’t be included in a regression model.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Las dummies son la forma de meter una variable independiente categórica (género, temporada…) en la regresión: se recodifica en variables 0/1, una por categoría menos la de referencia."
   },
   {
    "id": "q009",
@@ -349,7 +357,8 @@
      "text": "The coefficients of the regression line are always positive.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Ordinary Least Squares (mínimos cuadrados ordinarios) busca los coeficientes que minimizan la suma de errores al cuadrado. El intercepto no tiene por qué ser 0, el ajuste casi nunca es perfecto y los coeficientes pueden ser negativos."
   },
   {
    "id": "q010",
@@ -379,7 +388,8 @@
      "text": "It sets the learning rate of the algorithm.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "K es el número de vecinos más cercanos que votan. La clase asignada es la mayoritaria entre esos K."
   },
   {
    "id": "q011",
@@ -409,7 +419,10 @@
      "text": "Similarity",
      "correct": true
     }
-   ]
+   ],
+   "explain": "K-NN clasifica por similitud: busca los ejemplos más parecidos (menor distancia) y les copia la clase mayoritaria. No es clustering (eso no tiene etiquetas)."
   }
- ]
+ ],
+ "featured": true,
+ "badge": "Tipo test real de Ester · el más importante"
 }
