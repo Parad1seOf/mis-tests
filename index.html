@@ -106,6 +106,51 @@
   .qtable { border-collapse: collapse; font-variant-numeric: tabular-nums; }
   .qtable th, .qtable td { border: 1px solid var(--border); padding: 5px 16px; text-align: center; min-width: 40px; }
   .qtable th { background: var(--accent-soft); color: var(--accent); }
+  /* Library sections, written answers, dialogs, mobile */
+  html { scroll-padding-top: 76px; }
+  h4.sub { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; margin: 6px 0 10px; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  h4.sub small { font-weight: 500; }
+  h4.sub .hint { text-transform: none; letter-spacing: 0; font-weight: 400; }
+  .card.exam-card { border-color: #d98a1c; background: linear-gradient(180deg, color-mix(in srgb, #f4a62a 16%, var(--card)), var(--card) 70%); }
+  .card.exam-card .kind { color: #c27410; }
+  :root[data-theme=dark] .card.exam-card .kind { color: #f5b14c; }
+  .card.resume { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; border: 2px solid var(--accent); }
+  .card.resume > .spacer { flex: 1 1 240px; }
+  #scoreBox .hint { display: inline; margin-right: 8px; }
+  #scoreBox .hint + .hint::before { content: "· "; }
+  select { font: inherit; padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); }
+  textarea.ans { margin-top: 4px; }
+  pre.qcode { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px; overflow-x: auto; font: 12.5px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; margin: 4px 0 10px; }
+  .selfmark { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+  .selfmark button.on { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .dlg-back { position: fixed; inset: 0; z-index: 50; background: rgba(10, 8, 30, .45); display: grid; place-items: center; padding: 16px; }
+  .dlg { max-width: 420px; width: 100%; margin: 0; box-shadow: 0 20px 50px rgba(0,0,0,.3); }
+  .dlg-btns { justify-content: flex-end; margin-top: 8px; }
+  #takeForm { padding-bottom: 8px; }
+  #takeFooter { bottom: calc(10px + env(safe-area-inset-bottom)); }
+  @media (max-width: 600px) {
+    .bar { padding: 8px 12px; gap: 6px; flex-wrap: nowrap; }
+    .bar .brand { display: none; }
+    .bar h1 { margin-right: auto; }
+    .tabs button { padding: 6px 9px; font-size: 14px; }
+    main { padding: 14px 10px 90px; }
+    .g-toc { top: 52px; }
+    button { min-height: 40px; }
+    .tabs button, button.icon { min-height: 34px; }
+    #takeFooter { padding: 10px 12px; }
+    #takeFooter .row { gap: 6px; }
+    #takeFooter #scoreBox { flex: 1 1 100%; }
+    #takeFooter button { flex: 1 1 auto; min-height: 38px; padding: 4px 10px; }
+    #takeFooter .score { font-size: 18px; display: inline; margin-right: 8px; }
+    #scoreBox #retryWrong { margin-top: 4px !important; width: 100%; }
+    .hero h2 { font-size: 23px; }
+  }
+  /* Explanations + featured */
+  .explain { margin-top: 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 8px 8px 0; font-size: 14px; white-space: pre-wrap; }
+  .explain b { color: var(--accent); }
+  .card.featured { border: 2px solid var(--ok); background: linear-gradient(180deg, var(--ok-soft), var(--card) 70%); }
+  .card.featured .kind { color: var(--ok); }
+  .best { font-size: 13px; font-weight: 600; color: var(--ok); }
   /* Guides */
   .card.guide-card { border-color: var(--accent); background: linear-gradient(180deg, var(--accent-soft), var(--card) 70%); }
   .kind { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
@@ -155,7 +200,7 @@
 <body>
 <header>
   <div class="bar">
-    <h1><svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M8.5 16.8l4.6 4.6 10.4-10.8" fill="none" stroke="var(--on-accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26.5" cy="6" r="2.2" fill="var(--on-accent)" opacity=".55"/></svg>Test Builder</h1>
+    <h1><svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M8.5 16.8l4.6 4.6 10.4-10.8" fill="none" stroke="var(--on-accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26.5" cy="6" r="2.2" fill="var(--on-accent)" opacity=".55"/></svg><span class="brand">Test Builder</span></h1>
     <div class="tabs row">
       <button data-mode="lib" class="active">Biblioteca</button>
       <button data-mode="take">Hacer test</button>
@@ -169,7 +214,8 @@
   <!-- LIBRARY -->
   <section id="libView">
     <div class="hero"><h2>Elige un test</h2>
-      <p class="hint">Practica con los tests de la biblioteca o importa el tuyo (.json). Lo que importes solo vive en tu navegador y desaparece al cerrar la pestaña.</p></div>
+      <p class="hint">Guías, exámenes y tipo test por asignatura. Tu progreso (respuestas, intentos a medias, guías estudiadas y tests importados) se guarda en este navegador aunque cierres la web.</p></div>
+    <div id="resume"></div>
     <div id="lib"></div>
     <div class="card drop no-print" id="drop"><b>Importar un test</b><span class="hint">Arrastra un archivo .json aquí o</span>
       <button id="importBtn" class="primary">Elegir archivo</button>
@@ -194,11 +240,14 @@
         <label class="row hint"><input type="checkbox" id="shuffleO"> Barajar opciones</label>
         <label class="row hint"><input type="checkbox" id="instant"> Mostrar la respuesta al instante</label>
       </div>
+      <label class="lbl" for="kind" style="margin-top:10px">Tipo (sección de la biblioteca)</label>
+      <select id="kind"><option value="test">Tipo test</option><option value="exam">Examen con ejercicios</option></select>
     </div>
     <div id="questions"></div>
     <div class="add-row no-print">
       <button class="primary" data-add="mc">+ Opción múltiple</button>
       <button class="primary" data-add="tf">+ Verdadero / Falso</button>
+      <button class="primary" data-add="text">+ Respuesta escrita</button>
     </div>
     <p class="hint" style="text-align:center;margin-top:12px" id="summary"></p>
   </section>
@@ -225,6 +274,7 @@
   <!-- TAKE MODE -->
   <section id="takeView" class="hidden">
     <div class="card">
+      <div class="g-top no-print"><button type="button" data-back>← Biblioteca</button></div>
       <h2 id="tTitle" style="margin:0 0 4px"></h2>
       <p id="tDesc" class="hint qtext" style="margin:0"></p>
     </div>
@@ -256,18 +306,19 @@
   const tbl = q => !q.table ? "" : `<div class="qtable-wrap">${q.tableCaption ? `<div class="hint">${esc(q.tableCaption)}</div>` : ""}<table class="qtable">${q.table.map((r, i) => `<tr>${r.map((c, j) => { const t = i === 0 || j === 0 ? "th" : "td"; return `<${t}>${esc(String(c))}</${t}>`; }).join("")}</tr>`).join("")}</table></div>`;
   const blank = () => ({ title: "", desc: "", shuffleQ: false, shuffleO: false, instant: false, questions: [] });
   let test = load();
-  let mode = "edit";
+  let mode = null;
   let order = null; // take-mode order
 
   function load() {
-    try { const d = JSON.parse(sessionStorage.getItem(STORE)); if (d && Array.isArray(d.questions)) return d; } catch {}
+    try { const d = JSON.parse(localStorage.getItem(STORE)); if (d && Array.isArray(d.questions)) return d; } catch {}
     return blank();
   }
-  function save() { try { sessionStorage.setItem(STORE, JSON.stringify(test)); } catch {} updateSummary(); }
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(test)); } catch {} updateSummary(); }
 
   function newQuestion(type) {
     return type === "mc"
       ? { id: uid(), type, text: "", points: 1, multi: false, options: [{ id: uid(), text: "", correct: true }, { id: uid(), text: "", correct: false }, { id: uid(), text: "", correct: false }, { id: uid(), text: "", correct: false }] }
+      : type === "text" ? { id: uid(), type, text: "", points: 1, solution: "", accept: [] }
       : { id: uid(), type, text: "", points: 1, answer: true };
   }
 
@@ -278,13 +329,14 @@
     $("#shuffleQ").checked = !!test.shuffleQ;
     $("#shuffleO").checked = !!test.shuffleO;
     $("#instant").checked = !!test.instant;
+    $("#kind").value = test.kind === "exam" ? "exam" : "test";
     const box = $("#questions");
     if (!test.questions.length) { box.innerHTML = `<div class="card empty">Aún no hay preguntas. Añade una abajo.</div>`; updateSummary(); return; }
     box.innerHTML = test.questions.map((q, i) => `
       <div class="card" data-q="${q.id}">
         <div class="q-head">
           <span class="q-num">Q${i + 1}</span>
-          <span class="tag">${q.type === "mc" ? "Opción múltiple" : "Verdadero / Falso"}</span>
+          <span class="tag">${q.type === "mc" ? "Opción múltiple" : q.type === "text" ? "Respuesta escrita" : "Verdadero / Falso"}</span>
           <input class="topic" type="text" data-f="topic" value="${esc(q.topic || "")}" placeholder="Tema" title="Tema (para filtrar al hacer el test)">
           <span class="spacer"></span>
           <label class="hint row">Puntos <input class="pts" type="number" min="0" step="0.5" value="${q.points}" data-f="points"></label>
@@ -303,6 +355,12 @@
               <button class="icon danger" data-act="odel" ${q.options.length <= 2 ? "disabled" : ""} title="Quitar opción">✕</button>
             </div>`).join("")}
           <div style="margin-top:8px"><button data-act="oadd">+ Opción</button> <span class="hint">Marca ${q.multi ? "las correctas" : "la correcta"} a la izquierda.</span></div>
+        ` : q.type === "text" ? `
+          ${q.code ? `<pre class="qcode">${esc(q.code)}</pre>` : ""}
+          <label class="lbl" style="margin-top:8px">Solución modelo (se muestra al corregir)</label>
+          <textarea data-f="solution" placeholder="Respuesta correcta explicada">${esc(q.solution || "")}</textarea>
+          <label class="lbl" style="margin-top:8px">Respuestas aceptadas para corregir automáticamente (opcional, separadas por ;). Vacío = el alumno se autocorrige.</label>
+          <input type="text" data-f="accept" value="${esc((q.accept || []).join("; "))}" placeholder="p. ej. -1.25; −1,25">
         ` : `
           <div class="tf">
             <label class="row"><input type="radio" name="tf-${q.id}" value="true" ${q.answer ? "checked" : ""} data-f="answer"> Verdadero</label>
@@ -310,6 +368,7 @@
             <span class="hint">← respuesta correcta</span>
           </div>
         `}
+        ${q.type !== "text" ? `<label class="lbl" style="margin-top:8px">Explicación (opcional, se muestra al corregir)</label><textarea data-f="explain" placeholder="Por qué es la correcta">${esc(q.explain || "")}</textarea>` : ""}
       </div>`).join("");
     updateSummary();
   }
@@ -328,6 +387,9 @@
     if (f === "text") q.text = e.target.value;
     else if (f === "topic") q.topic = e.target.value.trim();
     else if (f === "points") q.points = Math.max(0, parseFloat(e.target.value) || 0);
+    else if (f === "solution") q.solution = e.target.value;
+    else if (f === "accept") q.accept = e.target.value.split(";").map(x => x.trim()).filter(Boolean);
+    else if (f === "explain") q.explain = e.target.value;
     else if (f === "otext") q.options.find(o => o.id === e.target.closest("[data-o]").dataset.o).text = e.target.value;
     save();
   });
@@ -355,7 +417,7 @@
       case "up": [qs[i - 1], qs[i]] = [qs[i], qs[i - 1]]; break;
       case "down": [qs[i + 1], qs[i]] = [qs[i], qs[i + 1]]; break;
       case "dup": { const c = structuredClone(q); c.id = uid(); c.options?.forEach(o => o.id = uid()); qs.splice(i + 1, 0, c); break; }
-      case "del": if (!confirm(`¿Borrar la pregunta ${i + 1}?`)) return; qs.splice(i, 1); break;
+      case "del": ask(`¿Borrar la pregunta ${i + 1}?`, "Borrar").then(y => { if (y) { qs.splice(i, 1); save(); renderEdit(); } }); return;
       case "oadd": q.options.push({ id: uid(), text: "", correct: false }); break;
       case "odel": {
         const oid = b.closest("[data-o]").dataset.o;
@@ -379,24 +441,61 @@
   $("#shuffleQ").addEventListener("change", e => { test.shuffleQ = e.target.checked; save(); });
   $("#shuffleO").addEventListener("change", e => { test.shuffleO = e.target.checked; save(); });
   $("#instant").addEventListener("change", e => { test.instant = e.target.checked; save(); });
+  $("#kind").addEventListener("change", e => { test.kind = e.target.value; save(); });
+
+  /* ---------- DIALOGS (in-page: in-app mobile browsers silently block confirm/alert) ---------- */
+  function ask(msg, okText = "Aceptar", cancelText = "Cancelar") {
+    return new Promise(res => {
+      const d = document.createElement("div"); d.className = "dlg-back";
+      d.innerHTML = `<div class="dlg card" role="dialog" aria-modal="true"><p class="qtext">${esc(msg)}</p><div class="row dlg-btns">${cancelText ? `<button type="button" data-r="0">${esc(cancelText)}</button>` : ""}<button type="button" class="primary" data-r="1">${esc(okText)}</button></div></div>`;
+      const close = v => { d.remove(); document.removeEventListener("keydown", onKey); res(v); };
+      const onKey = e => { if (e.key === "Escape") close(false); };
+      d.addEventListener("click", e => { const b = e.target.closest("[data-r]"); if (b) close(b.dataset.r === "1"); else if (e.target === d) close(false); });
+      document.addEventListener("keydown", onKey);
+      document.body.append(d); d.querySelector(".primary").focus();
+    });
+  }
+  const note = msg => ask(msg, "Vale", null);
 
   /* ---------- TAKE ---------- */
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const SESS = "tb-session";
+  let sess = null; // progress of the current attempt, kept in localStorage
+  const saveSess = () => { if (sess) try { localStorage.setItem(SESS, JSON.stringify(sess)); } catch {} };
+  const readSess = () => { try { return JSON.parse(localStorage.getItem(SESS)); } catch { return null; } };
+  const dropSess = () => { sess = null; try { localStorage.removeItem(SESS); } catch {} };
+  const takeActive = () => !!order && !$("#takeForm").classList.contains("hidden");
+  const isSelf = q => q.type === "text" && !(q.accept && q.accept.length);
+  const normAns = s => String(s ?? "").toLowerCase().replace(/[−–]/g, "-").replace(/\s+/g, "").replace(/,/g, ".").replace(/^[^=]*=/, "").replace(/%$/, "");
+  function matchAns(val, q) {
+    const x = normAns(val); if (!x) return false;
+    return q.accept.some(a => {
+      const y = normAns(a); if (x === y) return true;
+      const fx = Number(x), fy = Number(y);
+      return Number.isFinite(fx) && Number.isFinite(fy) && Math.abs(fx - fy) <= (q.tol ?? Math.max(0.01, Math.abs(fy) * 0.015));
+    });
+  }
+  const answerOf = q => sess?.answers[q.id];
+  const hasAnswer = q => { const a = answerOf(q); return Array.isArray(a) ? a.length > 0 : !!String(a ?? "").trim(); };
+  function isCorrect(q) {
+    const a = answerOf(q);
+    if (q.type === "text") return isSelf(q) ? null : matchAns(a, q);
+    const picked = Array.isArray(a) ? a : [];
+    const correctSet = q.type === "mc" ? q.options.filter(o => o.correct).map(o => o.id) : [String(q.answer)];
+    return picked.length === correctSet.length && picked.every(p => correctSet.includes(p));
+  }
 
-  function startTake(list) {
+  function renderTake() {
     $("#setup").classList.add("hidden"); $("#takeForm").classList.remove("hidden");
     $("#tTitle").textContent = test.title || "Test sin título";
     $("#tDesc").textContent = test.desc;
-    $("#scoreBox").innerHTML = "";
-    $("#submitTake").disabled = false;
-    const qs = test.shuffleQ ? shuffle(list) : list;
-    order = qs.map(q => ({ q, opts: q.type === "mc" ? (test.shuffleO ? shuffle(q.options) : q.options) : null }));
+    $("#submitTake").disabled = false; $("#submitTake").classList.remove("hidden");
     if (!order.length) { $("#takeForm").innerHTML = `<div class="card empty">Este test aún no tiene preguntas.</div>`; $("#takeFooter").classList.add("hidden"); return; }
     $("#takeFooter").classList.remove("hidden");
     $("#takeForm").innerHTML = order.map(({ q, opts }, i) => `
       <div class="card" data-q="${q.id}">
         <div class="q-head"><span class="q-num">${i + 1}.</span>${q.topic ? `<span class="tag">${esc(q.topic)}</span>` : ""}<span class="spacer"></span><span class="hint">${q.points} pt${q.points != 1 ? "s" : ""}</span><span class="result"></span></div>
-        <p class="qtext">${esc(q.text) || "<em class='hint'>(pregunta sin texto)</em>"}</p>${tbl(q)}
+        <p class="qtext">${esc(q.text) || "<em class='hint'>(pregunta sin texto)</em>"}</p>${tbl(q)}${q.code ? `<pre class="qcode">${esc(q.code)}</pre>` : ""}
         ${q.type === "mc" ? `
           ${q.multi ? `<p class="hint" style="margin:0">Selecciona todas las correctas.</p>` : ""}
           ${opts.map((o, j) => `
@@ -405,6 +504,9 @@
               <span><b>${String.fromCharCode(65 + j)}.</b> ${esc(o.text)}</span>
             </label>`).join("")}
           ${test.instant && q.multi ? `<div style="margin-top:8px"><button type="button" data-check>Comprobar</button></div>` : ""}
+        ` : q.type === "text" ? `
+          <textarea class="ans" name="a-${q.id}" rows="${q.rows || (isSelf(q) ? 4 : 1)}" placeholder="${isSelf(q) ? "Escribe tu respuesta…" : "Tu respuesta (número o palabra)"}"></textarea>
+          ${test.instant ? `<div style="margin-top:8px"><button type="button" data-check>${isSelf(q) ? "Ver solución" : "Comprobar"}</button></div>` : ""}
         ` : `
           <label class="choice" data-o="true"><input type="radio" name="a-${q.id}" value="true"><span>Verdadero</span></label>
           <label class="choice" data-o="false"><input type="radio" name="a-${q.id}" value="false"><span>Falso</span></label>
@@ -412,65 +514,142 @@
       </div>`).join("");
   }
 
-  // Grades one question card, reveals the answer and locks it. Returns { ok, answered }.
-  function gradeQuestion(q) {
-    const card = $("#takeForm").querySelector(`[data-q="${q.id}"]`);
-    const picked = [...card.querySelectorAll("input:checked")].map(i => i.value);
-    const correctSet = q.type === "mc" ? q.options.filter(o => o.correct).map(o => o.id) : [String(q.answer)];
-    const ok = picked.length === correctSet.length && picked.every(p => correctSet.includes(p));
-    card.querySelectorAll(".choice").forEach(c => {
-      const id = c.dataset.o;
-      c.classList.toggle("is-correct", correctSet.includes(id));
-      c.classList.toggle("is-wrong", picked.includes(id) && !correctSet.includes(id));
-    });
-    card.querySelectorAll("input").forEach(i => i.disabled = true);
-    card.querySelector("[data-check]")?.remove();
-    const r = card.querySelector(".result");
-    r.className = "result " + (ok ? "ok" : "bad");
-    r.textContent = ok ? "✓ Correcta" : picked.length ? "✗ Incorrecta" : "✗ Sin responder";
-    return { ok, answered: picked.length > 0 };
+  function startTake(list) {
+    const qs = test.shuffleQ ? shuffle(list) : list;
+    order = qs.map(q => ({ q, opts: q.type === "mc" ? (test.shuffleO ? shuffle(q.options) : q.options) : null }));
+    sess = { file: test._file || null, snap: test._file ? null : test, title: test.title, instant: !!test.instant,
+             order: order.map(({ q, opts }) => [q.id, opts ? opts.map(o => o.id) : null]),
+             answers: {}, graded: [], self: {}, submitted: false, at: Date.now() };
+    saveSess(); $("#scoreBox").innerHTML = ""; renderTake(); prog();
   }
 
-  // Instant feedback: single-answer questions grade on selection; multi-answer ones via "Check answer".
+  // Rebuild an attempt saved in localStorage: questions, option order, answers, corrections.
+  function restoreSess(s) {
+    const base = s.file ? bundled.find(t => t._file === s.file) : s.snap;
+    if (!base) return false;
+    test = structuredClone(base); test.instant = s.instant; save();
+    order = s.order.map(([id, oids]) => {
+      const q = test.questions.find(x => x.id === id); if (!q) return null;
+      const opts = oids ? oids.map(oid => q.options.find(o => o.id === oid)).filter(Boolean) : null;
+      return { q, opts: opts && opts.length === q.options.length ? opts : q.options };
+    }).filter(Boolean);
+    sess = s; $("#scoreBox").innerHTML = ""; renderTake();
+    order.forEach(({ q }) => {
+      const a = s.answers[q.id], card = $("#takeForm").querySelector(`[data-q="${q.id}"]`); if (a == null || !card) return;
+      if (q.type === "text") card.querySelector("textarea").value = a;
+      else card.querySelectorAll("input").forEach(i => i.checked = a.includes(i.value));
+    });
+    s.graded.forEach(id => { const q = test.questions.find(x => x.id === id); if (q) gradeQuestion(q); });
+    if (s.submitted) { $("#submitTake").disabled = true; $("#submitTake").classList.add("hidden"); renderScore(); } else prog();
+    return true;
+  }
+
+  function paintSelf(card, q) {
+    const v = sess?.self[q.id];
+    card.querySelectorAll("[data-self]").forEach(b => b.classList.toggle("on", v != null && +b.dataset.self === v));
+    const r = card.querySelector(".result");
+    r.className = "result " + (v == null ? "" : v === 1 ? "ok" : "bad");
+    r.textContent = v == null ? "Autocorrige ↓" : v === 1 ? "✓ Bien" : v === 0.5 ? "½ A medias" : "✗ Mal";
+  }
+
+  // Grades one question card, reveals the answer and locks it.
+  function gradeQuestion(q) {
+    const card = $("#takeForm").querySelector(`[data-q="${q.id}"]`); if (!card) return;
+    card.querySelectorAll("input, textarea.ans").forEach(i => i.disabled = true);
+    card.querySelector("[data-check]")?.parentElement.remove();
+    const r = card.querySelector(".result");
+    if (q.type === "text") {
+      if (!card.querySelector(".explain")) {
+        card.insertAdjacentHTML("beforeend", `<div class="explain"><b>Solución:</b> ${esc(q.solution || (q.accept || []).join(" / ") || "—")}</div>`
+          + (isSelf(q) && hasAnswer(q) ? `<div class="selfmark"><span class="hint">Compárala con la tuya:</span><button type="button" data-self="1">✓ Bien</button><button type="button" data-self="0.5">½ A medias</button><button type="button" data-self="0">✗ Mal</button></div>` : ""));
+      }
+      if (isSelf(q) && hasAnswer(q)) paintSelf(card, q);
+      else if (isSelf(q)) { r.className = "result bad"; r.textContent = "✗ Sin responder"; }
+      else { const ok = isCorrect(q); r.className = "result " + (ok ? "ok" : "bad"); r.textContent = ok ? "✓ Correcta" : hasAnswer(q) ? "✗ Incorrecta" : "✗ Sin responder"; }
+    } else {
+      const picked = answerOf(q) || [];
+      const correctSet = q.type === "mc" ? q.options.filter(o => o.correct).map(o => o.id) : [String(q.answer)];
+      card.querySelectorAll(".choice").forEach(c => {
+        const id = c.dataset.o;
+        c.classList.toggle("is-correct", correctSet.includes(id));
+        c.classList.toggle("is-wrong", picked.includes(id) && !correctSet.includes(id));
+      });
+      const ok = isCorrect(q);
+      r.className = "result " + (ok ? "ok" : "bad");
+      r.textContent = ok ? "✓ Correcta" : picked.length ? "✗ Incorrecta" : "✗ Sin responder";
+      if (q.explain && !card.querySelector(".explain")) card.insertAdjacentHTML("beforeend", `<div class="explain"><b>Por qué:</b> ${esc(q.explain)}</div>`);
+    }
+    if (sess && !sess.graded.includes(q.id)) { sess.graded.push(q.id); saveSess(); }
+  }
+
+  function record(el) {
+    const q = findQ(el); if (!q || !sess) return null;
+    const card = el.closest("[data-q]");
+    sess.answers[q.id] = q.type === "text" ? card.querySelector("textarea").value : [...card.querySelectorAll("input:checked")].map(i => i.value);
+    saveSess(); return q;
+  }
+  $("#takeForm").addEventListener("input", e => { if (e.target.matches("textarea.ans")) { record(e.target); prog(); } });
+  // Instant feedback: single-answer questions grade on selection; multi-answer and written ones via their button.
   $("#takeForm").addEventListener("change", e => {
-    prog(); if (!test.instant) return;
-    const q = findQ(e.target);
-    if (q && !(q.type === "mc" && q.multi)) gradeQuestion(q);
+    if (e.target.matches("textarea.ans")) return;
+    const q = record(e.target); prog();
+    if (q && test.instant && !(q.type === "mc" && q.multi)) gradeQuestion(q);
   });
   $("#takeForm").addEventListener("click", e => {
+    const s = e.target.closest("[data-self]");
+    if (s) { const q = findQ(s); sess.self[q.id] = +s.dataset.self; saveSess(); paintSelf(s.closest("[data-q]"), q); if (sess.submitted) renderScore(); return; }
     const b = e.target.closest("[data-check]"); if (!b) return;
     const q = findQ(b);
-    if (!b.closest("[data-q]").querySelector("input:checked")) { alert("Marca al menos una opción."); return; }
+    if (q.type === "mc" && !b.closest("[data-q]").querySelector("input:checked")) { note("Marca al menos una opción."); return; }
     gradeQuestion(q);
   });
 
-  function grade() {
-    let earned = 0, total = 0, unanswered = 0; lastWrong = [];
+  function renderScore() {
+    let earned = 0, total = 0, unanswered = 0, pending = 0; lastWrong = [];
     order.forEach(({ q }) => {
-      const { ok, answered } = gradeQuestion(q);
-      if (!answered) unanswered++; if (!ok) lastWrong.push(q);
-      total += +q.points || 0; if (ok) earned += +q.points || 0;
+      const pts = +q.points || 0; total += pts;
+      if (!hasAnswer(q)) unanswered++;
+      if (isSelf(q) && !hasAnswer(q)) lastWrong.push(q);
+      else if (isSelf(q)) { const v = sess.self[q.id]; if (v == null) pending++; else earned += v * pts; if (v !== 1) lastWrong.push(q); }
+      else if (isCorrect(q)) earned += pts; else lastWrong.push(q);
     });
+    earned = Math.round(earned * 100) / 100; total = Math.round(total * 100) / 100;
     const pct = total ? Math.round(earned / total * 100) : 0;
-    $("#scoreBox").innerHTML = `<div class="score">${earned} / ${total} (${pct}%)</div>${unanswered ? `<div class="hint">${unanswered} sin responder</div>` : ""}${lastWrong.length ? `<button type="button" id="retryWrong" style="margin-top:6px">Repasar falladas (${lastWrong.length})</button>` : ""}`;
-    $("#submitTake").disabled = true;
-    $("#scoreBox").scrollIntoView({ behavior: "smooth", block: "center" });
+    if (test._file && order.length === test.questions.length && !pending) {
+      const k = "tb-best:" + test._file; let prev = null; try { prev = JSON.parse(localStorage.getItem(k)); } catch {}
+      if (!prev || pct > prev.pct) try { localStorage.setItem(k, JSON.stringify({ pct, earned, total })); } catch {}
+    }
+    $("#scoreBox").innerHTML = `<div class="score">${earned} / ${total} (${pct}%)</div>`
+      + (pending ? `<div class="hint">${pending} respuesta${pending > 1 ? "s" : ""} escrita${pending > 1 ? "s" : ""} por autocorregir: marca Bien / A medias / Mal en cada una.</div>` : "")
+      + (unanswered ? `<div class="hint">${unanswered} sin responder</div>` : "")
+      + (lastWrong.length ? `<button type="button" id="retryWrong" style="margin-top:6px">Repasar falladas (${lastWrong.length})</button>` : "");
   }
 
-  $("#submitTake").addEventListener("click", () => {
-    const answered = order.filter(({ q }) => $("#takeForm").querySelector(`[name="a-${q.id}"]:checked`)).length;
-    if (answered < order.length && !confirm(`Hay ${order.length - answered} pregunta(s) sin responder. ¿Corregir igualmente?`)) return;
+  async function grade() {
+    order.forEach(({ q }) => gradeQuestion(q));
+    sess.submitted = true; saveSess();
+    $("#submitTake").disabled = true; $("#submitTake").classList.add("hidden");
+    renderScore();
+    $("#takeFooter").scrollIntoView({ behavior: "smooth", block: "end" });
+  }
+
+  $("#submitTake").addEventListener("click", async () => {
+    const left = order.filter(({ q }) => !hasAnswer(q)).length;
+    if (left && !(await ask(`Hay ${left} pregunta${left > 1 ? "s" : ""} sin responder. ¿Corregir igualmente?`, "Corregir", "Seguir respondiendo"))) return;
     grade();
   });
-  $("#resetTake").addEventListener("click", () => { showSetup(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+  $("#resetTake").addEventListener("click", async () => {
+    if (sess && !sess.submitted && Object.keys(sess.answers).length && !(await ask("Se perderán las respuestas de este intento. ¿Volver a la configuración?", "Sí, cambiar ajustes"))) return;
+    dropSess(); showSetup(); window.scrollTo({ top: 0, behavior: "smooth" });
+  });
   $("#scoreBox").addEventListener("click", e => { if (e.target.id === "retryWrong") { startTake(lastWrong); window.scrollTo(0, 0); } });
 
   /* ---------- SETUP ---------- */
   let lastWrong = [];
   function prog() {
-    if ($("#submitTake").disabled) return;
-    const n = order.filter(({ q }) => $("#takeForm").querySelector(`[name="a-${q.id}"]:checked`)).length;
-    $("#scoreBox").innerHTML = `<span class="hint">Respondidas ${n}/${order.length}</span>`;
+    if (!sess || sess.submitted || !order) return;
+    const n = order.filter(({ q }) => hasAnswer(q)).length;
+    $("#scoreBox").innerHTML = `<span class="hint">Respondidas ${n}/${order.length} · se guarda solo</span>`;
   }
   function pool() {
     const on = [...document.querySelectorAll("#topics input:checked")].map(i => i.value);
@@ -480,9 +659,10 @@
   function updateAvail() {
     const p = pool().length, n = $("#nQ"); n.max = p;
     $("#avail").textContent = `de ${p} disponibles`;
-    if (!n.value || +n.value > p) n.value = Math.min(20, p);
+    if (!n.value || +n.value > p || test.kind === "exam") n.value = test.kind === "exam" ? p : Math.min(20, p);
   }
   function showSetup() {
+    order = null;
     $("#tTitle").textContent = test.title || "Test sin título"; $("#tDesc").textContent = test.desc;
     const tp = [...new Set(test.questions.map(q => q.topic).filter(Boolean))];
     $("#topics").innerHTML = tp.map(t => `<label class="chip"><input type="checkbox" value="${esc(t)}" checked> ${esc(t)} <small>${test.questions.filter(q => q.topic === t).length}</small></label>`).join("");
@@ -495,7 +675,7 @@
   $("#topics").addEventListener("change", updateAvail);
   $("#instant2").addEventListener("change", e => { test.instant = e.target.checked; save(); });
   $("#startTake").addEventListener("click", () => {
-    const p = pool(); if (!p.length) { alert("Elige al menos un tema."); return; }
+    const p = pool(); if (!p.length) { note("Elige al menos un tema."); return; }
     const n = Math.min(p.length, Math.max(1, parseInt($("#nQ").value) || 1));
     let pick = shuffle(p).slice(0, n);
     if (!test.shuffleQ) pick.sort((a, b) => test.questions.indexOf(a) - test.questions.indexOf(b));
@@ -503,7 +683,10 @@
   });
 
   /* ---------- LIBRARY ---------- */
-  const imported = []; let bundled = [], libState = "loading";
+  const IMP = "tb-imported";
+  const imported = (() => { try { return JSON.parse(localStorage.getItem(IMP)) || []; } catch { return []; } })();
+  const saveImported = () => { try { localStorage.setItem(IMP, JSON.stringify(imported)); } catch {} };
+  let bundled = [], libState = "loading";
   function norm(d) {
     if (!d || !Array.isArray(d.questions)) throw new Error("falta la lista «questions»");
     d.questions.forEach(q => {
@@ -511,6 +694,7 @@
       const m = !q.topic && q.text.match(/^\s*\[([^\]]+)\]\s*/);
       if (m) { q.topic = m[1]; q.text = q.text.slice(m[0].length); }
       if (q.type === "mc") { q.options = (q.options || []).map(o => ({ id: o.id || uid(), text: o.text || "", correct: !!o.correct })); }
+      else if (q.type === "text") { q.accept = Array.isArray(q.accept) ? q.accept.map(String) : []; q.solution = String(q.solution ?? ""); }
       else { q.type = "tf"; q.answer = !!q.answer; }
     });
     return { ...blank(), ...d };
@@ -535,8 +719,8 @@
   const setDone = (g, arr) => { try { localStorage.setItem(doneKey(g), JSON.stringify(arr)); } catch {} };
   const guideSections = g => { const t = document.createElement("template"); t.innerHTML = g.html; return [...t.content.querySelectorAll("section[data-id]")]; };
 
-  function openGuide(i) {
-    curGuide = guides[i]; setMode("guide");
+  function openGuide(i, push = true) {
+    curGuide = guides[i]; setMode("guide", push);
     $("#gTitle").textContent = curGuide.title; $("#gDesc").textContent = curGuide.desc || "";
     const secs = guideSections(curGuide);
     $("#gBody").innerHTML = secs.map((s, k) => {
@@ -572,11 +756,11 @@
   $("#gBody").addEventListener("click", e => {
     const b = e.target.closest("[data-practice]"); if (!b) return;
     const p = JSON.parse(b.dataset.practice), t = bundled.find(x => x._file === p.file);
-    if (!t) { alert("No encuentro el test " + p.file + " en la biblioteca."); return; }
-    test = structuredClone(t); test.instant = true; save(); setMode("take");
+    if (!t) { note("No encuentro el test " + p.file + " en la biblioteca."); return; }
+    test = structuredClone(t); test.instant = true; save(); order = null; setMode("take");
     if (p.topics && p.topics.length) { document.querySelectorAll("#topics input").forEach(i => i.checked = p.topics.includes(i.value)); updateAvail(); }
   });
-  $("#guideBack").addEventListener("click", () => setMode("lib"));
+  $("#guideBack").addEventListener("click", () => goLib());
   $("#guideOpenAll").addEventListener("click", () => document.querySelectorAll("#gBody details").forEach(d => d.open = true));
   $("#guideCloseAll").addEventListener("click", () => document.querySelectorAll("#gBody details").forEach(d => d.open = false));
   $("#guidePrint").addEventListener("click", () => { document.querySelectorAll("#gBody details").forEach(d => d.open = true); window.print(); });
@@ -585,49 +769,82 @@
     const all = [...bundled.map(t => [t, false]), ...imported.map(t => [t, true])];
     const card = ([t, imp], i) => {
       const tp = [...new Set(t.questions.map(q => q.topic).filter(Boolean))];
-      return `<div class="card">
+      const nText = t.questions.filter(q => q.type === "text").length;
+      let best = null; try { best = t._file && JSON.parse(localStorage.getItem("tb-best:" + t._file)); } catch {}
+      return `<div class="card${t.featured ? " featured" : t.kind === "exam" ? " exam-card" : ""}">
+        ${t.featured ? `<span class="kind">★ ${esc(t.badge || "Destacado")}</span>` : t.kind === "exam" ? `<span class="kind">Examen con ejercicios</span>` : ""}
         <h3>${esc(t.title || "Test sin título")}</h3>
-        <p class="hint" style="margin:0">${t.questions.length} preguntas${tp.length ? ` · ${tp.length} temas` : ""}</p>
+        ${best ? `<span class="best">Tu mejor nota (completo): ${best.earned}/${best.total} · ${best.pct}%</span>` : ""}
+        <p class="hint" style="margin:0">${t.questions.length} preguntas${nText ? ` · ${nText} de respuesta escrita` : ""}${tp.length ? ` · ${tp.length} temas` : ""}</p>
         <p class="hint qtext" style="margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${esc(t.desc)}</p>
-        <div class="row"><button class="primary" data-open="${i}" data-m="take">Empezar</button><button data-open="${i}" data-m="edit">Ver / editar</button></div></div>`;
+        <div class="row"><button class="primary" data-open="${i}" data-m="take">Empezar</button><button data-open="${i}" data-m="edit">Ver / editar</button>${imp ? `<button class="danger" data-unimport="${i}" title="Quitar de la biblioteca">Quitar</button>` : ""}</div></div>`;
     };
     const groups = new Map();
+    const G = k => { if (!groups.has(k)) groups.set(k, { guides: [], exams: [], tests: [] }); return groups.get(k); };
     guides.forEach((g, i) => {
-      const k = g.subject || "Sin asignatura"; if (!groups.has(k)) groups.set(k, []);
       const n = guideSections(g).length, d = getDone(g).length;
-      groups.get(k).push(`<div class="card guide-card"><span class="kind">Guía de estudio</span>
+      G(g.subject || "Sin asignatura").guides.push(`<div class="card guide-card"><span class="kind">Guía de estudio</span>
         <h3>${esc(g.title)}</h3>
         <p class="hint qtext" style="margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${esc(g.desc || "")}</p>
         <div class="row"><div class="progress spacer"><i style="width:${n ? d / n * 100 : 0}%"></i></div><span class="hint">${d}/${n}</span></div>
         <div class="row"><button class="primary" data-guide="${i}">${d ? "Seguir leyendo" : "Leer guía"}</button></div></div>`);
     });
-    all.forEach((x, i) => {
-      const k = x[1] ? "Importados · solo en tu navegador" : (x[0].subject || "Sin asignatura");
-      if (!groups.has(k)) groups.set(k, []);
-      groups.get(k).push(card(x, i));
+    all.map((x, i) => [x, i]).sort((a, b) => (!!b[0][0].featured) - (!!a[0][0].featured)).forEach(([x, i]) => {
+      const k = x[1] ? "Importados · guardados en este navegador" : (x[0].subject || "Sin asignatura");
+      G(k)[x[0].kind === "exam" ? "exams" : "tests"].push(card(x, i));
     });
-    let html = [...groups].map(([k, cs]) => `<details class="subject" open><summary>${esc(k)} <small>${cs.length}</small></summary><div class="grid">${cs.join("")}</div></details>`).join("");
+    const block = (title, hint, cs) => cs.length ? `<h4 class="sub">${title} <small>${cs.length}</small><span class="hint">${hint}</span></h4><div class="grid">${cs.join("")}</div>` : "";
+    let html = [...groups].map(([k, g]) => `<details class="subject" open><summary>${esc(k)} <small>${g.guides.length + g.exams.length + g.tests.length}</small></summary>
+      ${block("Guías y temario", "para estudiar", g.guides)}${block("Exámenes", "ejercicios con solución", g.exams)}${block("Tipo test", "opción múltiple", g.tests)}</details>`).join("");
     if (libState === "loading") html = `<div class="card empty" style="margin-bottom:14px">Cargando biblioteca…</div>`;
     else if (libState === "error" && !all.length) html = `<div class="card empty" style="margin-bottom:14px">No se pudo cargar la biblioteca. Si abriste el archivo con doble clic, súbelo a GitHub Pages o usa un servidor local. Mientras tanto puedes importar un .json.</div>`;
     $("#lib").innerHTML = html;
-    $("#lib").dataset.all = "";
     renderLib.all = all;
+    // Attempt in progress (or finished) saved from a previous visit
+    const s = readSess();
+    if (s && libState !== "loading") {
+      const n = s.order.length, a = Object.values(s.answers).filter(v => Array.isArray(v) ? v.length : String(v).trim()).length;
+      $("#resume").innerHTML = `<div class="card resume"><div class="spacer"><span class="kind">${s.submitted ? "Último intento corregido" : "Tienes un intento a medias"}</span>
+        <div><b>${esc(s.title || "Test")}</b></div><span class="hint">${a}/${n} respondidas · ${new Date(s.at).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })}</span></div>
+        <div class="row"><button class="primary" data-resume>${s.submitted ? "Ver corrección" : "Continuar"}</button><button data-discard>Descartar</button></div></div>`;
+    } else $("#resume").innerHTML = "";
   }
-  $("#lib").addEventListener("click", e => {
+  $("#resume").addEventListener("click", async e => {
+    if (e.target.closest("[data-resume]")) {
+      if (restoreSess(readSess())) setMode("take"); else { await note("Ese test ya no está en la biblioteca."); dropSess(); renderLib(); }
+    } else if (e.target.closest("[data-discard]")) {
+      if (await ask("¿Descartar el intento guardado?", "Descartar")) { dropSess(); renderLib(); }
+    }
+  });
+  $("#lib").addEventListener("click", async e => {
     const g = e.target.closest("[data-guide]"); if (g) { openGuide(+g.dataset.guide); return; }
+    const u = e.target.closest("[data-unimport]");
+    if (u) { const t = renderLib.all[+u.dataset.unimport][0]; if (await ask(`¿Quitar «${t.title || "Test"}» de la biblioteca?`, "Quitar")) { imported.splice(imported.indexOf(t), 1); saveImported(); renderLib(); } return; }
     const b = e.target.closest("[data-open]"); if (!b) return;
-    test = structuredClone(renderLib.all[+b.dataset.open][0]); save(); setMode(b.dataset.m);
+    const s = readSess();
+    if (b.dataset.m === "take" && s && !s.submitted && Object.keys(s.answers).length && !(await ask(`Tienes «${s.title}» a medias. Si empiezas otro test, ese intento se descartará.`, "Empezar este", "Cancelar"))) return;
+    test = structuredClone(renderLib.all[+b.dataset.open][0]); save(); order = null; setMode(b.dataset.m);
   });
 
   /* ---------- MODE / TOOLBAR ---------- */
-  function setMode(m) {
+  const scrollPos = {};
+  function setMode(m, push = true) {
+    if (mode) scrollPos[mode] = window.scrollY;
+    const same = mode === m;
     mode = m;
     document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
     ["lib", "edit", "take", "guide"].forEach(k => $("#" + k + "View").classList.toggle("hidden", k !== m));
-    m === "edit" ? renderEdit() : m === "take" ? showSetup() : m === "guide" ? null : renderLib();
-    window.scrollTo(0, 0);
+    if (m === "edit") renderEdit(); else if (m === "take") { if (!takeActive()) showSetup(); } else if (m === "lib") renderLib();
+    if (push && !same) history.pushState({ m, g: m === "guide" ? guides.indexOf(curGuide) : null }, "", m === "lib" ? "#/" : "#/" + m);
+    window.scrollTo(0, push ? 0 : (scrollPos[m] || 0));
   }
+  const goLib = () => setMode("lib");
+  addEventListener("popstate", e => {
+    const st = e.state || { m: "lib" };
+    if (st.m === "guide" && guides[st.g]) openGuide(st.g, false); else setMode(st.m === "guide" ? "lib" : st.m, false);
+  });
   document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+  document.querySelectorAll("[data-back]").forEach(b => b.addEventListener("click", goLib));
 
   $("#exportBtn").addEventListener("click", () => {
     const blob = new Blob([JSON.stringify(test, null, 2)], { type: "application/json" });
@@ -639,8 +856,8 @@
   async function importFileObj(f) {
     try {
       const t = norm(JSON.parse(await f.text()));
-      imported.push(t); test = structuredClone(t); save(); setMode("take");
-    } catch (err) { alert("No se pudo importar el archivo: " + err.message); }
+      imported.push(t); saveImported(); test = structuredClone(t); save(); order = null; setMode("take");
+    } catch (err) { note("No se pudo importar el archivo: " + err.message); }
   }
   $("#importBtn").addEventListener("click", () => $("#importFile").click());
   $("#importFile").addEventListener("change", e => { const f = e.target.files[0]; e.target.value = ""; if (f) importFileObj(f); });
@@ -660,12 +877,12 @@
   });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paintTheme);
   $("#printBtn").addEventListener("click", () => window.print());
-  $("#clearBtn").addEventListener("click", () => {
-    if (test.questions.length && !confirm("¿Empezar un test nuevo? Exporta antes el actual si quieres conservarlo.")) return;
+  $("#clearBtn").addEventListener("click", async () => {
+    if (test.questions.length && !(await ask("¿Empezar un test nuevo? Exporta antes el actual si quieres conservarlo.", "Empezar uno nuevo"))) return;
     test = blank(); save(); setMode("edit");
   });
 
-  paintTheme(); setMode("lib"); loadLib();
+  paintTheme(); history.replaceState({ m: "lib" }, "", "#/"); mode = null; setMode("lib", false); loadLib();
 })();
 </script>
 </body>

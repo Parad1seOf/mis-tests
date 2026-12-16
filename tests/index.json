@@ -8,6 +8,10 @@
     "subject": "Anàlisi de Dades"
   },
   {
+    "file": "test5_analisis_de_dades.json",
+    "subject": "Anàlisi de Dades"
+  },
+  {
     "file": "test2_analisis_de_dades.json",
     "subject": "Anàlisi de Dades"
   },
@@ -17,6 +21,10 @@
   },
   {
     "file": "test4_analisis_de_dades.json",
+    "subject": "Anàlisi de Dades"
+  },
+  {
+    "file": "examen_simulado_analisis_de_dades.json",
     "subject": "Anàlisi de Dades"
   }
 ]

@@ -1,0 +1,1312 @@
+{
+ "title": "Examen simulado resuelto · Anàlisi de Dades (dataset de estrés)",
+ "kind": "exam",
+ "desc": "Mismo formato que el examen: Parte 1 tipo test (30 min) y ejercicios (máx. 2 h) con la chuleta oficial (solo tabla normal z). Las preguntas numéricas se corrigen solas; en las de respuesta escrita ves la solución y te autocorriges (Bien / A medias / Mal). Ejercicios 2–5 con datos reales de Stress_sample; los T2 del ejercicio 1 son simulados.",
+ "shuffleQ": false,
+ "shuffleO": false,
+ "instant": false,
+ "questions": [
+  {
+   "id": "ex1q001",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "Confusion matrix of a classifier that predicts students' stress level. The overall accuracy is:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q001o1",
+     "text": "87.5%",
+     "correct": false
+    },
+    {
+     "id": "ex1q001o2",
+     "text": "49%",
+     "correct": false
+    },
+    {
+     "id": "ex1q001o3",
+     "text": "75%",
+     "correct": false
+    },
+    {
+     "id": "ex1q001o4",
+     "text": "81.7%",
+     "correct": true
+    }
+   ],
+   "explain": "Diagonal 14 + 20 + 15 = 49; total 60 → 49/60 = 81.7%.",
+   "table": [
+    [
+     "",
+     "low",
+     "medium",
+     "high"
+    ],
+    [
+     "low",
+     14,
+     3,
+     0
+    ],
+    [
+     "medium",
+     2,
+     20,
+     5
+    ],
+    [
+     "high",
+     0,
+     1,
+     15
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "ex1q002",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "Same matrix. The accuracy of class high is:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q002o1",
+     "text": "93.75%",
+     "correct": false
+    },
+    {
+     "id": "ex1q002o2",
+     "text": "25%",
+     "correct": false
+    },
+    {
+     "id": "ex1q002o3",
+     "text": "100%",
+     "correct": false
+    },
+    {
+     "id": "ex1q002o4",
+     "text": "75%",
+     "correct": true
+    }
+   ],
+   "explain": "Correct high / ACTUAL high (column): 15 / (0 + 5 + 15) = 15/20 = 75%. Trap: 93.75% = 15/16 divides by the row (predicted).",
+   "table": [
+    [
+     "",
+     "low",
+     "medium",
+     "high"
+    ],
+    [
+     "low",
+     14,
+     3,
+     0
+    ],
+    [
+     "medium",
+     2,
+     20,
+     5
+    ],
+    [
+     "high",
+     0,
+     1,
+     15
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "ex1q003",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "Same matrix. The most difficult class to predict is:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q003o1",
+     "text": "high",
+     "correct": true
+    },
+    {
+     "id": "ex1q003o2",
+     "text": "low",
+     "correct": false
+    },
+    {
+     "id": "ex1q003o3",
+     "text": "medium",
+     "correct": false
+    },
+    {
+     "id": "ex1q003o4",
+     "text": "All are equally difficult",
+     "correct": false
+    }
+   ],
+   "explain": "Per class (columns): low 14/16 = 87.5%, medium 20/24 = 83.3%, high 15/20 = 75% → high.",
+   "table": [
+    [
+     "",
+     "low",
+     "medium",
+     "high"
+    ],
+    [
+     "low",
+     14,
+     3,
+     0
+    ],
+    [
+     "medium",
+     2,
+     20,
+     5
+    ],
+    [
+     "high",
+     0,
+     1,
+     15
+    ]
+   ],
+   "tableCaption": "Rows: Prediction · Columns: Reference"
+  },
+  {
+   "id": "ex1q004",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "Stress is measured on the same students at T1 and T2. To test whether it changed, we use:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q004o1",
+     "text": "A regression",
+     "correct": false
+    },
+    {
+     "id": "ex1q004o2",
+     "text": "One sample against 0 on T1",
+     "correct": false
+    },
+    {
+     "id": "ex1q004o3",
+     "text": "Two paired samples",
+     "correct": true
+    },
+    {
+     "id": "ex1q004o4",
+     "text": "Two independent samples",
+     "correct": false
+    }
+   ],
+   "explain": "Same students twice → paired: work on d = T2 − T1 with the one-sample formula and μ = 0."
+  },
+  {
+   "id": "ex1q005",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "Critical values of a two-tailed test at 95% confidence (normal distribution):",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q005o1",
+     "text": "±2.326",
+     "correct": false
+    },
+    {
+     "id": "ex1q005o2",
+     "text": "±1.645",
+     "correct": false
+    },
+    {
+     "id": "ex1q005o3",
+     "text": "±1.96",
+     "correct": true
+    },
+    {
+     "id": "ex1q005o4",
+     "text": "±0.674",
+     "correct": false
+    }
+   ],
+   "explain": "α/2 = 0.025 in each tail → 1.96."
+  },
+  {
+   "id": "ex1q006",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "One-tailed upper test, z_obs = 1.80. The p-value is:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q006o1",
+     "text": "0.05 < p < 0.10",
+     "correct": false
+    },
+    {
+     "id": "ex1q006o2",
+     "text": "p < 0.0005",
+     "correct": false
+    },
+    {
+     "id": "ex1q006o3",
+     "text": "p > 0.40",
+     "correct": false
+    },
+    {
+     "id": "ex1q006o4",
+     "text": "0.025 < p < 0.05",
+     "correct": true
+    }
+   ],
+   "explain": "1.80 lies between 1.645 (p = 0.05) and 1.96 (p = 0.025)."
+  },
+  {
+   "id": "ex1q007",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "A regression model has R² = 0.60. This means:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q007o1",
+     "text": "The slope is 0.60",
+     "correct": false
+    },
+    {
+     "id": "ex1q007o2",
+     "text": "The correlation is 0.60",
+     "correct": false
+    },
+    {
+     "id": "ex1q007o3",
+     "text": "60% of the predictions are correct",
+     "correct": false
+    },
+    {
+     "id": "ex1q007o4",
+     "text": "60% of the variance of the dependent variable is explained by the model",
+     "correct": true
+    }
+   ],
+   "explain": "R² = explained variance."
+  },
+  {
+   "id": "ex1q008",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "Student status has 3 categories and enters a regression. How many dummy variables are created?",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q008o1",
+     "text": "0",
+     "correct": false
+    },
+    {
+     "id": "ex1q008o2",
+     "text": "3",
+     "correct": false
+    },
+    {
+     "id": "ex1q008o3",
+     "text": "1",
+     "correct": false
+    },
+    {
+     "id": "ex1q008o4",
+     "text": "2",
+     "correct": true
+    }
+   ],
+   "explain": "Categories − 1: one category is the reference level."
+  },
+  {
+   "id": "ex1q009",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "The coefficients of a linear regression are obtained with:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q009o1",
+     "text": "K nearest neighbours",
+     "correct": false
+    },
+    {
+     "id": "ex1q009o2",
+     "text": "Ordinary Least Squares",
+     "correct": true
+    },
+    {
+     "id": "ex1q009o3",
+     "text": "Entropy",
+     "correct": false
+    },
+    {
+     "id": "ex1q009o4",
+     "text": "K-means",
+     "correct": false
+    }
+   ],
+   "explain": "OLS minimises the sum of squared errors."
+  },
+  {
+   "id": "ex1q010",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "In K-NN, K is:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q010o1",
+     "text": "The number of nearest neighbours used to decide the class",
+     "correct": true
+    },
+    {
+     "id": "ex1q010o2",
+     "text": "The depth of the tree",
+     "correct": false
+    },
+    {
+     "id": "ex1q010o3",
+     "text": "The number of attributes",
+     "correct": false
+    },
+    {
+     "id": "ex1q010o4",
+     "text": "The number of clusters",
+     "correct": false
+    }
+   ],
+   "explain": "The K closest examples vote; the majority class wins."
+  },
+  {
+   "id": "ex1q011",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "K-NN classifies a new example based on:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q011o1",
+     "text": "Information gain",
+     "correct": false
+    },
+    {
+     "id": "ex1q011o2",
+     "text": "A regression line",
+     "correct": false
+    },
+    {
+     "id": "ex1q011o3",
+     "text": "The centroids of clusters",
+     "correct": false
+    },
+    {
+     "id": "ex1q011o4",
+     "text": "Similarity (distance) to known examples",
+     "correct": true
+    }
+   ],
+   "explain": "K-NN = classification by similarity."
+  },
+  {
+   "id": "ex1q012",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "In a decision tree, the leaves contain:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q012o1",
+     "text": "The entropy of the dataset",
+     "correct": false
+    },
+    {
+     "id": "ex1q012o2",
+     "text": "The final decision (class)",
+     "correct": true
+    },
+    {
+     "id": "ex1q012o3",
+     "text": "A question about an attribute",
+     "correct": false
+    },
+    {
+     "id": "ex1q012o4",
+     "text": "The values of an attribute",
+     "correct": false
+    }
+   ],
+   "explain": "Internal node = question; branch = value; leaf = class."
+  },
+  {
+   "id": "ex1q013",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "K-means is:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q013o1",
+     "text": "A hypothesis test",
+     "correct": false
+    },
+    {
+     "id": "ex1q013o2",
+     "text": "A supervised method that needs labels",
+     "correct": false
+    },
+    {
+     "id": "ex1q013o3",
+     "text": "A type of regression",
+     "correct": false
+    },
+    {
+     "id": "ex1q013o4",
+     "text": "An unsupervised method that groups unlabelled data",
+     "correct": true
+    }
+   ],
+   "explain": "Clustering has no label to predict."
+  },
+  {
+   "id": "ex1q014",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "ARPPU is calculated as:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q014o1",
+     "text": "Revenue / paying users",
+     "correct": true
+    },
+    {
+     "id": "ex1q014o2",
+     "text": "DAU / MAU",
+     "correct": false
+    },
+    {
+     "id": "ex1q014o3",
+     "text": "Paying users / all users",
+     "correct": false
+    },
+    {
+     "id": "ex1q014o4",
+     "text": "Revenue / all users",
+     "correct": false
+    }
+   ],
+   "explain": "ARPU divides by all users; ARPPU only by paying users."
+  },
+  {
+   "id": "ex1q015",
+   "type": "mc",
+   "topic": "Parte 1 · Tipo test",
+   "text": "z_obs lies inside the rejection region. Then:",
+   "points": 1,
+   "multi": false,
+   "options": [
+    {
+     "id": "ex1q015o1",
+     "text": "The p-value is larger than α",
+     "correct": false
+    },
+    {
+     "id": "ex1q015o2",
+     "text": "We reject H0",
+     "correct": true
+    },
+    {
+     "id": "ex1q015o3",
+     "text": "We accept H0",
+     "correct": false
+    },
+    {
+     "id": "ex1q015o4",
+     "text": "We cannot reject H0",
+     "correct": false
+    }
+   ],
+   "explain": "Inside the rejection region → reject H0 (and p < α). Never write 'accept H0'."
+  },
+  {
+   "id": "ex1q016",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.1a Did stress decrease from T1 to T2? Write the research question, H0 and H1 (with d = T2 − T1) and the type of test.",
+   "points": 0.5,
+   "solution": "Research question: did students' stress decrease from T1 to T2?\nH0: μ_d ≥ 0 (stress did not decrease) · H1: μ_d < 0 (stress decreased).\nTwo paired samples (same students twice) → one-sample test on d against 0. One-tailed, lower tail. α = 0.05. Normal distribution (cheat sheet).",
+   "accept": [],
+   "table": [
+    [
+     "Student",
+     "FFC625",
+     "ADD863",
+     "BDE136",
+     "FAD763",
+     "EBB916",
+     "CCB875",
+     "DCB323",
+     "ADC412"
+    ],
+    [
+     "T1",
+     5,
+     6,
+     2,
+     9,
+     5,
+     3,
+     8,
+     8
+    ],
+    [
+     "T2",
+     2,
+     7,
+     5,
+     7,
+     1,
+     2,
+     9,
+     3
+    ]
+   ],
+   "tableCaption": "Stress (0–16) of 8 students at the beginning (T1) and end (T2) of the course. 95% confidence.",
+   "rows": 4
+  },
+  {
+   "id": "ex1q017",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.1b Compute the mean of the differences d̄ (d = T2 − T1).",
+   "points": 0.25,
+   "solution": "d = −3, +1, +3, −2, −4, −1, +1, −5 → sum −10 → d̄ = −10/8 = −1.25",
+   "accept": [
+    "-1.25"
+   ],
+   "table": [
+    [
+     "Student",
+     "FFC625",
+     "ADD863",
+     "BDE136",
+     "FAD763",
+     "EBB916",
+     "CCB875",
+     "DCB323",
+     "ADC412"
+    ],
+    [
+     "T1",
+     5,
+     6,
+     2,
+     9,
+     5,
+     3,
+     8,
+     8
+    ],
+    [
+     "T2",
+     2,
+     7,
+     5,
+     7,
+     1,
+     2,
+     9,
+     3
+    ]
+   ],
+   "tableCaption": "Stress (0–16) of 8 students at the beginning (T1) and end (T2) of the course. 95% confidence."
+  },
+  {
+   "id": "ex1q018",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.1c Compute the standard deviation of d (s_d, with n − 1).",
+   "points": 0.25,
+   "solution": "(d − d̄)² = 3.06, 5.06, 18.06, 0.56, 7.56, 0.06, 5.06, 14.06 → sum 53.5. s² = 53.5/7 = 7.64 → s_d = 2.76",
+   "accept": [
+    "2.76"
+   ],
+   "table": [
+    [
+     "Student",
+     "FFC625",
+     "ADD863",
+     "BDE136",
+     "FAD763",
+     "EBB916",
+     "CCB875",
+     "DCB323",
+     "ADC412"
+    ],
+    [
+     "T1",
+     5,
+     6,
+     2,
+     9,
+     5,
+     3,
+     8,
+     8
+    ],
+    [
+     "T2",
+     2,
+     7,
+     5,
+     7,
+     1,
+     2,
+     9,
+     3
+    ]
+   ],
+   "tableCaption": "Stress (0–16) of 8 students at the beginning (T1) and end (T2) of the course. 95% confidence."
+  },
+  {
+   "id": "ex1q019",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.1d Compute the observed value z_obs.",
+   "points": 0.5,
+   "solution": "z = (−1.25 − 0) / (2.76/√8) = −1.25 / 0.978 = −1.28",
+   "accept": [
+    "-1.28"
+   ]
+  },
+  {
+   "id": "ex1q020",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.1e Give the critical value and the p-value, take the decision and answer the research question. Describe the drawing.",
+   "points": 0.5,
+   "solution": "Critical value: −1.645. z_obs = −1.28 > −1.645 → acceptance region.\np-value: 1.28 ≈ 1.282 (p = 0.10) → p ≈ 0.10 > 0.05.\nWe cannot reject H0: at 95% confidence these 8 students do not show a significant decrease in stress, although the mean went down 1.25 points.\nDrawing: bell curve centred at 0, shade the left tail beyond −1.645, mark −1.28 outside the shaded area.",
+   "accept": [],
+   "rows": 4
+  },
+  {
+   "id": "ex1q021",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.2a Ester ran the same analysis on all 24 students (output below). Compute z_obs.",
+   "points": 0.5,
+   "solution": "z = −1.250 / (1.962/√24) = −1.250 / 0.4005 = −3.12",
+   "accept": [
+    "-3.12"
+   ],
+   "code": "Variable: stress   n = 24\nmean T1 = 5.92   mean T2 = 4.67\nd = T2 - T1:  mean(d) = -1.250   sd(d) = 1.962"
+  },
+  {
+   "id": "ex1q022",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.2b Critical value, p-value and decision. Why is the result different from 1.1 if the mean difference is the same (−1.25)?",
+   "points": 0.5,
+   "solution": "Critical −1.645 → z = −3.12 is in the rejection region. p: 3.12 is between 2.576 (0.005) and 3.291 (0.0005) → 0.0005 < p < 0.005.\nReject H0: at 95% confidence, stress decreased significantly over the course.\nDifferent from 1.1 because n went from 8 to 24 and the sd is smaller (2.76 → 1.96): the denominator s/√n shrinks, so |z| grows. Small samples make it hard to detect a real difference.",
+   "accept": [],
+   "code": "Variable: stress   n = 24\nmean T1 = 5.92   mean T2 = 4.67\nd = T2 - T1:  mean(d) = -1.250   sd(d) = 1.962",
+   "rows": 4
+  },
+  {
+   "id": "ex1q023",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.3 For each variable state H1 (anxiety should decrease; mindfulness and well-being should increase), compute z_obs and decide at 95%. What changes for mindfulness if the question is 'did it change?' (two-tailed)?",
+   "points": 0.75,
+   "solution": "anxiety: H1 μ_d < 0; z = −0.625/(2.470/√24) = −0.625/0.504 = −1.24; critical −1.645; 0.10 < p < 0.25 → cannot reject.\nmindfulness: H1 μ_d > 0; z = 1.083/(2.858/√24) = 1.083/0.583 = 1.86; critical 1.645; 0.025 < p < 0.05 → reject.\nwell-being: H1 μ_d > 0; z = 5.667/(10.997/√24) = 5.667/2.245 = 2.52; critical 1.645; 0.005 < p < 0.01 → reject.\nStress went down, mindfulness and well-being went up; anxiety went down slightly but not significantly.\nMindfulness two-tailed: critical ±1.96; 1.86 < 1.96 → cannot reject; p doubles to 0.05–0.10.",
+   "accept": [],
+   "table": [
+    [
+     "Variable (n = 24)",
+     "mean T1",
+     "mean T2",
+     "mean(d)",
+     "sd(d)"
+    ],
+    [
+     "anxiety (0–21)",
+     8.83,
+     8.21,
+     -0.625,
+     2.47
+    ],
+    [
+     "mindfulness (12–48)",
+     31.17,
+     32.25,
+     1.083,
+     2.858
+    ],
+    [
+     "well-being (0–100)",
+     53.83,
+     59.5,
+     5.667,
+     10.997
+    ]
+   ],
+   "tableCaption": "Precomputed output, d = T2 − T1",
+   "rows": 6
+  },
+  {
+   "id": "ex1q024",
+   "type": "text",
+   "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
+   "text": "1.4 Can we conclude that the course reduced students' stress? How would you improve the design?",
+   "points": 0.25,
+   "solution": "No. The test shows that stress decreased over the course, not that the course caused it. There is no control group: the change could come from other factors (time of the semester, workload, exams). Better design: compare with a control group of similar students who did not take the course (ideally assigned at random) and use a larger sample.",
+   "accept": [],
+   "rows": 3
+  },
+  {
+   "id": "ex1q025",
+   "type": "text",
+   "topic": "Ejercicio 2 · Muestras independientes",
+   "text": "2.1a Is there a difference in anxiety between women and men? Compute z_obs (two independent samples).",
+   "points": 0.25,
+   "solution": "√(2.58²/4 + 5.00²/18) = √(1.664 + 1.389) = √3.053 = 1.747 → z = (13.00 − 7.91)/1.747 = 2.91",
+   "accept": [
+    "2.91"
+   ],
+   "table": [
+    [
+     "Variable",
+     "Group",
+     "n",
+     "mean",
+     "sd"
+    ],
+    [
+     "anxiety",
+     "Women",
+     4,
+     13.0,
+     2.58
+    ],
+    [
+     "anxiety",
+     "Men",
+     18,
+     7.91,
+     5.0
+    ],
+    [
+     "mindfulness",
+     "Meditate",
+     7,
+     32.71,
+     7.5
+    ],
+    [
+     "mindfulness",
+     "Don't meditate",
+     17,
+     30.53,
+     5.69
+    ]
+   ],
+   "tableCaption": "Precomputed descriptives at T1 (real data from the stress sample)"
+  },
+  {
+   "id": "ex1q026",
+   "type": "text",
+   "topic": "Ejercicio 2 · Muestras independientes",
+   "text": "2.1b Hypotheses, critical value, p-value, decision and answer (95%).",
+   "points": 0.5,
+   "solution": "H0: μ_women = μ_men · H1: μ_women ≠ μ_men. Two independent samples, two-tailed.\nCritical ±1.96 → 2.91 > 1.96 → reject.\np: 2.91 between 2.576 (0.005) and 3.291 (0.0005) → two-tailed 0.001 < p < 0.01.\nAt 95% confidence anxiety differs between women and men: women report higher anxiety.",
+   "accept": [],
+   "table": [
+    [
+     "Variable",
+     "Group",
+     "n",
+     "mean",
+     "sd"
+    ],
+    [
+     "anxiety",
+     "Women",
+     4,
+     13.0,
+     2.58
+    ],
+    [
+     "anxiety",
+     "Men",
+     18,
+     7.91,
+     5.0
+    ],
+    [
+     "mindfulness",
+     "Meditate",
+     7,
+     32.71,
+     7.5
+    ],
+    [
+     "mindfulness",
+     "Don't meditate",
+     17,
+     30.53,
+     5.69
+    ]
+   ],
+   "tableCaption": "Precomputed descriptives at T1 (real data from the stress sample)",
+   "rows": 4
+  },
+  {
+   "id": "ex1q027",
+   "type": "text",
+   "topic": "Ejercicio 2 · Muestras independientes",
+   "text": "2.2a Do students who meditate have higher mindfulness? Compute z_obs.",
+   "points": 0.25,
+   "solution": "√(7.50²/7 + 5.69²/17) = √(8.036 + 1.904) = √9.94 = 3.153 → z = (32.71 − 30.53)/3.153 = 0.69",
+   "accept": [
+    "0.69"
+   ],
+   "table": [
+    [
+     "Variable",
+     "Group",
+     "n",
+     "mean",
+     "sd"
+    ],
+    [
+     "anxiety",
+     "Women",
+     4,
+     13.0,
+     2.58
+    ],
+    [
+     "anxiety",
+     "Men",
+     18,
+     7.91,
+     5.0
+    ],
+    [
+     "mindfulness",
+     "Meditate",
+     7,
+     32.71,
+     7.5
+    ],
+    [
+     "mindfulness",
+     "Don't meditate",
+     17,
+     30.53,
+     5.69
+    ]
+   ],
+   "tableCaption": "Precomputed descriptives at T1 (real data from the stress sample)"
+  },
+  {
+   "id": "ex1q028",
+   "type": "text",
+   "topic": "Ejercicio 2 · Muestras independientes",
+   "text": "2.2b Hypotheses, critical value, p-value, decision and answer (95%).",
+   "points": 0.5,
+   "solution": "H0: μ_med ≤ μ_no · H1: μ_med > μ_no. Two independent samples, one-tailed upper.\nCritical 1.645 → 0.69 < 1.645 → acceptance region.\np: 0.69 between 0.674 (0.25) and 1.282 (0.10) → 0.10 < p < 0.25.\nCannot reject H0: no evidence that students who meditate are more mindful.",
+   "accept": [],
+   "table": [
+    [
+     "Variable",
+     "Group",
+     "n",
+     "mean",
+     "sd"
+    ],
+    [
+     "anxiety",
+     "Women",
+     4,
+     13.0,
+     2.58
+    ],
+    [
+     "anxiety",
+     "Men",
+     18,
+     7.91,
+     5.0
+    ],
+    [
+     "mindfulness",
+     "Meditate",
+     7,
+     32.71,
+     7.5
+    ],
+    [
+     "mindfulness",
+     "Don't meditate",
+     17,
+     30.53,
+     5.69
+    ]
+   ],
+   "tableCaption": "Precomputed descriptives at T1 (real data from the stress sample)",
+   "rows": 4
+  },
+  {
+   "id": "ex1q029",
+   "type": "text",
+   "topic": "Ejercicio 2 · Muestras independientes",
+   "text": "2.3 For which question would the result change most with more data? Explain.",
+   "points": 0.5,
+   "solution": "2.1 is the most fragile: only 4 women; one or two more students could change the mean a lot. In 2.2 the groups are also small (7 meditators) and the sd is large (7.50), which keeps |z| low; with a larger sample the same 2.18-point difference could become significant. Bigger n or smaller variance → smaller denominator → larger |z|.",
+   "accept": [],
+   "rows": 3
+  },
+  {
+   "id": "ex1q030",
+   "type": "text",
+   "topic": "Ejercicio 3 · Regresión",
+   "text": "3.1 Which method is this and how are the coefficients obtained?",
+   "points": 0.25,
+   "solution": "Multiple linear regression (lm = linear model). Coefficients by Ordinary Least Squares: the line that minimises the sum of squared errors between predicted and real values.",
+   "accept": [],
+   "code": "lm(formula = wellbeing ~ stress + mindfulness + meditation + gender, data = stress_T1)\n\nResiduals:\n    Min      1Q  Median      3Q     Max\n-11.949  -9.742  -1.574   4.186  29.388\n\nCoefficients:\n              Estimate Std. Error t value Pr(>|t|)\n(Intercept)    10.7220    20.8800   0.514   0.6140\nstress         -1.1291     0.9570  -1.180   0.2530\nmindfulness     1.4759     0.5330   2.767   0.0122 *\nmeditationYes  -0.5007     5.3080  -0.094   0.9260\ngenderMale      4.7268     6.4630   0.731   0.4730\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 11.27 on 19 degrees of freedom\nMultiple R-squared:  0.5970,  Adjusted R-squared:  0.5122\nF-statistic: 7.036 on 4 and 19 DF,  p-value: 0.00119"
+  },
+  {
+   "id": "ex1q031",
+   "type": "text",
+   "topic": "Ejercicio 3 · Regresión",
+   "text": "3.2 Which is the dependent variable and which are the independent ones?",
+   "points": 0.25,
+   "solution": "Dependent: wellbeing (left of ~). Independent: stress, mindfulness, meditation, gender.",
+   "accept": [],
+   "code": "lm(formula = wellbeing ~ stress + mindfulness + meditation + gender, data = stress_T1)\n\nResiduals:\n    Min      1Q  Median      3Q     Max\n-11.949  -9.742  -1.574   4.186  29.388\n\nCoefficients:\n              Estimate Std. Error t value Pr(>|t|)\n(Intercept)    10.7220    20.8800   0.514   0.6140\nstress         -1.1291     0.9570  -1.180   0.2530\nmindfulness     1.4759     0.5330   2.767   0.0122 *\nmeditationYes  -0.5007     5.3080  -0.094   0.9260\ngenderMale      4.7268     6.4630   0.731   0.4730\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 11.27 on 19 degrees of freedom\nMultiple R-squared:  0.5970,  Adjusted R-squared:  0.5122\nF-statistic: 7.036 on 4 and 19 DF,  p-value: 0.00119"
+  },
+  {
+   "id": "ex1q032",
+   "type": "text",
+   "topic": "Ejercicio 3 · Regresión",
+   "text": "3.3 Which variables are significant? Interpret their effect.",
+   "points": 0.25,
+   "solution": "Only mindfulness (p = 0.0122 < 0.05, *): each extra point of mindfulness increases well-being by 1.48 points, keeping the other variables constant. Stress, meditation and gender are not significant (p > 0.05).",
+   "accept": [],
+   "code": "lm(formula = wellbeing ~ stress + mindfulness + meditation + gender, data = stress_T1)\n\nResiduals:\n    Min      1Q  Median      3Q     Max\n-11.949  -9.742  -1.574   4.186  29.388\n\nCoefficients:\n              Estimate Std. Error t value Pr(>|t|)\n(Intercept)    10.7220    20.8800   0.514   0.6140\nstress         -1.1291     0.9570  -1.180   0.2530\nmindfulness     1.4759     0.5330   2.767   0.0122 *\nmeditationYes  -0.5007     5.3080  -0.094   0.9260\ngenderMale      4.7268     6.4630   0.731   0.4730\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 11.27 on 19 degrees of freedom\nMultiple R-squared:  0.5970,  Adjusted R-squared:  0.5122\nF-statistic: 7.036 on 4 and 19 DF,  p-value: 0.00119"
+  },
+  {
+   "id": "ex1q033",
+   "type": "text",
+   "topic": "Ejercicio 3 · Regresión",
+   "text": "3.4 Write the formula of the model.",
+   "points": 0.25,
+   "solution": "wellbeing = 10.72 − 1.13·stress + 1.48·mindfulness − 0.50·meditationYes + 4.73·genderMale",
+   "accept": [],
+   "code": "lm(formula = wellbeing ~ stress + mindfulness + meditation + gender, data = stress_T1)\n\nResiduals:\n    Min      1Q  Median      3Q     Max\n-11.949  -9.742  -1.574   4.186  29.388\n\nCoefficients:\n              Estimate Std. Error t value Pr(>|t|)\n(Intercept)    10.7220    20.8800   0.514   0.6140\nstress         -1.1291     0.9570  -1.180   0.2530\nmindfulness     1.4759     0.5330   2.767   0.0122 *\nmeditationYes  -0.5007     5.3080  -0.094   0.9260\ngenderMale      4.7268     6.4630   0.731   0.4730\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 11.27 on 19 degrees of freedom\nMultiple R-squared:  0.5970,  Adjusted R-squared:  0.5122\nF-statistic: 7.036 on 4 and 19 DF,  p-value: 0.00119"
+  },
+  {
+   "id": "ex1q034",
+   "type": "text",
+   "topic": "Ejercicio 3 · Regresión",
+   "text": "3.5 Predict the well-being of a man who doesn't meditate, with stress = 6 and mindfulness = 31.",
+   "points": 0.25,
+   "solution": "10.72 − 1.13·6 + 1.48·31 − 0.50·0 + 4.73·1 = 10.72 − 6.78 + 45.88 + 4.73 = 54.6 (with all decimals 54.4)",
+   "accept": [
+    "54.6",
+    "54.4",
+    "54.5"
+   ],
+   "code": "lm(formula = wellbeing ~ stress + mindfulness + meditation + gender, data = stress_T1)\n\nResiduals:\n    Min      1Q  Median      3Q     Max\n-11.949  -9.742  -1.574   4.186  29.388\n\nCoefficients:\n              Estimate Std. Error t value Pr(>|t|)\n(Intercept)    10.7220    20.8800   0.514   0.6140\nstress         -1.1291     0.9570  -1.180   0.2530\nmindfulness     1.4759     0.5330   2.767   0.0122 *\nmeditationYes  -0.5007     5.3080  -0.094   0.9260\ngenderMale      4.7268     6.4630   0.731   0.4730\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 11.27 on 19 degrees of freedom\nMultiple R-squared:  0.5970,  Adjusted R-squared:  0.5122\nF-statistic: 7.036 on 4 and 19 DF,  p-value: 0.00119"
+  },
+  {
+   "id": "ex1q035",
+   "type": "text",
+   "topic": "Ejercicio 3 · Regresión",
+   "text": "3.6 How good is the model?",
+   "points": 0.25,
+   "solution": "R² = 0.597: the model explains 59.7% of the variance of well-being. Reasonably good for human behaviour; about 40% depends on other factors. Small sample (n = 24).",
+   "accept": [],
+   "code": "lm(formula = wellbeing ~ stress + mindfulness + meditation + gender, data = stress_T1)\n\nResiduals:\n    Min      1Q  Median      3Q     Max\n-11.949  -9.742  -1.574   4.186  29.388\n\nCoefficients:\n              Estimate Std. Error t value Pr(>|t|)\n(Intercept)    10.7220    20.8800   0.514   0.6140\nstress         -1.1291     0.9570  -1.180   0.2530\nmindfulness     1.4759     0.5330   2.767   0.0122 *\nmeditationYes  -0.5007     5.3080  -0.094   0.9260\ngenderMale      4.7268     6.4630   0.731   0.4730\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 11.27 on 19 degrees of freedom\nMultiple R-squared:  0.5970,  Adjusted R-squared:  0.5122\nF-statistic: 7.036 on 4 and 19 DF,  p-value: 0.00119"
+  },
+  {
+   "id": "ex1q036",
+   "type": "text",
+   "topic": "Ejercicio 3 · Regresión",
+   "text": "3.7 Why do meditation and gender appear as 'meditationYes' and 'genderMale'?",
+   "points": 0.25,
+   "solution": "They are categorical variables converted into dummy variables (0/1). The reference levels are No (meditation) and Female (gender), absorbed in the intercept. genderMale = difference men − women.",
+   "accept": [],
+   "code": "lm(formula = wellbeing ~ stress + mindfulness + meditation + gender, data = stress_T1)\n\nResiduals:\n    Min      1Q  Median      3Q     Max\n-11.949  -9.742  -1.574   4.186  29.388\n\nCoefficients:\n              Estimate Std. Error t value Pr(>|t|)\n(Intercept)    10.7220    20.8800   0.514   0.6140\nstress         -1.1291     0.9570  -1.180   0.2530\nmindfulness     1.4759     0.5330   2.767   0.0122 *\nmeditationYes  -0.5007     5.3080  -0.094   0.9260\ngenderMale      4.7268     6.4630   0.731   0.4730\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 11.27 on 19 degrees of freedom\nMultiple R-squared:  0.5970,  Adjusted R-squared:  0.5122\nF-statistic: 7.036 on 4 and 19 DF,  p-value: 0.00119"
+  },
+  {
+   "id": "ex1q037",
+   "type": "text",
+   "topic": "Ejercicio 3 · Regresión",
+   "text": "3.8 Alone, lm(wellbeing ~ stress) gives stress = −3.05 with p = 0.0008. Why is stress not significant in this model?",
+   "points": 0.25,
+   "solution": "Stress and mindfulness are strongly correlated (r = −0.68). Once mindfulness is in the model, stress adds little new information (multicollinearity), and with n = 24 its effect is not significant.",
+   "accept": [],
+   "code": "lm(formula = wellbeing ~ stress + mindfulness + meditation + gender, data = stress_T1)\n\nResiduals:\n    Min      1Q  Median      3Q     Max\n-11.949  -9.742  -1.574   4.186  29.388\n\nCoefficients:\n              Estimate Std. Error t value Pr(>|t|)\n(Intercept)    10.7220    20.8800   0.514   0.6140\nstress         -1.1291     0.9570  -1.180   0.2530\nmindfulness     1.4759     0.5330   2.767   0.0122 *\nmeditationYes  -0.5007     5.3080  -0.094   0.9260\ngenderMale      4.7268     6.4630   0.731   0.4730\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 11.27 on 19 degrees of freedom\nMultiple R-squared:  0.5970,  Adjusted R-squared:  0.5122\nF-statistic: 7.036 on 4 and 19 DF,  p-value: 0.00119"
+  },
+  {
+   "id": "ex1q038",
+   "type": "text",
+   "topic": "Ejercicio 4 · Clasificación",
+   "text": "4.1 Which attribute does the tree use and what is the most important rule?",
+   "points": 0.25,
+   "solution": "Only mindfulness. Most important rule (large leaf, high purity): IF mindfulness > 33.5 THEN Low stress (36% of students, 8/8 = 100% correct). Also: IF mindfulness ≤ 26 THEN High (14%, 100%). Low mindfulness goes with high stress.",
+   "accept": [],
+   "code": "Students labelled High stress (score >= 7) or Low. 22 students: 7 High, 15 Low.\n\n1) root                              22  Low   (7 High, 15 Low)   100%\n  2) mindfulness <= 26                3  High  (3 High,  0 Low)    14%  *\n  3) mindfulness >  26               19  Low   (4 High, 15 Low)    86%\n    6) mindfulness <= 33.5           11  Low   (4 High,  7 Low)    50%  *\n    7) mindfulness >  33.5            8  Low   (0 High,  8 Low)    36%  *\n\nK-NN accuracy (normalised data):  K=1 59.1% | K=3 54.5% | K=5 63.6% | K=7 63.6% | K=9 68.2%"
+  },
+  {
+   "id": "ex1q039",
+   "type": "text",
+   "topic": "Ejercicio 4 · Clasificación",
+   "text": "4.2 Build the confusion matrix of the tree (rows = prediction, columns = reference).",
+   "points": 0.25,
+   "solution": "Pred High: 3 actual High, 0 actual Low.\nPred Low: 4 actual High, 15 actual Low.",
+   "accept": [],
+   "code": "Students labelled High stress (score >= 7) or Low. 22 students: 7 High, 15 Low.\n\n1) root                              22  Low   (7 High, 15 Low)   100%\n  2) mindfulness <= 26                3  High  (3 High,  0 Low)    14%  *\n  3) mindfulness >  26               19  Low   (4 High, 15 Low)    86%\n    6) mindfulness <= 33.5           11  Low   (4 High,  7 Low)    50%  *\n    7) mindfulness >  33.5            8  Low   (0 High,  8 Low)    36%  *\n\nK-NN accuracy (normalised data):  K=1 59.1% | K=3 54.5% | K=5 63.6% | K=7 63.6% | K=9 68.2%",
+   "rows": 3
+  },
+  {
+   "id": "ex1q040",
+   "type": "text",
+   "topic": "Ejercicio 4 · Clasificación",
+   "text": "4.3a Overall accuracy of the tree (%)?",
+   "points": 0.25,
+   "solution": "(3 + 15)/22 = 81.8%",
+   "accept": [
+    "81.8",
+    "82"
+   ],
+   "code": "Students labelled High stress (score >= 7) or Low. 22 students: 7 High, 15 Low.\n\n1) root                              22  Low   (7 High, 15 Low)   100%\n  2) mindfulness <= 26                3  High  (3 High,  0 Low)    14%  *\n  3) mindfulness >  26               19  Low   (4 High, 15 Low)    86%\n    6) mindfulness <= 33.5           11  Low   (4 High,  7 Low)    50%  *\n    7) mindfulness >  33.5            8  Low   (0 High,  8 Low)    36%  *\n\nK-NN accuracy (normalised data):  K=1 59.1% | K=3 54.5% | K=5 63.6% | K=7 63.6% | K=9 68.2%"
+  },
+  {
+   "id": "ex1q041",
+   "type": "text",
+   "topic": "Ejercicio 4 · Clasificación",
+   "text": "4.3b Accuracy of class High (%)? Which class is more difficult?",
+   "points": 0.25,
+   "solution": "Class High = 3/7 = 42.9% (divide by the actual total, the column). Class Low = 15/15 = 100%. High is the difficult class: 4 of 7 highly stressed students are missed.",
+   "accept": [
+    "42.9",
+    "43"
+   ],
+   "code": "Students labelled High stress (score >= 7) or Low. 22 students: 7 High, 15 Low.\n\n1) root                              22  Low   (7 High, 15 Low)   100%\n  2) mindfulness <= 26                3  High  (3 High,  0 Low)    14%  *\n  3) mindfulness >  26               19  Low   (4 High, 15 Low)    86%\n    6) mindfulness <= 33.5           11  Low   (4 High,  7 Low)    50%  *\n    7) mindfulness >  33.5            8  Low   (0 High,  8 Low)    36%  *\n\nK-NN accuracy (normalised data):  K=1 59.1% | K=3 54.5% | K=5 63.6% | K=7 63.6% | K=9 68.2%"
+  },
+  {
+   "id": "ex1q042",
+   "type": "text",
+   "topic": "Ejercicio 4 · Clasificación",
+   "text": "4.4 What is K in K-NN and how does it affect the results?",
+   "points": 0.25,
+   "solution": "K = number of nearest neighbours that vote; the new example gets the majority class among them. Small K is sensitive to noise; large K lets the majority class dominate. Accuracy changes with K, so it must be tuned; use odd K with two classes to avoid ties.",
+   "accept": [],
+   "code": "Students labelled High stress (score >= 7) or Low. 22 students: 7 High, 15 Low.\n\n1) root                              22  Low   (7 High, 15 Low)   100%\n  2) mindfulness <= 26                3  High  (3 High,  0 Low)    14%  *\n  3) mindfulness >  26               19  Low   (4 High, 15 Low)    86%\n    6) mindfulness <= 33.5           11  Low   (4 High,  7 Low)    50%  *\n    7) mindfulness >  33.5            8  Low   (0 High,  8 Low)    36%  *\n\nK-NN accuracy (normalised data):  K=1 59.1% | K=3 54.5% | K=5 63.6% | K=7 63.6% | K=9 68.2%"
+  },
+  {
+   "id": "ex1q043",
+   "type": "text",
+   "topic": "Ejercicio 4 · Clasificación",
+   "text": "4.5 With K = 9 the K-NN predicts 'Low' for all students. Is K = 9 a good model?",
+   "points": 0.25,
+   "solution": "No. 68.2% = 15/22, exactly the share of Low students: predicting everyone as Low gives the same accuracy, but class High accuracy is 0%. With unbalanced classes look at the accuracy of each class, not only the overall accuracy. The tree (81.8%) is better.",
+   "accept": [],
+   "code": "Students labelled High stress (score >= 7) or Low. 22 students: 7 High, 15 Low.\n\n1) root                              22  Low   (7 High, 15 Low)   100%\n  2) mindfulness <= 26                3  High  (3 High,  0 Low)    14%  *\n  3) mindfulness >  26               19  Low   (4 High, 15 Low)    86%\n    6) mindfulness <= 33.5           11  Low   (4 High,  7 Low)    50%  *\n    7) mindfulness >  33.5            8  Low   (0 High,  8 Low)    36%  *\n\nK-NN accuracy (normalised data):  K=1 59.1% | K=3 54.5% | K=5 63.6% | K=7 63.6% | K=9 68.2%"
+  },
+  {
+   "id": "ex1q044",
+   "type": "text",
+   "topic": "Ejercicio 5 · Clustering y definiciones",
+   "text": "5.1 Is this supervised or unsupervised? Describe the steps of k-means.",
+   "points": 0.1,
+   "solution": "Unsupervised (no label to predict). Steps: choose K and initial centroids → assign each student to the nearest centroid (Euclidean distance) → recompute each centroid as the mean of its points → repeat until no student changes cluster. It finds a local minimum, so it is run several times.",
+   "accept": [],
+   "table": [
+    [
+     "Cluster",
+     "n",
+     "stress",
+     "anxiety",
+     "well-being",
+     "mindfulness",
+     "meditate"
+    ],
+    [
+     1,
+     9,
+     3.1,
+     3.7,
+     68.0,
+     36.3,
+     "3 of 9"
+    ],
+    [
+     2,
+     13,
+     6.9,
+     12.4,
+     48.9,
+     29.1,
+     "4 of 13"
+    ]
+   ],
+   "tableCaption": "K-means, K = 2, four T1 scores normalised, 22 students. Centroids in original units."
+  },
+  {
+   "id": "ex1q045",
+   "type": "text",
+   "topic": "Ejercicio 5 · Clustering y definiciones",
+   "text": "5.2 Describe the two profiles.",
+   "points": 0.1,
+   "solution": "Cluster 1 'calm and well': low stress and anxiety, high well-being and mindfulness. Cluster 2 'stressed': higher stress and anxiety, lower well-being and mindfulness.",
+   "accept": [],
+   "table": [
+    [
+     "Cluster",
+     "n",
+     "stress",
+     "anxiety",
+     "well-being",
+     "mindfulness",
+     "meditate"
+    ],
+    [
+     1,
+     9,
+     3.1,
+     3.7,
+     68.0,
+     36.3,
+     "3 of 9"
+    ],
+    [
+     2,
+     13,
+     6.9,
+     12.4,
+     48.9,
+     29.1,
+     "4 of 13"
+    ]
+   ],
+   "tableCaption": "K-means, K = 2, four T1 scores normalised, 22 students. Centroids in original units."
+  },
+  {
+   "id": "ex1q046",
+   "type": "text",
+   "topic": "Ejercicio 5 · Clustering y definiciones",
+   "text": "5.3 Why were the variables normalised first?",
+   "points": 0.1,
+   "solution": "Distances depend on the scale: well-being goes 0–100 and stress 0–16, so without normalising well-being would dominate the distance.",
+   "accept": [],
+   "table": [
+    [
+     "Cluster",
+     "n",
+     "stress",
+     "anxiety",
+     "well-being",
+     "mindfulness",
+     "meditate"
+    ],
+    [
+     1,
+     9,
+     3.1,
+     3.7,
+     68.0,
+     36.3,
+     "3 of 9"
+    ],
+    [
+     2,
+     13,
+     6.9,
+     12.4,
+     48.9,
+     29.1,
+     "4 of 13"
+    ]
+   ],
+   "tableCaption": "K-means, K = 2, four T1 scores normalised, 22 students. Centroids in original units."
+  },
+  {
+   "id": "ex1q047",
+   "type": "text",
+   "topic": "Ejercicio 5 · Clustering y definiciones",
+   "text": "5.4 Do the clusters correspond to meditation practice?",
+   "points": 0.1,
+   "solution": "No: 33% of cluster 1 and 31% of cluster 2 meditate. Same conclusion as exercise 2.2.",
+   "accept": [],
+   "table": [
+    [
+     "Cluster",
+     "n",
+     "stress",
+     "anxiety",
+     "well-being",
+     "mindfulness",
+     "meditate"
+    ],
+    [
+     1,
+     9,
+     3.1,
+     3.7,
+     68.0,
+     36.3,
+     "3 of 9"
+    ],
+    [
+     2,
+     13,
+     6.9,
+     12.4,
+     48.9,
+     29.1,
+     "4 of 13"
+    ]
+   ],
+   "tableCaption": "K-means, K = 2, four T1 scores normalised, 22 students. Centroids in original units."
+  },
+  {
+   "id": "ex1q048",
+   "type": "text",
+   "topic": "Ejercicio 5 · Clustering y definiciones",
+   "text": "5.5 Define briefly: LTV, ARPPU, retention (day 7) and DAU/MAU.",
+   "points": 0.1,
+   "solution": "LTV: total revenue a user generates during their whole life in the game. ARPPU: revenue / number of paying users. Retention d7: % of users who installed on day 0 and are still active on day 7 (churn = 1 − retention). DAU/MAU: share of monthly active users who play on a given day (stickiness; 0.1 = weak engagement).",
+   "accept": [],
+   "rows": 4
+  }
+ ]
+}
