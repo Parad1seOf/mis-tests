@@ -33,7 +33,8 @@
      "text": "ANOVA",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Los mismos estudiantes, dos veces → muestras pareadas. Se trabaja con las diferencias d = final − inicio."
   },
   {
    "id": "t4q002",
@@ -63,7 +64,8 @@
      "text": "Reject H0 at both 95% and 90%",
      "correct": false
     }
-   ]
+   ],
+   "explain": "0,08 ≥ 0,05 → no se puede rechazar H0. Con α = 0,10 sí, así que a 90 % cambiaría la decisión. Nunca se «acepta» H1."
   },
   {
    "id": "t4q003",
@@ -93,7 +95,8 @@
      "text": "1 − confidence level",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Siempre se calcula suponiendo H0 cierta. No es la probabilidad de que H0 sea cierta, ni α."
   },
   {
    "id": "t4q004",
@@ -123,7 +126,8 @@
      "text": "Nothing changes",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El valor observado no cambia porque los datos son los mismos. El p-valor suma las dos colas (se dobla) y el crítico se aleja de 0 (1,645 → 1,96)."
   },
   {
    "id": "t4q005",
@@ -153,7 +157,8 @@
      "text": "A higher confidence level",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Con n mayor, s/√n es más pequeño y |t| crece. Más varianza o más confianza van en contra."
   },
   {
    "id": "t4q006",
@@ -183,7 +188,8 @@
      "text": "A decision tree",
      "correct": false
     }
-   ]
+   ],
+   "explain": "No hay etiquetas que predecir: agrupa por parecido. No lo confundas con K-NN, que sí es supervisado."
   },
   {
    "id": "t4q007",
@@ -213,7 +219,8 @@
      "text": "Compute the entropy",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El ciclo es asignar → recalcular centroides → volver a asignar, hasta que nadie cambie de grupo."
   },
   {
    "id": "t4q008",
@@ -243,7 +250,8 @@
      "text": "Because decision trees require it",
      "correct": false
     }
-   ]
+   ],
+   "explain": "K-NN mide distancias: un atributo de 0 a 100 taparía a uno de 0 a 5. Normalizar los pone a la misma escala."
   },
   {
    "id": "t4q009",
@@ -273,7 +281,8 @@
      "text": "Has R² = 1",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Un 100 % en training suele significar que ha memorizado también el ruido. Lo que cuenta es el acierto en test."
   },
   {
    "id": "t4q010",
@@ -303,7 +312,8 @@
      "text": "2",
      "correct": false
     }
-   ]
+   ],
+   "explain": "−0,5 · log₂0,5 · 2 = 1, el máximo con dos clases. Un nodo puro tendría 0."
   },
   {
    "id": "t4q011",
@@ -331,9 +341,11 @@
     {
      "id": "t4q011o4",
      "text": "Women score 2.1 more than men",
-     "correct": false
+     "correct": false,
+     "why": "El signo es positivo para el grupo que vale 1 (genderM), los hombres."
     }
-   ]
+   ],
+   "explain": "genderM vale 1 para hombres y 0 para mujeres (referencia): 2,1 es la diferencia hombre − mujer, en puntos y no en %."
   },
   {
    "id": "t4q012",
@@ -363,7 +375,8 @@
      "text": "Churn is 90%",
      "correct": false
     }
-   ]
+   ],
+   "explain": "De cada 100 usuarios activos en el mes, unos 10 juegan un día cualquiera: engancha poco. No es lo mismo que retención."
   },
   {
    "id": "t4q013",
@@ -393,7 +406,8 @@
      "text": "Installs",
      "correct": false
     }
-   ]
+   ],
+   "explain": "La segunda P de ARPPU es «Paying»: se divide solo entre quienes pagan. Entre todos los usuarios sería ARPU."
   },
   {
    "id": "t4q014",
@@ -423,7 +437,8 @@
      "text": "DAU / MAU",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Quien no se queda, se va: churn = 1 − retención."
   },
   {
    "id": "t4q015",
@@ -453,7 +468,8 @@
      "text": "Variance",
      "correct": false
     }
-   ]
+   ],
+   "explain": "IQR = Q3 − Q1 solo mira el 50 % central, así que los extremos no le afectan. Las otras tres usan todos los valores."
   },
   {
    "id": "t4q016",
@@ -466,7 +482,8 @@
     {
      "id": "t4q016o1",
      "text": "−0.93",
-     "correct": false
+     "correct": false,
+     "why": "Te falta √n: has dividido entre 2,43, no entre 2,43/√8."
     },
     {
      "id": "t4q016o2",
@@ -476,14 +493,17 @@
     {
      "id": "t4q016o3",
      "text": "−7.39",
-     "correct": false
+     "correct": false,
+     "why": "Has dividido entre s/n. Es s/√n."
     },
     {
      "id": "t4q016o4",
      "text": "−2.25",
-     "correct": false
+     "correct": false,
+     "why": "Esa es la media de las diferencias, sin dividir por el error estándar."
     }
-   ]
+   ],
+   "explain": "t = d̄ / (s_d/√n) = −2,25 / (2,43/√8) = −2,25 / 0,86 = −2,61 (redondeando)."
   },
   {
    "id": "t4q017",
@@ -496,7 +516,8 @@
     {
      "id": "t4q017o1",
      "text": "−1.645",
-     "correct": false
+     "correct": false,
+     "why": "Ese es el de la normal. Con df = 7 se usa la tabla t."
     },
     {
      "id": "t4q017o2",
@@ -506,14 +527,17 @@
     {
      "id": "t4q017o3",
      "text": "−2.365",
-     "correct": false
+     "correct": false,
+     "why": "Ese es el de dos colas (0,025). Aquí es una cola."
     },
     {
      "id": "t4q017o4",
      "text": "−2.998",
-     "correct": false
+     "correct": false,
+     "why": "Esa es la columna de 0,01, no la de 0,05."
     }
-   ]
+   ],
+   "explain": "Una cola inferior → todo α = 0,05 en la izquierda: fila df = 7, columna 0,05 → 1,895 con signo negativo. −1,645 es el de la normal y ±2,365 el de dos colas."
   },
   {
    "id": "t4q018",
@@ -543,7 +567,8 @@
      "text": "p < 0.001",
      "correct": false
     }
-   ]
+   ],
+   "explain": "En la fila df = 7, |t| = 2,61 queda entre 2,365 (p = 0,025) y 2,998 (p = 0,01). Una cola → no se dobla."
   },
   {
    "id": "t4q019",
@@ -556,7 +581,8 @@
     {
      "id": "t4q019o1",
      "text": "±1.645",
-     "correct": false
+     "correct": false,
+     "why": "Ese es el de una cola (o dos colas al 90 %)."
     },
     {
      "id": "t4q019o2",
@@ -571,9 +597,11 @@
     {
      "id": "t4q019o4",
      "text": "±2.576",
-     "correct": false
+     "correct": false,
+     "why": "Ese es el de dos colas al 99 %."
     }
-   ]
+   ],
+   "explain": "Dos colas al 95 % → 2,5 % en cada lado → ±1,96. El 1,645 es para una sola cola."
   },
   {
    "id": "t4q020",
@@ -603,7 +631,8 @@
      "text": "4.50",
      "correct": false
     }
-   ]
+   ],
+   "explain": "√(0,62²/12 + 0,70²/28) = √(0,032 + 0,0175) = 0,223 → (3,90 − 3,45) / 0,223 = 2,02."
   },
   {
    "id": "t4q021",
@@ -633,7 +662,8 @@
      "text": "x̄_d > 0",
      "correct": false
     }
-   ]
+   ],
+   "explain": "«Increase» con d = T2 − T1 → diferencias positivas → μ_d > 0. Las hipótesis hablan de la población (μ), nunca de la muestra (x̄)."
   },
   {
    "id": "t4q022",
@@ -663,7 +693,8 @@
      "text": "Neither",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El control es el grupo que no recibe lo que quieres estudiar. Aquí se estudia el juego, así que el control ve la TV."
   },
   {
    "id": "t4q023",
@@ -693,7 +724,8 @@
      "text": "The test is invalid",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Sin grupo de control el cambio podría venir de otra cosa (menos exámenes, por ejemplo). Puedes afirmar que bajó, no por qué."
   },
   {
    "id": "t4q024",
@@ -723,7 +755,8 @@
      "text": "Need a paired test",
      "correct": false
     }
-   ]
+   ],
+   "explain": "0,69 < 1,645 → no está en la zona de rechazo. La diferencia de 2,18 puntos es pequeña comparada con la variabilidad y con solo 7 meditadores."
   },
   {
    "id": "t4q025",
@@ -746,14 +779,16 @@
     {
      "id": "t4q025o3",
      "text": "5.09",
-     "correct": false
+     "correct": false,
+     "why": "Esa es la diferencia de medias. Falta dividirla entre 1,747."
     },
     {
      "id": "t4q025o4",
      "text": "0.97",
      "correct": false
     }
-   ]
+   ],
+   "explain": "√(2,58²/4 + 5,00²/18) = √(1,664 + 1,389) = 1,747 → (13,00 − 7,91) / 1,747 = 2,91. El 5,09 es solo la diferencia de medias, sin dividir."
   },
   {
    "id": "t4q026",
@@ -783,7 +818,8 @@
      "text": "Cannot reject; variance too small",
      "correct": false
     }
-   ]
+   ],
+   "explain": "2,91 > 1,96 → se rechaza H0. Pero con 4 mujeres, una sola persona puede mover mucho la media."
   },
   {
    "id": "t4q027",
@@ -846,7 +882,8 @@
      0.473
     ]
    ],
-   "tableCaption": "lm(wellbeing ~ stress + mindfulness + meditation + gender) · R² = 0.597"
+   "tableCaption": "lm(wellbeing ~ stress + mindfulness + meditation + gender) · R² = 0.597",
+   "explain": "Busca Pr(>|t|) < 0,05: solo mindfulness (0,012). genderMale tiene el coeficiente más grande, pero p = 0,473: tamaño no es significación."
   },
   {
    "id": "t4q028",
@@ -876,7 +913,8 @@
      "text": "Mindfulness explains 59.7% alone",
      "correct": false
     }
-   ]
+   ],
+   "explain": "R² es la parte de la varianza de Y que explica el modelo entero, no un porcentaje de aciertos ni el mérito de una sola variable."
   },
   {
    "id": "t4q029",
@@ -906,7 +944,8 @@
      "text": "The intercept is not significant",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Las dos variables cuentan casi lo mismo. Con mindfulness en el modelo, al estrés le queda poco que añadir, y con pocos datos no se distingue."
   },
   {
    "id": "t4q030",
@@ -919,7 +958,8 @@
     {
      "id": "t4q030o1",
      "text": "49.7",
-     "correct": false
+     "correct": false,
+     "why": "Te falta sumar 4,73 por ser hombre (genderMale = 1)."
     },
     {
      "id": "t4q030o2",
@@ -936,7 +976,8 @@
      "text": "45.8",
      "correct": false
     }
-   ]
+   ],
+   "explain": "10,72 − 1,13 · 6 + 1,48 · 31 − 0,50 · 0 + 4,73 · 1 ≈ 54,4 con todos los decimales (54,55 con estos redondeados). Hombre → genderMale = 1; no medita → 0."
   },
   {
    "id": "t4q031",
@@ -949,7 +990,8 @@
     {
      "id": "t4q031o1",
      "text": "68.2%",
-     "correct": false
+     "correct": false,
+     "why": "68,2 % (15/22) es lo que acertaría diciendo siempre Low."
     },
     {
      "id": "t4q031o2",
@@ -959,12 +1001,14 @@
     {
      "id": "t4q031o3",
      "text": "42.9%",
-     "correct": false
+     "correct": false,
+     "why": "Ese es el acierto de la clase High, no el global."
     },
     {
      "id": "t4q031o4",
      "text": "100%",
-     "correct": false
+     "correct": false,
+     "why": "Hay 4 High mal clasificados, así que no puede ser 100 %."
     }
    ],
    "table": [
@@ -984,7 +1028,8 @@
      15
     ]
    ],
-   "tableCaption": "Rows: Prediction · Columns: Reference"
+   "tableCaption": "Rows: Prediction · Columns: Reference",
+   "explain": "Diagonal / total = (3 + 15) / (3 + 0 + 4 + 15) = 18 / 22 = 81,8 %."
   },
   {
    "id": "t4q032",
@@ -997,12 +1042,14 @@
     {
      "id": "t4q032o1",
      "text": "100%",
-     "correct": false
+     "correct": false,
+     "why": "Has dividido por la fila (predichos High). Divide por la columna: los High reales."
     },
     {
      "id": "t4q032o2",
      "text": "81.8%",
-     "correct": false
+     "correct": false,
+     "why": "Esa es la accuracy global."
     },
     {
      "id": "t4q032o3",
@@ -1012,7 +1059,8 @@
     {
      "id": "t4q032o4",
      "text": "57.1%",
-     "correct": false
+     "correct": false,
+     "why": "57,1 % son los High que fallas (4 / 7)."
     }
    ],
    "table": [
@@ -1032,7 +1080,8 @@
      15
     ]
    ],
-   "tableCaption": "Rows: Prediction · Columns: Reference"
+   "tableCaption": "Rows: Prediction · Columns: Reference",
+   "explain": "Divide entre los High reales (la columna): 3 / (3 + 4) = 42,9 %. El 100 % sale de dividir por la fila, es decir, entre los predichos High."
   },
   {
    "id": "t4q033",
@@ -1062,7 +1111,8 @@
      "text": "Normalisation failed",
      "correct": false
     }
-   ]
+   ],
+   "explain": "15 / 22 = 68,2 % es justo la proporción de Low: el modelo no distingue nada y acierta el 0 % de los High."
   },
   {
    "id": "t4q034",
@@ -1092,7 +1142,8 @@
      "text": "To remove outliers",
      "correct": false
     }
-   ]
+   ],
+   "explain": "K-means usa distancias: una escala 0–100 pesa mucho más que una 0–16. Normalizar hace que las cuatro cuenten igual."
   },
   {
    "id": "t4q035",
@@ -1122,7 +1173,8 @@
      "text": "K-means clustering",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Para medir un cambio necesitas las dos medidas, T1 y T2, de cada estudiante. Lo demás se puede hacer con una sola foto."
   },
   {
    "id": "t4q036",
@@ -1135,7 +1187,8 @@
     {
      "id": "t4q036o1",
      "text": "Normal",
-     "correct": false
+     "correct": false,
+     "why": "El límite superior es 8 + 1,5 · 4,25 = 14,4, y 16 lo supera."
     },
     {
      "id": "t4q036o2",
@@ -1152,7 +1205,8 @@
      "text": "Below the lower fence",
      "correct": false
     }
-   ]
+   ],
+   "explain": "IQR = 8 − 3,75 = 4,25 → límite superior = 8 + 1,5 · 4,25 = 14,4. Como 16 > 14,4, es un outlier."
   }
  ]
 }

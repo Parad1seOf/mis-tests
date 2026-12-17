@@ -1,0 +1,44 @@
+[
+  {
+    "file": "analisis_de_dades.html",
+    "subject": "Anàlisi de Dades",
+    "title": "Ejercicios del examen escrito",
+    "desc": "Problemas con números nuevos cada vez, pistas según el error y solución paso a paso. Incluye los exámenes de 2018 a 2025 como ejemplos y un examen completo con nota.",
+    "topics": [
+      {
+        "label": "Contrastes",
+        "hash": "testing"
+      },
+      {
+        "label": "Clasificación",
+        "hash": "classification"
+      },
+      {
+        "label": "Regresión",
+        "hash": "regression"
+      },
+      {
+        "label": "Métricas",
+        "hash": "metrics"
+      },
+      {
+        "label": "K-means",
+        "hash": "clustering"
+      },
+      {
+        "label": "Descriptiva y normal",
+        "hash": "descriptive"
+      },
+      {
+        "label": "Conceptos",
+        "hash": "concepts"
+      },
+      {
+        "label": "Examen completo",
+        "hash": "mock"
+      }
+    ],
+    "color": "violeta",
+    "short": "Problemas con números nuevos cada vez, corregidos paso a paso."
+  }
+]

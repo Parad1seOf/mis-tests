@@ -33,7 +33,8 @@
      "text": "It is a specific step within the KDD process where intelligent algorithms are applied to transformed data to extract patterns.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "KDD es todo el proceso (selección, limpieza, transformación, minería, interpretación). Data Mining es solo el paso en que se aplican los algoritmos."
   },
   {
    "id": "q002",
@@ -63,7 +64,8 @@
      "text": "Classification and Regression",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Las dos usan ejemplos con la respuesta conocida: una clase (clasificación) o un número (regresión). Clustering y reglas de asociación no tienen etiqueta."
   },
   {
    "id": "q003",
@@ -93,7 +95,8 @@
      "text": "Classification is unsupervised, whereas Regression is supervised.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Mira lo que se predice: una categoría (¿abandona?) → clasificación; un número (¿cuánto gasta?) → regresión. Las dos son supervisadas."
   },
   {
    "id": "q004",
@@ -123,7 +126,8 @@
      "text": "To normalize the target variable.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Un modelo puede memorizar lo que ya ha visto. Solo los datos que no ha visto dicen si generaliza."
   },
   {
    "id": "q005",
@@ -153,7 +157,8 @@
      "text": "When a model learns the noise and specific details of the training data so closely that it performs poorly on new, unseen test data.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Señal típica: acierta mucho en training y bastante menos en test. Si falla en los dos, es underfitting."
   },
   {
    "id": "q006",
@@ -183,7 +188,8 @@
      "text": "By minimizing the Residual Sum of Squares (RSS / ESS), i.e., the sum of squared vertical distances between observed y_i and predicted ŷ_i.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "OLS elige la recta con la menor suma de residuos al cuadrado. Se elevan al cuadrado para que los positivos y negativos no se anulen."
   },
   {
    "id": "q007",
@@ -213,7 +219,8 @@
      "text": "For each additional unit increase in AdSpend, expected Revenue increases by 4.5 units on average.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "La pendiente es el cambio medio de Y por cada unidad más de X. El 120 es el intercepto: los ingresos esperados con AdSpend = 0."
   },
   {
    "id": "q008",
@@ -231,19 +238,23 @@
     {
      "id": "q008o3",
      "text": "375",
-     "correct": false
+     "correct": false,
+     "why": "375 es la parte explicada (TSS − ESS). Falta dividirla entre TSS."
     },
     {
      "id": "q008o4",
      "text": "0.80 (80%)",
-     "correct": false
+     "correct": false,
+     "why": "Has dividido 500 entre 625. Es 1 − ESS / TSS."
     },
     {
      "id": "q008o2",
      "text": "0.25 (25%)",
-     "correct": false
+     "correct": false,
+     "why": "125 / 500 es la parte que NO se explica. R² = 1 − 0,25."
     }
-   ]
+   ],
+   "explain": "R² = 1 − ESS / TSS = 1 − 125 / 500 = 0,75. Aquí ESS es la suma de errores (residuos)."
   },
   {
    "id": "q009",
@@ -273,7 +284,8 @@
      "text": "Standard R² never decreases when adding new variables (even useless ones), whereas Adjusted R² penalizes the addition of predictors that do not improve the model sufficiently.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Añadir cualquier variable, aunque sea inútil, nunca baja el R². El ajustado resta una penalización por cada predictor, y por eso sirve para comparar modelos."
   },
   {
    "id": "q010",
@@ -301,9 +313,11 @@
     {
      "id": "q010o2",
      "text": "4 dummy variables.",
-     "correct": false
+     "correct": false,
+     "why": "Con las 4 habría información repetida: si tres valen 0, ya sabes que es la cuarta."
     }
-   ]
+   ],
+   "explain": "Con k niveles hacen falta k − 1 dummies: 4 − 1 = 3. El nivel que falta es la referencia (todas las dummies a 0); poner las 4 sería información repetida."
   },
   {
    "id": "q011",
@@ -316,7 +330,8 @@
     {
      "id": "q011o3",
      "text": "8.0",
-     "correct": false
+     "correct": false,
+     "why": "Te falta restar 0,8 por ser Horror."
     },
     {
      "id": "q011o1",
@@ -326,14 +341,17 @@
     {
      "id": "q011o4",
      "text": "9.2",
-     "correct": false
+     "correct": false,
+     "why": "Has sumado el multijugador y no has restado el 0,8 de Horror."
     },
     {
      "id": "q011o2",
      "text": "8.4",
-     "correct": false
+     "correct": false,
+     "why": "Has sumado también el 1,2 de multijugador, pero es single-player (0)."
     }
-   ]
+   ],
+   "explain": "6,0 + 0,5 · 4 + 1,2 · 0 − 0,8 · 1 = 6 + 2 − 0,8 = 7,2. Single-player → IsMultiplayer = 0; Horror → GenreHorror = 1."
   },
   {
    "id": "q012",
@@ -363,7 +381,8 @@
      "text": "H0: All predictors in the model are simultaneously equal to 1.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Cada fila contrasta si ese coeficiente es 0, es decir, si la variable no aporta nada. p < 0,05 → tiene efecto significativo."
   },
   {
    "id": "q013",
@@ -393,7 +412,8 @@
      "text": "When there are more observations than predictors.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Si dos predictores dicen casi lo mismo, el modelo no sabe a cuál atribuir el efecto: los coeficientes bailan y sus errores estándar crecen. Que Y esté correlacionada con X es justo lo que se busca."
   },
   {
    "id": "q014",
@@ -423,7 +443,8 @@
      "text": "Linearity, Independence, Homoscedasticity (constant variance), and Normality.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Regla LINE: Linearity, Independence, Normality, Equal variance (homocedasticidad). Los otros grupos son términos de clustering o de árboles."
   },
   {
    "id": "q015",
@@ -453,7 +474,8 @@
      "text": "It only works when K = 1.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "No aprende nada al entrenar: guarda los datos y hace el trabajo al predecir. Por eso entrena rápido y predice lento."
   },
   {
    "id": "q016",
@@ -466,7 +488,8 @@
     {
      "id": "q016o3",
      "text": "25",
-     "correct": false
+     "correct": false,
+     "why": "Falta la raíz cuadrada: √25 = 5."
     },
     {
      "id": "q016o4",
@@ -481,9 +504,11 @@
     {
      "id": "q016o2",
      "text": "7",
-     "correct": false
+     "correct": false,
+     "why": "Esa es la distancia Manhattan (4 + 3)."
     }
-   ]
+   ],
+   "explain": "√((6 − 2)² + (2 − 5)²) = √(16 + 9) = √25 = 5."
   },
   {
    "id": "q017",
@@ -506,14 +531,17 @@
     {
      "id": "q017o4",
      "text": "12",
-     "correct": false
+     "correct": false,
+     "why": "Has multiplicado 4 · 3. Se suman."
     },
     {
      "id": "q017o2",
      "text": "5",
-     "correct": false
+     "correct": false,
+     "why": "Esa es la distancia euclídea."
     }
-   ]
+   ],
+   "explain": "|6 − 2| + |2 − 5| = 4 + 3 = 7. Es como andar por calles en cuadrícula, sin atajar en diagonal."
   },
   {
    "id": "q018",
@@ -536,14 +564,17 @@
     {
      "id": "q018o3",
      "text": "0.20",
-     "correct": false
+     "correct": false,
+     "why": "Al denominador también hay que restarle el mínimo: 100.000 − 20.000."
     },
     {
      "id": "q018o2",
      "text": "0.40",
-     "correct": false
+     "correct": false,
+     "why": "Falta restar el mínimo: no es 40.000 / 100.000."
     }
-   ]
+   ],
+   "explain": "(x − min) / (max − min) = (40.000 − 20.000) / (100.000 − 20.000) = 20.000 / 80.000 = 0,25."
   },
   {
    "id": "q019",
@@ -573,7 +604,8 @@
      "text": "The min/max computed independently from the TEST set.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "En la vida real no conoces los datos futuros. Si usas el test para escalar, se filtra información (data leakage) y la evaluación sale optimista."
   },
   {
    "id": "q020",
@@ -603,7 +635,8 @@
      "text": "The choice of K has no effect on the decision boundary.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "K = 1 copia al vecino más cercano, ruido incluido (overfitting). K = N vota con todos, así que siempre gana la clase mayoritaria (underfitting)."
   },
   {
    "id": "q021",
@@ -633,7 +666,8 @@
      "text": "Because Euclidean distance is only defined for odd numbers.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Con dos clases y K impar no puede haber empate. Con K = 4, por ejemplo, podría salir 2 a 2."
   },
   {
    "id": "q022",
@@ -689,14 +723,16 @@
     {
      "id": "q022o2",
      "text": "No",
-     "correct": false
+     "correct": false,
+     "why": "El más cercano es No, pero con K = 3 votan tres: No, Yes, Yes."
     },
     {
      "id": "q022o3",
      "text": "Tie",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Distancias: (31, 11) = 1,41 No; (28, 10) = 2 Yes; (30, 14) = 4 Yes; (25, 10) = 5 No; (40, 20) = 14,1 No. Los 3 más cercanos votan No, Yes, Yes → Yes. El más cercano es No: con K = 1 saldría lo contrario."
   },
   {
    "id": "q023",
@@ -726,7 +762,8 @@
      "text": "IG(S, A) = Entropy(S) - Σ (|S_v| / |S|) * Entropy(S_v), measuring the expected reduction in entropy.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Ganancia = entropía antes − entropía media (ponderada por tamaño) después de dividir. El atributo con más ganancia deja las ramas más puras."
   },
   {
    "id": "q024",
@@ -756,7 +793,8 @@
      "text": "0.5",
      "correct": false
     }
-   ]
+   ],
+   "explain": "p = 0,5 en cada clase: −0,5 · log₂0,5 − 0,5 · log₂0,5 = 0,5 + 0,5 = 1. Es el máximo desorden con dos clases."
   },
   {
    "id": "q025",
@@ -786,7 +824,8 @@
      "text": "1.0",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Todos son de la misma clase: no hay ninguna duda, así que la entropía es 0. Un nodo puro no necesita más divisiones."
   },
   {
    "id": "q026",
@@ -816,7 +855,8 @@
      "text": "Because ID3 cannot process binary attributes.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Con User_ID cada hoja tiene un solo usuario: pureza perfecta y ganancia máxima, pero no sirve para usuarios nuevos."
   },
   {
    "id": "q027",
@@ -846,7 +886,8 @@
      "text": "By forcing all trees to have a maximum depth of 1.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Gain Ratio divide la ganancia entre Split Information, que es grande cuando hay muchas ramas. Así se castigan los atributos tipo ID."
   },
   {
    "id": "q028",
@@ -876,7 +917,8 @@
      "text": "To compute distances between centroids.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Podar quita ramas que solo explican ruido del training. El árbol acierta algo menos ahí, pero suele ir mejor con datos nuevos."
   },
   {
    "id": "q029",
@@ -894,7 +936,8 @@
     {
      "id": "q029o2",
      "text": "Accuracy = 70%, Precision = 75%, Recall = 60%",
-     "correct": false
+     "correct": false,
+     "why": "Has intercambiado precision y recall. Precision divide entre los predichos positivos (TP + FP)."
     },
     {
      "id": "q029o3",
@@ -906,7 +949,8 @@
      "text": "Accuracy = 70%, Precision = 50%, Recall = 66.7%",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Accuracy = (30 + 40) / 100 = 70 %. Precision = TP / predichos positivos = 30 / 50 = 60 %. Recall = TP / positivos reales = 30 / 40 = 75 %."
   },
   {
    "id": "q030",
@@ -936,7 +980,8 @@
      "text": "Specificity = 80% (40/50), F1-Score = 67.5%",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Specificity = TN / negativos reales = 40 / (40 + 20) = 66,7 %. F1 = 2 · 0,60 · 0,75 / (0,60 + 0,75) = 66,7 %."
   },
   {
    "id": "q031",
@@ -966,7 +1011,8 @@
      "text": "Accuracy is always lower than Precision on imbalanced datasets.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Predecir siempre la clase mayoritaria da 98 % sin detectar a ningún tramposo. Con clases desequilibradas mira el acierto de cada clase (recall)."
   },
   {
    "id": "q032",
@@ -996,7 +1042,8 @@
      "text": "To fit a continuous hyperplane minimizing squared residuals.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Dos ideas: parecidos dentro del grupo, distintos entre grupos. Y sin etiquetas, que es lo que lo hace no supervisado."
   },
   {
    "id": "q033",
@@ -1026,7 +1073,8 @@
      "text": "1) Compute K-nearest neighbors; 2) Take majority vote; repeat K times.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Asignar → recalcular → repetir hasta que nada cambie. Fusionar clusters es jerárquico, dividir por ganancia es un árbol y votar es K-NN."
   },
   {
    "id": "q034",
@@ -1049,14 +1097,16 @@
     {
      "id": "q034o4",
      "text": "(12, 12)",
-     "correct": false
+     "correct": false,
+     "why": "Esa es la suma. Falta dividir entre los 3 puntos."
     },
     {
      "id": "q034o3",
      "text": "(3, 3)",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Media de cada coordenada: x = (2 + 4 + 6) / 3 = 4; y = (4 + 6 + 2) / 3 = 4."
   },
   {
    "id": "q035",
@@ -1086,7 +1136,8 @@
      "text": "Between-Cluster Sum of Squares (BCSS).",
      "correct": false
     }
-   ]
+   ],
+   "explain": "K-Means quiere grupos compactos, así que minimiza la distancia al cuadrado de cada punto a su centroide. La suma entre clusters (BCSS) interesa que sea grande."
   },
   {
    "id": "q036",
@@ -1116,7 +1167,8 @@
      "text": "It can only find non-convex, ring-shaped clusters.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Hay que darle K, la media se deja arrastrar por outliers y el resultado depende del inicio. No necesita etiquetas y funciona mal con formas no convexas."
   },
   {
    "id": "q037",
@@ -1146,7 +1198,8 @@
      "text": "By plotting Within-Cluster Sum of Squares (WCSS) against K and picking the point where the rate of decrease sharply bends (diminishing returns).",
      "correct": true
     }
-   ]
+   ],
+   "explain": "WCSS siempre baja al subir K, así que buscar el mínimo llevaría a K = N. Se elige el «codo», donde añadir otro cluster ya casi no mejora."
   },
   {
    "id": "q038",
@@ -1176,7 +1229,8 @@
      "text": "K-Medoids always uses cosine similarity instead of distances.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El medoide es un punto real del dataset, no una media inventada. Por eso un valor extremo no lo arrastra tanto."
   },
   {
    "id": "q039",
@@ -1206,7 +1260,8 @@
      "text": "Lower values indicate better clustering (compact clusters with small intra-cluster scatter that are well-separated from each other).",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Compara la dispersión dentro de los clusters con la separación entre ellos: cuanto más bajo, mejor. Al revés que Silhouette, donde más alto es mejor."
   },
   {
    "id": "q040",
@@ -1236,7 +1291,8 @@
      "text": "Internal criteria require R, while External criteria require Python.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Interno = solo con los datos y sus distancias. Externo = comparando con las etiquetas verdaderas, cuando existen."
   },
   {
    "id": "q041",
@@ -1266,7 +1322,8 @@
      "text": "Hierarchical clustering requires labeled target variables, whereas K-Means does not.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El jerárquico da un árbol (dendrograma) que cortas donde quieras; K-Means da una única partición plana con K fijado de antemano."
   },
   {
    "id": "q042",
@@ -1296,7 +1353,8 @@
      "text": "It limits the maximum number of iterations per run to 25.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Como el resultado depende de los centroides iniciales, prueba 25 inicios y se queda con el mejor. No prueba valores de K (eso es centers) ni limita iteraciones (iter.max)."
   },
   {
    "id": "q043",
@@ -1326,7 +1384,8 @@
      "text": "Because `kmeans()` in R fails if any variable has a mean greater than 10.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Sin escalar, una variable en euros (0–1.000) pesa mucho más en la distancia que una de sesiones (0–20), aunque no sea más importante."
   },
   {
    "id": "q044",
@@ -1356,7 +1415,8 @@
      "text": "The observation lies directly on the decision boundary between two clusters.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "+1 = bien colocado, 0 = en la frontera entre dos clusters, −1 = seguramente en el cluster equivocado."
   },
   {
    "id": "q045",
@@ -1386,7 +1446,8 @@
      "text": "80% (0.80)",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Suma la clase mayoritaria de cada cluster y divide entre el total: (30 + 30 + 20) / 100 = 80 %."
   }
  ]
 }

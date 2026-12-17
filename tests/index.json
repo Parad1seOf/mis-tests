@@ -1,30 +1,55 @@
 [
   {
     "file": "test_temas4-6.json",
-    "subject": "Empreses. Estudi de casos"
+    "subject": "Empreses. Estudi de casos",
+    "color": "petroleo"
   },
   {
     "file": "test1_analisis_de_dades.json",
-    "subject": "Anàlisi de Dades"
+    "subject": "Anàlisi de Dades",
+    "tools": [
+      "calc"
+    ],
+    "color": "violeta"
   },
   {
     "file": "test5_analisis_de_dades.json",
-    "subject": "Anàlisi de Dades"
+    "subject": "Anàlisi de Dades",
+    "tools": [
+      "calc"
+    ],
+    "color": "violeta"
   },
   {
     "file": "test2_analisis_de_dades.json",
-    "subject": "Anàlisi de Dades"
+    "subject": "Anàlisi de Dades",
+    "tools": [
+      "calc"
+    ],
+    "color": "violeta"
   },
   {
     "file": "test3_analisis_de_dades.json",
-    "subject": "Anàlisi de Dades"
+    "subject": "Anàlisi de Dades",
+    "tools": [
+      "calc"
+    ],
+    "color": "violeta"
   },
   {
     "file": "test4_analisis_de_dades.json",
-    "subject": "Anàlisi de Dades"
+    "subject": "Anàlisi de Dades",
+    "tools": [
+      "calc"
+    ],
+    "color": "violeta"
   },
   {
     "file": "examen_simulado_analisis_de_dades.json",
-    "subject": "Anàlisi de Dades"
+    "subject": "Anàlisi de Dades",
+    "tools": [
+      "calc"
+    ],
+    "color": "violeta"
   }
 ]

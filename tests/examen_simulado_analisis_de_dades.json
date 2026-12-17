@@ -705,13 +705,36 @@
   },
   {
    "id": "ex1q020",
-   "type": "text",
+   "type": "fields",
    "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
    "text": "1.1e Give the critical value and the p-value, take the decision and answer the research question. Describe the drawing.",
    "points": 0.5,
-   "solution": "Critical value: −1.645. z_obs = −1.28 > −1.645 → acceptance region.\np-value: 1.28 ≈ 1.282 (p = 0.10) → p ≈ 0.10 > 0.05.\nWe cannot reject H0: at 95% confidence these 8 students do not show a significant decrease in stress, although the mean went down 1.25 points.\nDrawing: bell curve centred at 0, shade the left tail beyond −1.645, mark −1.28 outside the shaded area.",
-   "accept": [],
-   "rows": 4
+   "fields": [
+    {
+     "label": "Critical value (z)",
+     "accept": [
+      "-1.645"
+     ]
+    },
+    {
+     "label": "p-value (approx.)",
+     "accept": [
+      "0.10"
+     ],
+     "tol": 0.01
+    },
+    {
+     "label": "Decision",
+     "accept": [
+      "Cannot reject H0"
+     ],
+     "options": [
+      "Reject H0",
+      "Cannot reject H0"
+     ]
+    }
+   ],
+   "explain": "Critical value: −1.645. z_obs = −1.28 > −1.645 → acceptance region.\np-value: 1.28 ≈ 1.282 (p = 0.10) → p ≈ 0.10 > 0.05.\nWe cannot reject H0: at 95% confidence these 8 students do not show a significant decrease in stress, although the mean went down 1.25 points.\nDrawing: bell curve centred at 0, shade the left tail beyond −1.645, mark −1.28 outside the shaded area."
   },
   {
    "id": "ex1q021",
@@ -727,23 +750,59 @@
   },
   {
    "id": "ex1q022",
-   "type": "text",
+   "type": "fields",
    "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
    "text": "1.2b Critical value, p-value and decision. Why is the result different from 1.1 if the mean difference is the same (−1.25)?",
    "points": 0.5,
-   "solution": "Critical −1.645 → z = −3.12 is in the rejection region. p: 3.12 is between 2.576 (0.005) and 3.291 (0.0005) → 0.0005 < p < 0.005.\nReject H0: at 95% confidence, stress decreased significantly over the course.\nDifferent from 1.1 because n went from 8 to 24 and the sd is smaller (2.76 → 1.96): the denominator s/√n shrinks, so |z| grows. Small samples make it hard to detect a real difference.",
-   "accept": [],
    "code": "Variable: stress   n = 24\nmean T1 = 5.92   mean T2 = 4.67\nd = T2 - T1:  mean(d) = -1.250   sd(d) = 1.962",
-   "rows": 4
+   "fields": [
+    {
+     "label": "Critical value (z)",
+     "accept": [
+      "-1.645"
+     ]
+    },
+    {
+     "label": "p-value is…",
+     "accept": [
+      "0.0005 < p < 0.005"
+     ],
+     "options": [
+      "p > 0.05",
+      "0.01 < p < 0.05",
+      "0.0005 < p < 0.005"
+     ]
+    },
+    {
+     "label": "Decision",
+     "accept": [
+      "Reject H0"
+     ],
+     "options": [
+      "Reject H0",
+      "Cannot reject H0"
+     ]
+    },
+    {
+     "label": "|z| grows because n…",
+     "accept": [
+      "is larger"
+     ],
+     "options": [
+      "is larger",
+      "is smaller",
+      "is the same"
+     ]
+    }
+   ],
+   "explain": "Critical −1.645 → z = −3.12 is in the rejection region. p: 3.12 is between 2.576 (0.005) and 3.291 (0.0005) → 0.0005 < p < 0.005.\nReject H0: at 95% confidence, stress decreased significantly over the course.\nDifferent from 1.1 because n went from 8 to 24 and the sd is smaller (2.76 → 1.96): the denominator s/√n shrinks, so |z| grows. Small samples make it hard to detect a real difference."
   },
   {
    "id": "ex1q023",
-   "type": "text",
+   "type": "fields",
    "topic": "Ejercicio 1 · Contraste pareado (T1 vs T2)",
    "text": "1.3 For each variable state H1 (anxiety should decrease; mindfulness and well-being should increase), compute z_obs and decide at 95%. What changes for mindfulness if the question is 'did it change?' (two-tailed)?",
    "points": 0.75,
-   "solution": "anxiety: H1 μ_d < 0; z = −0.625/(2.470/√24) = −0.625/0.504 = −1.24; critical −1.645; 0.10 < p < 0.25 → cannot reject.\nmindfulness: H1 μ_d > 0; z = 1.083/(2.858/√24) = 1.083/0.583 = 1.86; critical 1.645; 0.025 < p < 0.05 → reject.\nwell-being: H1 μ_d > 0; z = 5.667/(10.997/√24) = 5.667/2.245 = 2.52; critical 1.645; 0.005 < p < 0.01 → reject.\nStress went down, mindfulness and well-being went up; anxiety went down slightly but not significantly.\nMindfulness two-tailed: critical ±1.96; 1.86 < 1.96 → cannot reject; p doubles to 0.05–0.10.",
-   "accept": [],
    "table": [
     [
      "Variable (n = 24)",
@@ -775,7 +834,67 @@
     ]
    ],
    "tableCaption": "Precomputed output, d = T2 − T1",
-   "rows": 6
+   "fields": [
+    {
+     "label": "z anxiety",
+     "accept": [
+      "-1.24"
+     ]
+    },
+    {
+     "label": "Anxiety",
+     "accept": [
+      "Cannot reject H0"
+     ],
+     "options": [
+      "Reject H0",
+      "Cannot reject H0"
+     ]
+    },
+    {
+     "label": "z mindfulness",
+     "accept": [
+      "1.86"
+     ]
+    },
+    {
+     "label": "Mindfulness (one tail)",
+     "accept": [
+      "Reject H0"
+     ],
+     "options": [
+      "Reject H0",
+      "Cannot reject H0"
+     ]
+    },
+    {
+     "label": "z well-being",
+     "accept": [
+      "2.52"
+     ]
+    },
+    {
+     "label": "Well-being",
+     "accept": [
+      "Reject H0"
+     ],
+     "options": [
+      "Reject H0",
+      "Cannot reject H0"
+     ]
+    },
+    {
+     "label": "Mindfulness (two tails)",
+     "accept": [
+      "Cannot reject H0"
+     ],
+     "options": [
+      "Reject H0",
+      "Cannot reject H0"
+     ]
+    }
+   ],
+   "explain": "anxiety: H1 μ_d < 0; z = −0.625/(2.470/√24) = −0.625/0.504 = −1.24; critical −1.645; 0.10 < p < 0.25 → cannot reject.\nmindfulness: H1 μ_d > 0; z = 1.083/(2.858/√24) = 1.083/0.583 = 1.86; critical 1.645; 0.025 < p < 0.05 → reject.\nwell-being: H1 μ_d > 0; z = 5.667/(10.997/√24) = 5.667/2.245 = 2.52; critical 1.645; 0.005 < p < 0.01 → reject.\nStress went down, mindfulness and well-being went up; anxiety went down slightly but not significantly.\nMindfulness two-tailed: critical ±1.96; 1.86 < 1.96 → cannot reject; p doubles to 0.05–0.10."
   },
   {
    "id": "ex1q024",
@@ -838,12 +957,10 @@
   },
   {
    "id": "ex1q026",
-   "type": "text",
+   "type": "fields",
    "topic": "Ejercicio 2 · Muestras independientes",
    "text": "2.1b Hypotheses, critical value, p-value, decision and answer (95%).",
    "points": 0.5,
-   "solution": "H0: μ_women = μ_men · H1: μ_women ≠ μ_men. Two independent samples, two-tailed.\nCritical ±1.96 → 2.91 > 1.96 → reject.\np: 2.91 between 2.576 (0.005) and 3.291 (0.0005) → two-tailed 0.001 < p < 0.01.\nAt 95% confidence anxiety differs between women and men: women report higher anxiety.",
-   "accept": [],
    "table": [
     [
      "Variable",
@@ -882,7 +999,36 @@
     ]
    ],
    "tableCaption": "Precomputed descriptives at T1 (real data from the stress sample)",
-   "rows": 4
+   "fields": [
+    {
+     "label": "H1",
+     "accept": [
+      "women ≠ men"
+     ],
+     "options": [
+      "women > men",
+      "women < men",
+      "women ≠ men"
+     ]
+    },
+    {
+     "label": "Critical value (z, positive)",
+     "accept": [
+      "1.96"
+     ]
+    },
+    {
+     "label": "Decision",
+     "accept": [
+      "Reject H0"
+     ],
+     "options": [
+      "Reject H0",
+      "Cannot reject H0"
+     ]
+    }
+   ],
+   "explain": "H0: μ_women = μ_men · H1: μ_women ≠ μ_men. Two independent samples, two-tailed.\nCritical ±1.96 → 2.91 > 1.96 → reject.\np: 2.91 between 2.576 (0.005) and 3.291 (0.0005) → two-tailed 0.001 < p < 0.01.\nAt 95% confidence anxiety differs between women and men: women report higher anxiety."
   },
   {
    "id": "ex1q027",
@@ -935,12 +1081,10 @@
   },
   {
    "id": "ex1q028",
-   "type": "text",
+   "type": "fields",
    "topic": "Ejercicio 2 · Muestras independientes",
    "text": "2.2b Hypotheses, critical value, p-value, decision and answer (95%).",
    "points": 0.5,
-   "solution": "H0: μ_med ≤ μ_no · H1: μ_med > μ_no. Two independent samples, one-tailed upper.\nCritical 1.645 → 0.69 < 1.645 → acceptance region.\np: 0.69 between 0.674 (0.25) and 1.282 (0.10) → 0.10 < p < 0.25.\nCannot reject H0: no evidence that students who meditate are more mindful.",
-   "accept": [],
    "table": [
     [
      "Variable",
@@ -979,7 +1123,36 @@
     ]
    ],
    "tableCaption": "Precomputed descriptives at T1 (real data from the stress sample)",
-   "rows": 4
+   "fields": [
+    {
+     "label": "H1",
+     "accept": [
+      "meditators > others"
+     ],
+     "options": [
+      "meditators > others",
+      "meditators < others",
+      "meditators ≠ others"
+     ]
+    },
+    {
+     "label": "Critical value (z)",
+     "accept": [
+      "1.645"
+     ]
+    },
+    {
+     "label": "Decision",
+     "accept": [
+      "Cannot reject H0"
+     ],
+     "options": [
+      "Reject H0",
+      "Cannot reject H0"
+     ]
+    }
+   ],
+   "explain": "H0: μ_med ≤ μ_no · H1: μ_med > μ_no. Two independent samples, one-tailed upper.\nCritical 1.645 → 0.69 < 1.645 → acceptance region.\np: 0.69 between 0.674 (0.25) and 1.282 (0.10) → 0.10 < p < 0.25.\nCannot reject H0: no evidence that students who meditate are more mindful."
   },
   {
    "id": "ex1q029",
@@ -1087,14 +1260,42 @@
   },
   {
    "id": "ex1q039",
-   "type": "text",
+   "type": "fields",
    "topic": "Ejercicio 4 · Clasificación",
    "text": "4.2 Build the confusion matrix of the tree (rows = prediction, columns = reference).",
    "points": 0.25,
-   "solution": "Pred High: 3 actual High, 0 actual Low.\nPred Low: 4 actual High, 15 actual Low.",
-   "accept": [],
    "code": "Students labelled High stress (score >= 7) or Low. 22 students: 7 High, 15 Low.\n\n1) root                              22  Low   (7 High, 15 Low)   100%\n  2) mindfulness <= 26                3  High  (3 High,  0 Low)    14%  *\n  3) mindfulness >  26               19  Low   (4 High, 15 Low)    86%\n    6) mindfulness <= 33.5           11  Low   (4 High,  7 Low)    50%  *\n    7) mindfulness >  33.5            8  Low   (0 High,  8 Low)    36%  *\n\nK-NN accuracy (normalised data):  K=1 59.1% | K=3 54.5% | K=5 63.6% | K=7 63.6% | K=9 68.2%",
-   "rows": 3
+   "fields": [
+    {
+     "label": "Pred High · actual High",
+     "accept": [
+      "3"
+     ],
+     "tol": 0
+    },
+    {
+     "label": "Pred High · actual Low",
+     "accept": [
+      "0"
+     ],
+     "tol": 0
+    },
+    {
+     "label": "Pred Low · actual High",
+     "accept": [
+      "4"
+     ],
+     "tol": 0
+    },
+    {
+     "label": "Pred Low · actual Low",
+     "accept": [
+      "15"
+     ],
+     "tol": 0
+    }
+   ],
+   "explain": "Pred High: 3 actual High, 0 actual Low.\nPred Low: 4 actual High, 15 actual Low."
   },
   {
    "id": "ex1q040",

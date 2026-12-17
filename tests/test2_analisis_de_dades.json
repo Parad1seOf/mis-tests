@@ -33,7 +33,8 @@
      "text": "Business Understanding, Modeling, Data Preparation, Evaluation, Visualization, Deployment.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El orden sigue la lógica de un proyecto: entender el negocio → entender los datos → prepararlos → modelar → evaluar → desplegar. Las otras opciones mezclan pasos sueltos o empiezan por los datos sin objetivo."
   },
   {
    "id": "q002",
@@ -63,7 +64,8 @@
      "text": "Evaluation",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Todo lo que deja la tabla lista para modelar (seleccionar, limpiar, construir, integrar, formatear) es Data Preparation. Data Understanding solo explora y describe los datos."
   },
   {
    "id": "q003",
@@ -93,7 +95,8 @@
      "text": "Business Understanding and Data Understanding",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Al explorar los datos a veces descubres que el objetivo no se puede responder o está mal planteado, y vuelves atrás a redefinirlo. Por eso la flecha entre las dos primeras fases va en ambos sentidos."
   },
   {
    "id": "q004",
@@ -123,7 +126,8 @@
      "text": "There is no difference; both terms refer to calculating the confusion matrix.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Evaluation pregunta «¿sirve para el objetivo de negocio?»; Deployment lo pone en manos de quien lo va a usar. No se despliega nada sin haberlo evaluado."
   },
   {
    "id": "q005",
@@ -153,7 +157,8 @@
      "text": "Randomised Controlled Trial (RCT)",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Palabra clave: «randomly assigning». La asignación al azar hace comparables los grupos, y por eso el RCT permite hablar de causa. Los estudios observacionales solo muestran asociación."
   },
   {
    "id": "q006",
@@ -183,7 +188,8 @@
      "text": "Longitudinal analysis is strictly unsupervised, while cross-sectional is supervised.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Longitudinal = los mismos sujetos a lo largo del tiempo. Cross-sectional = una foto de sujetos distintos en un momento."
   },
   {
    "id": "q007",
@@ -213,7 +219,8 @@
      "text": "Ordinal variables have a meaningful intrinsic order or ranking (e.g., Low, Medium, High), while Nominal variables have no inherent order (e.g., Eye color, Genre).",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Ordinal viene de «orden»: bajo < medio < alto. Nominal son solo nombres, sin ranking (género, color de ojos)."
   },
   {
    "id": "q008",
@@ -243,7 +250,8 @@
      "text": "Median and Interquartile Range (IQR)",
      "correct": true
     }
-   ]
+   ],
+   "explain": "La mediana y el IQR dependen de las posiciones centrales, así que un valor extremo no los mueve. Media, desviación, varianza y rango sí usan ese valor."
   },
   {
    "id": "q009",
@@ -256,12 +264,14 @@
     {
      "id": "q009o2",
      "text": "Median = 21, IQR = 91",
-     "correct": false
+     "correct": false,
+     "why": "21 es la media (189 / 9). La mediana es el valor central, 12."
     },
     {
      "id": "q009o3",
      "text": "Median = 12, IQR = 91",
-     "correct": false
+     "correct": false,
+     "why": "91 es el rango (95 − 4). El IQR es Q3 − Q1."
     },
     {
      "id": "q009o1",
@@ -271,9 +281,11 @@
     {
      "id": "q009o4",
      "text": "Median = 12, IQR = 11.5 (Q1 = 7.5, Q3 = 19)",
-     "correct": false
+     "correct": false,
+     "why": "Has dejado la mediana fuera de las dos mitades. fivenum la incluye en ambas cuando n es impar."
     }
-   ]
+   ],
+   "explain": "n = 9: la mediana es el 5.º valor = 12. fivenum incluye la mediana en las dos mitades: {4, 7, 8, 10, 12} → Q1 = 8 y {12, 15, 18, 20, 95} → Q3 = 18. IQR = 18 − 8 = 10."
   },
   {
    "id": "q010",
@@ -291,19 +303,23 @@
     {
      "id": "q010o3",
      "text": "Lower fence = 10, Upper fence = 50",
-     "correct": false
+     "correct": false,
+     "why": "Has restado la mitad del IQR. La regla es 1,5 · IQR = 30."
     },
     {
      "id": "q010o4",
      "text": "Lower fence = -20, Upper fence = 80",
-     "correct": false
+     "correct": false,
+     "why": "Has usado 2 · IQR. La regla de Tukey es 1,5 · IQR."
     },
     {
      "id": "q010o2",
      "text": "Lower fence = 0, Upper fence = 60",
-     "correct": false
+     "correct": false,
+     "why": "Has usado 1 · IQR. Falta multiplicar por 1,5."
     }
-   ]
+   ],
+   "explain": "IQR = 40 − 20 = 20 y 1,5 · 20 = 30. Límites: 20 − 30 = −10 y 40 + 30 = 70."
   },
   {
    "id": "q011",
@@ -333,7 +349,8 @@
      "text": "Mean = Median",
      "correct": false
     }
-   ]
+   ],
+   "explain": "La cola larga de la derecha contiene valores muy grandes que tiran de la media hacia arriba; la mediana casi no se mueve. Es lo típico en gasto de jugadores."
   },
   {
    "id": "q012",
@@ -363,7 +380,8 @@
      "text": "A strong negative linear relationship: as X increases, Y tends to decrease.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "El signo da la dirección (negativo: una sube, la otra baja) y el valor absoluto la fuerza (0,88 es fuerte). r no es un porcentaje ni demuestra causa."
   },
   {
    "id": "q013",
@@ -393,7 +411,8 @@
      "text": "To avoid division by zero when n = 10.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Las desviaciones se miden respecto a la media de la propia muestra, que siempre queda «demasiado cerca» de sus datos. Dividir entre n − 1 compensa esa infraestimación."
   },
   {
    "id": "q014",
@@ -423,7 +442,8 @@
      "text": "Correlation is always positive, whereas Covariance can be negative.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "La correlación es la covarianza dividida entre las dos desviaciones típicas: pierde las unidades y queda entre −1 y +1. Así se pueden comparar relaciones distintas."
   },
   {
    "id": "q015",
@@ -453,7 +473,8 @@
      "text": "A histogram always has horizontal bars, while a bar chart always has vertical bars.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Histograma = variable numérica continua en intervalos pegados. Barras = categorías separadas. La orientación de las barras no importa."
   },
   {
    "id": "q016",
@@ -483,7 +504,8 @@
      "text": "Lower whisker, Mode, and Upper whisker.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "La caja va de Q1 a Q3 (el 50 % central) y la línea interior es la mediana, no la media."
   },
   {
    "id": "q017",
@@ -513,7 +535,8 @@
      "text": "Violin plot",
      "correct": false
     }
-   ]
+   ],
+   "explain": "En un Sankey el grosor de cada flecha es la cantidad que fluye: útil para ver de qué estado a cuál pasan los jugadores."
   },
   {
    "id": "q018",
@@ -543,7 +566,8 @@
      "text": "It displays regression coefficients and p-values.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El violín dibuja la densidad, así que muestra si la distribución tiene una o varias «jorobas», algo que el boxplot esconde."
   },
   {
    "id": "q019",
@@ -573,7 +597,8 @@
      "text": "Scatter plot",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Dos variables numéricas → un punto por jugador con (x, y). Pie, treemap y barras apiladas son para categorías y proporciones."
   },
   {
    "id": "q020",
@@ -603,7 +628,8 @@
      "text": "Pie charts cannot be rendered in R.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Comparamos longitudes mucho mejor que ángulos o áreas. Con muchas categorías o valores parecidos, un gráfico de barras se lee mejor."
   },
   {
    "id": "q021",
@@ -633,7 +659,8 @@
      "text": "1 - Churn Rate; it measures first-day tutorial completion.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "DAU / MAU: qué parte de los usuarios del mes juega en un día normal. Cuanto más cerca de 1, más engancha."
   },
   {
    "id": "q022",
@@ -646,12 +673,14 @@
     {
      "id": "q022o3",
      "text": "500% (5.0)",
-     "correct": false
+     "correct": false,
+     "why": "Has dividido al revés: es DAU / MAU, no MAU / DAU."
     },
     {
      "id": "q022o4",
      "text": "80% (0.80)",
-     "correct": false
+     "correct": false,
+     "why": "Eso es 1 − stickiness."
     },
     {
      "id": "q022o2",
@@ -663,7 +692,8 @@
      "text": "20% (0.20)",
      "correct": true
     }
-   ]
+   ],
+   "explain": "12.000 / 60.000 = 0,20 = 20 %. Pista: DAU/MAU nunca puede pasar del 100 %."
   },
   {
    "id": "q023",
@@ -693,7 +723,8 @@
      "text": "Sources are marketing channels; Sinks are app store uninstalls; Flow is server bandwidth.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Imagina una bañera: source es el grifo (entra moneda), sink el desagüe (sale moneda) y flow lo que queda neto."
   },
   {
    "id": "q024",
@@ -723,7 +754,8 @@
      "text": "Day-1 retention drops to 0%.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Entra más moneda de la que sale → sobra moneda → cada unidad vale menos. Es inflación, como en la economía real."
   },
   {
    "id": "q025",
@@ -736,7 +768,8 @@
     {
      "id": "q025o3",
      "text": "Conversion Rate = 20%, ARPU = $0.20, ARPPU = $5.00",
-     "correct": false
+     "correct": false,
+     "why": "La conversión es 1.600 / 40.000 = 0,04, es decir, 4 %."
     },
     {
      "id": "q025o4",
@@ -751,9 +784,11 @@
     {
      "id": "q025o2",
      "text": "Conversion Rate = 4%, ARPU = $5.00, ARPPU = $0.20",
-     "correct": false
+     "correct": false,
+     "why": "Has intercambiado ARPU y ARPPU. La que tiene doble P divide solo entre quienes pagan."
     }
-   ]
+   ],
+   "explain": "Conversión = 1.600 / 40.000 = 4 %. ARPU = 8.000 / 40.000 = 0,20 $. ARPPU = 8.000 / 1.600 = 5 $. Comprobación: 0,04 · 5 = 0,20."
   },
   {
    "id": "q026",
@@ -787,7 +822,8 @@
     {
      "id": "q026o2",
      "text": "d1 = 40.83%, d7 = 15%",
-     "correct": false
+     "correct": false,
+     "why": "Has promediado los porcentajes de cada cohorte (45 % y 36,67 %). Hay que sumar usuarios y luego dividir."
     },
     {
      "id": "q026o1",
@@ -797,14 +833,17 @@
     {
      "id": "q026o4",
      "text": "d1 = 36.67%, d7 = 15%",
-     "correct": false
+     "correct": false,
+     "why": "Esa d1 es solo la de la cohorte B."
     },
     {
      "id": "q026o3",
      "text": "d1 = 60%, d7 = 85%",
-     "correct": false
+     "correct": false,
+     "why": "Eso es el churn (1 − retención)."
     }
-   ]
+   ],
+   "explain": "Suma las cohortes antes de dividir: d1 = (180 + 220) / 1.000 = 40 % y d7 = (60 + 90) / 1.000 = 15 %. Promediar los porcentajes de cada cohorte falla porque no tienen el mismo tamaño."
   },
   {
    "id": "q027",
@@ -817,7 +856,8 @@
     {
      "id": "q027o2",
      "text": "12%",
-     "correct": false
+     "correct": false,
+     "why": "Esa es la retención. El churn es lo que falta hasta 100 %."
     },
     {
      "id": "q027o3",
@@ -834,7 +874,8 @@
      "text": "88%",
      "correct": true
     }
-   ]
+   ],
+   "explain": "Churn = 1 − retención = 100 % − 12 % = 88 %."
   },
   {
    "id": "q028",
@@ -864,7 +905,8 @@
      "text": "DAU, WAU, MAU, and LTV.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "De menos a más gasto: non-payers, minnows, dolphins y whales. Unas pocas whales suelen aportar gran parte de los ingresos."
   },
   {
    "id": "q029",
@@ -894,7 +936,8 @@
      "text": "The average time in seconds it takes to load a level.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "LTV suma todo lo que gasta un usuario durante su vida en el juego. El coste de conseguirlo es otra métrica (CPI/CAC)."
   },
   {
    "id": "q030",
@@ -924,7 +967,8 @@
      "text": "CAC = 0",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Ganas dinero si cada usuario deja más de lo que cuesta captarlo: LTV > CAC."
   },
   {
    "id": "q031",
@@ -954,7 +998,8 @@
      "text": "Funnel / Level-by-level progression and fail rate analysis.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "El funnel enseña nivel a nivel cuánta gente cae: un pico de dificultad aparece como un escalón brusco. ARPPU o uptime no dicen dónde abandonan."
   },
   {
    "id": "q032",
@@ -984,7 +1029,8 @@
      "text": "The original population distribution automatically becomes Normal.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Lo que se vuelve normal es la distribución de las medias muestrales, no la población ni los datos individuales."
   },
   {
    "id": "q033",
@@ -1002,7 +1048,8 @@
     {
      "id": "q033o3",
      "text": "The Standard Error doubles.",
-     "correct": false
+     "correct": false,
+     "why": "Al revés: n está en el denominador, así que más muestra = menos error."
     },
     {
      "id": "q033o4",
@@ -1012,9 +1059,11 @@
     {
      "id": "q033o2",
      "text": "The Standard Error is divided by 4.",
-     "correct": false
+     "correct": false,
+     "why": "n va dentro de una raíz: √4 = 2, no 4."
     }
-   ]
+   ],
+   "explain": "SE = s / √n. Con 4n, √(4n) = 2√n, así que el SE se divide entre 2. Para reducirlo a la mitad hace falta cuadruplicar la muestra."
   },
   {
    "id": "q034",
@@ -1044,7 +1093,8 @@
      "text": "95% of all players in the game have session durations between 14.2 and 18.6 minutes.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El 95 % se refiere al método: de cada 100 intervalos construidos así, unos 95 contendrían la media real. No habla del 95 % de los jugadores."
   },
   {
    "id": "q035",
@@ -1074,7 +1124,8 @@
      "text": "Failing to reject the Null Hypothesis (H0) when H0 is actually false.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Tipo I = falsa alarma: dices que hay efecto y no lo hay. Su probabilidad máxima es α, que eliges tú."
   },
   {
    "id": "q036",
@@ -1104,7 +1155,8 @@
      "text": "Type II Error is rejecting a true H0; Statistical Power is 1 - α.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Tipo II = se te escapa un efecto real (β). La potencia es lo contrario: detectarlo cuando existe, 1 − β."
   },
   {
    "id": "q037",
@@ -1134,7 +1186,8 @@
      "text": "The probability that the Null Hypothesis (H0) is true given the observed data.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "El p-valor se calcula suponiendo que H0 es cierta. No es la probabilidad de que H0 sea cierta, que es la confusión más común."
   },
   {
    "id": "q038",
@@ -1164,7 +1217,8 @@
      "text": "Increase α to 0.10 so that H0 can be accepted.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "0,032 < 0,05 → rechazamos H0. Fíjate en la trampa: otra opción escribe bien la desigualdad pero saca la conclusión contraria."
   },
   {
    "id": "q039",
@@ -1177,7 +1231,8 @@
     {
      "id": "q039o3",
      "text": "t = 10.0",
-     "correct": false
+     "correct": false,
+     "why": "Has dividido 6 entre 15/25. Es s/√n, no s/n."
     },
     {
      "id": "q039o1",
@@ -1187,14 +1242,17 @@
     {
      "id": "q039o4",
      "text": "t = -2.0",
-     "correct": false
+     "correct": false,
+     "why": "El signo: x̄ − μ₀ = 106 − 100, positivo."
     },
     {
      "id": "q039o2",
      "text": "t = 0.4",
-     "correct": false
+     "correct": false,
+     "why": "Te falta √n: has dividido 6 entre 15, no entre 15/√25."
     }
-   ]
+   ],
+   "explain": "t = (x̄ − μ₀) / (s/√n) = (106 − 100) / (15/√25) = 6 / 3 = 2."
   },
   {
    "id": "q040",
@@ -1224,7 +1282,8 @@
      "text": "When the observations in both groups come from the exact same subjects (e.g., before-and-after measurements on the same players) or matched pairs.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "La clave es quién está en cada grupo: las mismas personas dos veces (antes/después) → pareado; personas distintas → independiente, aunque los tamaños no coincidan."
   },
   {
    "id": "q041",
@@ -1254,7 +1313,8 @@
      "text": "A paired two-sided t-test assuming equal variances.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Dos vectores x e y → dos muestras; «greater» → una cola (x > y); var.equal = FALSE → Welch, que no supone varianzas iguales."
   },
   {
    "id": "q042",
@@ -1267,7 +1327,8 @@
     {
      "id": "q042o2",
      "text": "In both tails where |Z| > 1.96.",
-     "correct": false
+     "correct": false,
+     "why": "Eso es para H1: μ ≠ 10. Aquí H1 dice «>», una sola cola."
     },
     {
      "id": "q042o4",
@@ -1284,7 +1345,8 @@
      "text": "In the upper tail where Z > 1.645.",
      "correct": true
     }
-   ]
+   ],
+   "explain": "H1 con «>» → cola derecha, con todo α = 0,05 en ella → Z > 1,645. El ±1,96 es para dos colas."
   },
   {
    "id": "q043",
@@ -1314,7 +1376,8 @@
      "text": "It converts a paired test into a regression model.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Al repartir al azar, móvil, país o habilidad quedan equilibrados entre A y B, así que la diferencia se puede atribuir al diseño."
   },
   {
    "id": "q044",
@@ -1344,7 +1407,8 @@
      "text": "Using a two-tailed test instead of a one-tailed test.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Cada vez que miras tienes otra oportunidad de ver p < 0,05 por azar. Si paras justo entonces, los falsos positivos superan el 5 %. Decide el tamaño de muestra antes."
   },
   {
    "id": "q045",
@@ -1374,7 +1438,8 @@
      "text": "The 99% confidence interval is narrower because we are more certain.",
      "correct": false
     }
-   ]
+   ],
+   "explain": "Más confianza exige un valor crítico mayor (2,576 en vez de 1,96), así que el intervalo se ensancha. El centro, x̄, no cambia."
   }
  ]
 }
