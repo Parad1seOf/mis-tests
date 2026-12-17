@@ -1,583 +1,3136 @@
 {
- "title": "Test de repaso · Anàlisi Financer i Comptable (interpretar ratios)",
- "desc": "35 preguntas cortas para fijar referencias, causas y recomendaciones antes del examen escrito.",
+ "title": "Test de repaso · Anàlisi Financer i Comptable (interpretar, concluir y recomendar)",
+ "desc": "122 preguntas. 73 cambian de números y de empresa en cada intento, y salen antes las que no has visto.",
  "shuffleQ": true,
  "shuffleO": true,
  "instant": true,
  "questions": [
   {
-   "id": "ft01",
+   "id": "g-interpreta-liq",
    "type": "mc",
    "multi": false,
-   "text": "Una empresa tiene un ratio de liquidez de 1,2. ¿Cómo lo interpretas?",
    "topic": "Liquidez",
    "points": 1,
+   "gen": "interpreta:liq",
+   "text": "Cobalto Studio tiene un ratio de liquidez de 1,66. ¿Cómo lo interpretas?",
+   "explain": "La referencia es 1,5–2,5. 1,66 está dentro.",
    "options": [
     {
-     "id": "ft01a",
-     "text": "Precaución: posibles problemas de liquidez a medio plazo",
+     "id": "g-interpreta-liq-0",
+     "text": "Correcto: está en equilibrio",
      "correct": true
     },
     {
-     "id": "ft01b",
-     "text": "Situación correcta",
-     "correct": false,
-     "why": "Correcta es entre 1,5 y 2,5."
+     "id": "g-interpreta-liq-1",
+     "text": "Problemas: está muy por debajo",
+     "correct": false
     },
     {
-     "id": "ft01c",
-     "text": "Falta de liquidez grave",
-     "correct": false,
-     "why": "Grave sería por debajo de 1."
+     "id": "g-interpreta-liq-2",
+     "text": "Precaución: está algo por debajo",
+     "correct": false
     },
     {
-     "id": "ft01d",
-     "text": "Exceso de liquidez",
-     "correct": false,
-     "why": "Exceso es por encima de 2,5."
+     "id": "g-interpreta-liq-3",
+     "text": "Exceso: recursos infrautilizados",
+     "correct": false
     }
-   ],
-   "explain": "La referencia es 1,5–2,5. Entre 1 y 1,5 es precaución; por debajo de 1, problemas; por encima de 2,5, infrautilización."
+   ]
   },
   {
-   "id": "ft02",
+   "id": "g-interpreta-tes",
    "type": "mc",
    "multi": false,
-   "text": "Disponibilidad = 0,69. ¿Qué indica?",
    "topic": "Liquidez",
    "points": 1,
+   "gen": "interpreta:tes",
+   "text": "Tramuntana tiene un ratio de tesorería de 0,30. ¿Cómo lo interpretas?",
+   "explain": "La referencia es 0,8–1,2. 0,30 está por debajo.",
    "options": [
     {
-     "id": "ft02a",
-     "text": "Demasiado dinero parado en caja (coste de oportunidad)",
+     "id": "g-interpreta-tes-0",
+     "text": "Problemas: está muy por debajo",
      "correct": true
     },
     {
-     "id": "ft02b",
-     "text": "Que faltan recursos para pagos inmediatos",
+     "id": "g-interpreta-tes-1",
+     "text": "Precaución: está algo por debajo",
      "correct": false
     },
     {
-     "id": "ft02c",
-     "text": "Que está dentro de la referencia",
+     "id": "g-interpreta-tes-2",
+     "text": "Correcto: está en equilibrio",
      "correct": false
     },
     {
-     "id": "ft02d",
-     "text": "Que la empresa está en quiebra técnica",
+     "id": "g-interpreta-tes-3",
+     "text": "Exceso: recursos infrautilizados",
      "correct": false
     }
-   ],
-   "explain": "La referencia es 0,2–0,4. Es el caso de Mercury Steam en la práctica 4: exceso de disponible."
+   ]
+  },
+  {
+   "id": "g-interpreta-dis",
+   "type": "mc",
+   "multi": false,
+   "topic": "Liquidez",
+   "points": 1,
+   "gen": "interpreta:dis",
+   "text": "Zorro Azul tiene un ratio de disponibilidad de 0,07. ¿Cómo lo interpretas?",
+   "explain": "La referencia es 0,2–0,4. 0,07 está por debajo.",
+   "options": [
+    {
+     "id": "g-interpreta-dis-0",
+     "text": "Problemas: está muy por debajo",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-dis-1",
+     "text": "Precaución: está algo por debajo",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-dis-2",
+     "text": "Correcto: está en equilibrio",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-dis-3",
+     "text": "Exceso: recursos infrautilizados",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-rfm",
+   "type": "mc",
+   "multi": false,
+   "topic": "Liquidez",
+   "points": 1,
+   "gen": "interpreta:rfm",
+   "text": "Tramuntana tiene un ratio de fondo de maniobra (sobre pasivo corriente) de 2,00. ¿Cómo lo interpretas?",
+   "explain": "La referencia es 0,5–1,5. 2,00 está por encima.",
+   "options": [
+    {
+     "id": "g-interpreta-rfm-0",
+     "text": "Exceso: recursos infrautilizados",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-rfm-1",
+     "text": "Problemas: está muy por debajo",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-rfm-2",
+     "text": "Precaución: está algo por debajo",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-rfm-3",
+     "text": "Correcto: está en equilibrio",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-liquidez",
+   "type": "mc",
+   "multi": false,
+   "topic": "Liquidez",
+   "points": 1,
+   "gen": "calcula:liquidez",
+   "text": "Activo corriente: 45.000 €. Pasivo corriente: 34.000 €. Pasivo no corriente: 25.500 €. ¿Ratio de liquidez?",
+   "explain": "45.000 / 34.000 = 1,32. El pasivo no corriente no entra.",
+   "options": [
+    {
+     "id": "g-calcula-liquidez-0",
+     "text": "1,32",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-liquidez-1",
+     "text": "0,76",
+     "correct": false,
+     "why": "Al revés: es activo corriente entre pasivo corriente."
+    },
+    {
+     "id": "g-calcula-liquidez-2",
+     "text": "1,92",
+     "correct": false
+    },
+    {
+     "id": "g-calcula-liquidez-3",
+     "text": "0,98",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-fondo",
+   "type": "mc",
+   "multi": false,
+   "topic": "Liquidez",
+   "points": 1,
+   "gen": "calcula:fondo",
+   "text": "Activo no corriente: 104.000 €. Activo corriente: 112.000 €. Pasivo corriente: 123.000 €. ¿Fondo de maniobra?",
+   "explain": "112.000 − 123.000 = −11.000 €. Es negativo: financia parte del activo a largo con deuda a corto.",
+   "options": [
+    {
+     "id": "g-calcula-fondo-0",
+     "text": "−11.000 €",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-fondo-1",
+     "text": "11.000 €",
+     "correct": false,
+     "why": "El orden es activo corriente menos pasivo corriente."
+    },
+    {
+     "id": "g-calcula-fondo-2",
+     "text": "−19.000 €",
+     "correct": false,
+     "why": "Has usado el activo NO corriente."
+    },
+    {
+     "id": "g-calcula-fondo-3",
+     "text": "235.000 €",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-dentro",
+   "type": "mc",
+   "multi": false,
+   "topic": "Liquidez",
+   "points": 1,
+   "gen": "dentro",
+   "text": "Cuatro estudios tienen este plazo medio de pago. ¿Cuál cumple la referencia?",
+   "explain": "La referencia es mayor que 30 días.",
+   "options": [
+    {
+     "id": "g-dentro-0",
+     "text": "36 días",
+     "correct": true
+    },
+    {
+     "id": "g-dentro-1",
+     "text": "7 días",
+     "correct": false
+    },
+    {
+     "id": "g-dentro-2",
+     "text": "11 días",
+     "correct": false
+    },
+    {
+     "id": "g-dentro-3",
+     "text": "21 días",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-cap",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "interpreta:cap",
+   "text": "Quimera Labs tiene un ratio de capitalización de 0,18. ¿Cómo lo interpretas?",
+   "explain": "La referencia es 0,4–0,5. 0,18 está por debajo.",
+   "options": [
+    {
+     "id": "g-interpreta-cap-0",
+     "text": "Descapitalizada: depende de la deuda",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-cap-1",
+     "text": "Capitalización algo baja: precaución",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-cap-2",
+     "text": "Capitalización correcta: equilibrio",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-cap-3",
+     "text": "Sobrecapitalizada: casi sin deuda",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-end",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "interpreta:end",
+   "text": "Quimera Labs: endeudamiento = 0,55. ¿Cómo lo valoras?",
+   "explain": "La referencia es 0,5–0,6.",
+   "options": [
+    {
+     "id": "g-interpreta-end-0",
+     "text": "Correcto: está entre 0,5 y 0,6",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-end-1",
+     "text": "Excesivo: debería ser menor que 0,4",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-end-2",
+     "text": "Bajo: debería superar 0,7",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-end-3",
+     "text": "Correcto: basta con que no llegue a 1",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-cal",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "interpreta:cal",
+   "text": "Quimera Labs: calidad de la deuda = 0,69. ¿Cómo lo valoras?",
+   "explain": "La referencia es menor que 0,3.",
+   "options": [
+    {
+     "id": "g-interpreta-cal-0",
+     "text": "Mala: demasiada deuda vence a corto",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-cal-1",
+     "text": "Buena: cuanto más alta, mejor",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-cal-2",
+     "text": "Buena: solo es mala si supera 1",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-cal-3",
+     "text": "Correcta: debe estar entre 0,3 y 0,9",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-gar",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "interpreta:gar",
+   "text": "Tramuntana tiene un ratio de garantía de 3,20. ¿Cómo lo interpretas?",
+   "explain": "La referencia es 1,5–2,5. 3,20 está por encima.",
+   "options": [
+    {
+     "id": "g-interpreta-gar-0",
+     "text": "Garantía muy alta: tiene muy poca deuda",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-gar-1",
+     "text": "Quiebra técnica: debe más de lo que tiene",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-gar-2",
+     "text": "Garantía baja: poca distancia a la quiebra",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-gar-3",
+     "text": "Garantía correcta: puede pagar sus deudas",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-gfv",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "interpreta:gfv",
+   "text": "Los gastos financieros de Zorro Azul son el 0,7 % de sus ventas. ¿Cómo los valoras?",
+   "explain": "Menos de 1,5 %: correctos. Entre 1,5 % y 2,5 %: precaución. Más de 2,5 %: excesivos.",
+   "options": [
+    {
+     "id": "g-interpreta-gfv-0",
+     "text": "Correctos: pesan poco sobre las ventas",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-gfv-1",
+     "text": "Precaución: conviene vigilarlos",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-gfv-2",
+     "text": "Excesivos: pesan demasiado",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-gfv-3",
+     "text": "Insuficientes: debería endeudarse más",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-cob",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "interpreta:cob",
+   "text": "Nube Roja: cobertura de gastos financieros = 4,0. ¿Cómo lo valoras?",
+   "explain": "La referencia es mayor que 10.",
+   "options": [
+    {
+     "id": "g-interpreta-cob-0",
+     "text": "Baja: debería superar 10",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-cob-1",
+     "text": "Buena: basta con superar 1",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-cob-2",
+     "text": "Buena: debería ser menor que 10",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-cob-3",
+     "text": "Baja: debería superar 50",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-dev",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "interpreta:dev",
+   "text": "Nube Roja: capacidad de devolución de préstamos = 0,22. ¿Cómo lo valoras?",
+   "explain": "La referencia es mayor que 0,5.",
+   "options": [
+    {
+     "id": "g-interpreta-dev-0",
+     "text": "Baja: debería superar 0,5",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-dev-1",
+     "text": "Buena: debería ser menor que 0,5",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-dev-2",
+     "text": "Buena: basta con que sea positiva",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-dev-3",
+     "text": "Baja: debería superar 5",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-capital",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "calcula:capital",
+   "text": "Activo: 190.000 €. Patrimonio neto: 97.000 €, de los que 9.000 € son subvenciones. ¿Capitalización?",
+   "explain": "(97.000 − 9.000) / 190.000 = 0,46. Referencia: 0,4–0,5.",
+   "options": [
+    {
+     "id": "g-calcula-capital-0",
+     "text": "0,46",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-capital-1",
+     "text": "0,51",
+     "correct": false,
+     "why": "Faltaba restar las subvenciones: fondos propios = patrimonio neto − subvenciones."
+    },
+    {
+     "id": "g-calcula-capital-2",
+     "text": "0,56",
+     "correct": false,
+     "why": "Las subvenciones se restan, no se suman."
+    },
+    {
+     "id": "g-calcula-capital-3",
+     "text": "0,95",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-calidad",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "calcula:calidad",
+   "text": "Pasivo corriente: 70.000 €. Pasivo no corriente: 126.000 €. ¿Calidad de la deuda?",
+   "explain": "70.000 / (70.000 + 126.000) = 0,36 → mala (referencia: menor que 0,3).",
+   "options": [
+    {
+     "id": "g-calcula-calidad-0",
+     "text": "0,36",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-calidad-1",
+     "text": "0,56",
+     "correct": false,
+     "why": "Se divide entre TODA la deuda (corto + largo)."
+    },
+    {
+     "id": "g-calcula-calidad-2",
+     "text": "0,64",
+     "correct": false,
+     "why": "Eso es la parte a largo plazo."
+    },
+    {
+     "id": "g-calcula-calidad-3",
+     "text": "0,51",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-coste",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "gen": "calcula:coste",
+   "text": "Préstamos a corto: 71.000 €. Préstamos a largo: 103.000 €. Proveedores: 11.000 €. Gastos financieros: 12.500 €. ¿Coste medio de la deuda?",
+   "explain": "12.500 / (71.000 + 103.000) = 7,2 %.",
+   "options": [
+    {
+     "id": "g-calcula-coste-0",
+     "text": "7,2 %",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-coste-1",
+     "text": "17,6 %",
+     "correct": false,
+     "why": "Faltan los préstamos a largo plazo."
+    },
+    {
+     "id": "g-calcula-coste-2",
+     "text": "12,1 %",
+     "correct": false,
+     "why": "Faltan los préstamos a corto plazo."
+    },
+    {
+     "id": "g-calcula-coste-3",
+     "text": "14,4 %",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-pmc",
+   "type": "mc",
+   "multi": false,
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "gen": "interpreta:pmc",
+   "text": "Zorro Azul: plazo medio de cobro = 21 días. ¿Cómo lo valoras?",
+   "explain": "La referencia es menor que 60 días.",
+   "options": [
+    {
+     "id": "g-interpreta-pmc-0",
+     "text": "Correcto: no llega a 60 días",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-pmc-1",
+     "text": "Largo: debería ser menor de 10 días",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-pmc-2",
+     "text": "Corto: debería pasar de 90 días",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-pmc-3",
+     "text": "Corto: conviene cobrar lo más tarde posible",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-interpreta-pmp",
+   "type": "mc",
+   "multi": false,
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "gen": "interpreta:pmp",
+   "text": "Faro Games: plazo medio de pago = 16 días. ¿Cómo lo valoras?",
+   "explain": "La referencia es mayor que 30 días.",
+   "options": [
+    {
+     "id": "g-interpreta-pmp-0",
+     "text": "Corto: debería pasar de 30 días",
+     "correct": true
+    },
+    {
+     "id": "g-interpreta-pmp-1",
+     "text": "Correcto: cuanto antes pague, mejor",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-pmp-2",
+     "text": "Correcto: no debe pasar de 30 días",
+     "correct": false
+    },
+    {
+     "id": "g-interpreta-pmp-3",
+     "text": "Largo: debería ser menor de 5 días",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-cobro",
+   "type": "mc",
+   "multi": false,
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "gen": "calcula:cobro",
+   "text": "Ventas: 220.000 €. Clientes: 52.000 €. ¿Plazo medio de cobro?",
+   "explain": "365 · 52.000 / 220.000 = 86 días. Referencia: menos de 60 → largo.",
+   "options": [
+    {
+     "id": "g-calcula-cobro-0",
+     "text": "86 días",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-cobro-1",
+     "text": "4 días",
+     "correct": false,
+     "why": "Eso es la rotación de clientes (ventas / clientes)."
+    },
+    {
+     "id": "g-calcula-cobro-2",
+     "text": "124 días",
+     "correct": false
+    },
+    {
+     "id": "g-calcula-cobro-3",
+     "text": "52 días",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-pago",
+   "type": "mc",
+   "multi": false,
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "gen": "calcula:pago",
+   "text": "Ventas: 780.000 €. Compras: 320.000 €. Proveedores: 78.000 €. ¿Plazo medio de pago?",
+   "explain": "365 · 78.000 / 320.000 = 89 días. Referencia: más de 30 → correcto.",
+   "options": [
+    {
+     "id": "g-calcula-pago-0",
+     "text": "89 días",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-pago-1",
+     "text": "37 días",
+     "correct": false,
+     "why": "Has dividido entre las ventas. Los proveedores van con las compras."
+    },
+    {
+     "id": "g-calcula-pago-2",
+     "text": "137 días",
+     "correct": false
+    },
+    {
+     "id": "g-calcula-pago-3",
+     "text": "4 días",
+     "correct": false,
+     "why": "Eso es una rotación, no un plazo."
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-liberar",
+   "type": "mc",
+   "multi": false,
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "gen": "calcula:liberar",
+   "text": "Ventas: 340.000 €. Clientes: 76.400 €, que son 82 días de cobro. Si baja el cobro a 60 días, ¿cuánto dinero libera?",
+   "explain": "A 60 días, los clientes serían 340.000 · 60 / 365 ≈ 56.000 €. Libera 76.400 − 56.000. Es una cifra perfecta para una recomendación concreta.",
+   "options": [
+    {
+     "id": "g-calcula-liberar-0",
+     "text": "Unos 21.000 €",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-liberar-1",
+     "text": "Unos 56.000 €",
+     "correct": false,
+     "why": "Eso es lo que quedaría en clientes. Lo liberado es la diferencia."
+    },
+    {
+     "id": "g-calcula-liberar-2",
+     "text": "Unos 76.000 €",
+     "correct": false,
+     "why": "Libera la diferencia, no todo: aún tendría 60 días por cobrar."
+    },
+    {
+     "id": "g-calcula-liberar-3",
+     "text": "Unos 37.000 €",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-vertical",
+   "type": "mc",
+   "multi": false,
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "gen": "calcula:vertical",
+   "text": "Total activo: 510.000 €. Clientes: 32.000 €, dentro de un grupo que suma 182.000 €. ¿Peso en el análisis vertical?",
+   "explain": "32.000 / 510.000 = 6,3 %.",
+   "options": [
+    {
+     "id": "g-calcula-vertical-0",
+     "text": "6,3 %",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-vertical-1",
+     "text": "17,6 %",
+     "correct": false,
+     "why": "Se divide entre el TOTAL del activo, no entre su grupo."
+    },
+    {
+     "id": "g-calcula-vertical-2",
+     "text": "35,7 %",
+     "correct": false,
+     "why": "Ese es el peso del grupo entero."
+    },
+    {
+     "id": "g-calcula-vertical-3",
+     "text": "8,2 %",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-horizontal",
+   "type": "mc",
+   "multi": false,
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "gen": "calcula:horizontal",
+   "text": "Los costes variables pasan de 184.000 € a 340.000 €. ¿Variación horizontal?",
+   "explain": "(340.000 − 184.000) / 184.000 = +84,8 %.",
+   "options": [
+    {
+     "id": "g-calcula-horizontal-0",
+     "text": "+84,8 %",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-horizontal-1",
+     "text": "+45,9 %",
+     "correct": false,
+     "why": "Has dividido entre el año nuevo. Se divide entre el antiguo."
+    },
+    {
+     "id": "g-calcula-horizontal-2",
+     "text": "−84,8 %",
+     "correct": false,
+     "why": "El signo está al revés: año nuevo menos año antiguo."
+    },
+    {
+     "id": "g-calcula-horizontal-3",
+     "text": "+184,8 %",
+     "correct": false,
+     "why": "Falta restar 100 %: eso es nuevo / antiguo."
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-peso",
+   "type": "mc",
+   "multi": false,
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "gen": "calcula:peso",
+   "text": "Año anterior: clientes 42.000 €, activo 210.000 €. Año actual: clientes 67.000 €, activo 280.000 €. ¿Cuánto cambia el PESO de los clientes?",
+   "explain": "23,9 % − 20,0 % = +3,9 puntos porcentuales.",
+   "options": [
+    {
+     "id": "g-calcula-peso-0",
+     "text": "+3,9 puntos",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-peso-1",
+     "text": "+59,5 puntos",
+     "correct": false,
+     "why": "Esa es la variación horizontal, no el cambio de peso."
+    },
+    {
+     "id": "g-calcula-peso-2",
+     "text": "−3,9 puntos",
+     "correct": false
+    },
+    {
+     "id": "g-calcula-peso-3",
+     "text": "+6,3 puntos",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-lectura",
+   "type": "mc",
+   "multi": false,
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "gen": "calcula:lectura",
+   "text": "Las ventas crecen un 36 % y los costes variables un 79 %. ¿Qué pasa con el margen bruto sobre ventas?",
+   "explain": "Lo que cuenta es quién crece más deprisa.",
+   "options": [
+    {
+     "id": "g-calcula-lectura-0",
+     "text": "Baja: los costes crecen más que las ventas",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-lectura-1",
+     "text": "Sube: las ventas también han crecido",
+     "correct": false
+    },
+    {
+     "id": "g-calcula-lectura-2",
+     "text": "No cambia: los dos han crecido a la vez",
+     "correct": false
+    },
+    {
+     "id": "g-calcula-lectura-3",
+     "text": "No cambia: solo depende del precio de venta",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-pmu",
+   "type": "mc",
+   "multi": false,
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "gen": "calcula:pmu",
+   "text": "Costes fijos: 323.200 €. Precio: 53 €. Coste variable por copia: 21 €. ¿Cuántas copias para no perder?",
+   "explain": "323.200 / (53 − 21) = 10.100 copias.",
+   "options": [
+    {
+     "id": "g-calcula-pmu-0",
+     "text": "10.100",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-pmu-1",
+     "text": "6.098",
+     "correct": false,
+     "why": "Has dividido entre el precio. Es entre el margen (precio − coste variable)."
+    },
+    {
+     "id": "g-calcula-pmu-2",
+     "text": "15.390",
+     "correct": false,
+     "why": "Has dividido entre el coste variable."
+    },
+    {
+     "id": "g-calcula-pmu-3",
+     "text": "4.368",
+     "correct": false,
+     "why": "El coste variable se resta, no se suma."
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-pme",
+   "type": "mc",
+   "multi": false,
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "gen": "calcula:pme",
+   "text": "Ventas: 260.000 €. Costes variables: 30 % de las ventas. Costes fijos: 133.000 €. ¿Punto muerto?",
+   "explain": "Margen = 70 %. 133.000 / 0,70 = 190.000 €. Cobertura = 1,37.",
+   "options": [
+    {
+     "id": "g-calcula-pme-0",
+     "text": "190.000 €",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-pme-1",
+     "text": "93.100 €",
+     "correct": false,
+     "why": "Se divide entre el margen, no se multiplica."
+    },
+    {
+     "id": "g-calcula-pme-2",
+     "text": "443.333 €",
+     "correct": false,
+     "why": "Has dividido entre los costes variables. El margen es lo que queda."
+    },
+    {
+     "id": "g-calcula-pme-3",
+     "text": "211.000 €",
+     "correct": false,
+     "why": "Eso es la suma de costes, no el punto muerto."
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-pmo",
+   "type": "mc",
+   "multi": false,
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "gen": "calcula:pmo",
+   "text": "Costes fijos: 152.000 €. Margen de contribución: 50 %. Otros ingresos de explotación: 57.000 €. ¿Punto muerto contando los otros ingresos?",
+   "explain": "(152.000 − 57.000) / 0,50 = 190.000 €.",
+   "options": [
+    {
+     "id": "g-calcula-pmo-0",
+     "text": "190.000 €",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-pmo-1",
+     "text": "304.000 €",
+     "correct": false,
+     "why": "Ese es sin los otros ingresos: réstalos a los costes fijos."
+    },
+    {
+     "id": "g-calcula-pmo-2",
+     "text": "418.000 €",
+     "correct": false,
+     "why": "Los otros ingresos se restan, no se suman."
+    },
+    {
+     "id": "g-calcula-pmo-3",
+     "text": "247.000 €",
+     "correct": false,
+     "why": "Réstalos a los costes fijos ANTES de dividir."
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-cobertura",
+   "type": "mc",
+   "multi": false,
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "gen": "calcula:cobertura",
+   "text": "Ventas: 177.000 €. Punto muerto: 124.000 €. ¿Qué concluyes?",
+   "explain": "Cobertura = 177.000 / 124.000 = 1,43.",
+   "options": [
+    {
+     "id": "g-calcula-cobertura-0",
+     "text": "Cubre costes y vende un 43 % más del mínimo",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-cobertura-1",
+     "text": "No cubre costes: vende un 43 % menos del mínimo",
+     "correct": false,
+     "why": "Compara: cobertura = ventas / punto muerto."
+    },
+    {
+     "id": "g-calcula-cobertura-2",
+     "text": "Cubre costes y gana un 43 % sobre sus ventas",
+     "correct": false
+    },
+    {
+     "id": "g-calcula-cobertura-3",
+     "text": "Está justo en equilibrio: ni gana ni pierde",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-roa",
+   "type": "mc",
+   "multi": false,
+   "topic": "Rentabilidad",
+   "points": 1,
+   "gen": "calcula:roa",
+   "text": "BAII: 12.800 €. Activo: 360.000 €. Ventas: 109.000 €. ¿Rendimiento económico (ROA)?",
+   "explain": "12.800 / 360.000 = 3,6 % = margen (11,7 %) × rotación (0,30).",
+   "options": [
+    {
+     "id": "g-calcula-roa-0",
+     "text": "3,6 %",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-roa-1",
+     "text": "11,7 %",
+     "correct": false,
+     "why": "Eso es el margen económico. El ROA divide entre el activo."
+    },
+    {
+     "id": "g-calcula-roa-2",
+     "text": "30,3 %",
+     "correct": false,
+     "why": "Eso es la rotación."
+    },
+    {
+     "id": "g-calcula-roa-3",
+     "text": "5,0 %",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-roe",
+   "type": "mc",
+   "multi": false,
+   "topic": "Rentabilidad",
+   "points": 1,
+   "gen": "calcula:roe",
+   "text": "Beneficio neto: 7.400 €. Capital social: 24.000 €. Patrimonio neto: 142.000 €, con 17.000 € de subvenciones. ¿ROE?",
+   "explain": "Fondos propios = 125.000 €. 7.400 / 125.000 = 5,9 %.",
+   "options": [
+    {
+     "id": "g-calcula-roe-0",
+     "text": "5,9 %",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-roe-1",
+     "text": "30,8 %",
+     "correct": false,
+     "why": "Has usado solo el capital social. Son los fondos propios."
+    },
+    {
+     "id": "g-calcula-roe-2",
+     "text": "5,2 %",
+     "correct": false,
+     "why": "Faltaba restar las subvenciones."
+    },
+    {
+     "id": "g-calcula-roe-3",
+     "text": "8,9 %",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-calcula-autofin",
+   "type": "mc",
+   "multi": false,
+   "topic": "Rentabilidad",
+   "points": 1,
+   "gen": "calcula:autofin",
+   "text": "Beneficio neto: 87.000 €. Amortizaciones: 37.000 €. Dividendos: 21.000 €. ¿Autofinanciación?",
+   "explain": "87.000 + 37.000 − 21.000 = 103.000 €.",
+   "options": [
+    {
+     "id": "g-calcula-autofin-0",
+     "text": "103.000 €",
+     "correct": true
+    },
+    {
+     "id": "g-calcula-autofin-1",
+     "text": "66.000 €",
+     "correct": false,
+     "why": "Faltan las amortizaciones: son gasto, pero no salida de dinero."
+    },
+    {
+     "id": "g-calcula-autofin-2",
+     "text": "124.000 €",
+     "correct": false,
+     "why": "Faltaba restar los dividendos."
+    },
+    {
+     "id": "g-calcula-autofin-3",
+     "text": "29.000 €",
+     "correct": false,
+     "why": "Las amortizaciones se suman."
+    }
+   ]
+  },
+  {
+   "id": "g-problema-cobro",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "problema:cobro",
+   "text": "Quimera Labs. Plazo de cobro: 116 días (sector 50). Disponibilidad: 0,07 (sector 0,32). Clientes: 52.000 €.\n¿Cuál es el problema principal?",
+   "explain": "La disponibilidad es 0,07, muy por debajo del mínimo recomendado (0,2), debido a que tiene 52.000 € de clientes sin cobrar, y puede tener problemas con sus pagos inmediatos.",
+   "options": [
+    {
+     "id": "g-problema-cobro-0",
+     "text": "Cobra tarde y se queda sin caja",
+     "correct": true
+    },
+    {
+     "id": "g-problema-cobro-1",
+     "text": "Sus costes variables son demasiado altos",
+     "correct": false
+    },
+    {
+     "id": "g-problema-cobro-2",
+     "text": "Sus costes fijos son demasiado altos",
+     "correct": false
+    },
+    {
+     "id": "g-problema-cobro-3",
+     "text": "Tiene pocos fondos propios y depende de la deuda",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-problema-exceso",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "problema:exceso",
+   "text": "Faro Games. Liquidez: 3,71 (sector 1,9). Disponibilidad: 1,29 (sector 0,3). Disponible: 82.000 €.\n¿Cuál es el problema principal?",
+   "explain": "La disponibilidad es 1,29, muy por encima de lo recomendado (0,2–0,4), debido a que acumula 82.000 € en caja, lo que provoca un coste de oportunidad.",
+   "options": [
+    {
+     "id": "g-problema-exceso-0",
+     "text": "Tiene demasiado dinero parado",
+     "correct": true
+    },
+    {
+     "id": "g-problema-exceso-1",
+     "text": "Su deuda vence a corto plazo y es cara",
+     "correct": false
+    },
+    {
+     "id": "g-problema-exceso-2",
+     "text": "Cobra tarde y se queda sin caja",
+     "correct": false
+    },
+    {
+     "id": "g-problema-exceso-3",
+     "text": "Sus costes variables son demasiado altos",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-problema-corto",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "problema:corto",
+   "text": "Cobalto Studio. Calidad de la deuda: 0,74 (sector 0,28). Gastos financieros: 4,4 % de las ventas (sector 1,3 %). Préstamos a corto: 92.000 €.\n¿Cuál es el problema principal?",
+   "explain": "La calidad de la deuda es 0,74, muy por encima del máximo recomendado (0,3), debido a que tiene 92.000 € de préstamos a corto plazo, y le puede costar devolverlos a tiempo.",
+   "options": [
+    {
+     "id": "g-problema-corto-0",
+     "text": "Su deuda vence a corto plazo y es cara",
+     "correct": true
+    },
+    {
+     "id": "g-problema-corto-1",
+     "text": "Paga a sus proveedores demasiado pronto",
+     "correct": false
+    },
+    {
+     "id": "g-problema-corto-2",
+     "text": "Vende poco para los activos que tiene",
+     "correct": false
+    },
+    {
+     "id": "g-problema-corto-3",
+     "text": "Sus costes variables son demasiado altos",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-problema-capital",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "problema:capital",
+   "text": "Lumen Forge. Capitalización: 0,13 (sector 0,46). Endeudamiento: 0,85 (sector 0,52). Dividendos repartidos: 69.000 €.\n¿Cuál es el problema principal?",
+   "explain": "La capitalización es 0,13, por debajo de lo recomendado (0,4–0,5), debido, en parte, a que ha repartido 69.000 € en dividendos, y eso hace que dependa de los acreedores.",
+   "options": [
+    {
+     "id": "g-problema-capital-0",
+     "text": "Tiene pocos fondos propios y depende de la deuda",
+     "correct": true
+    },
+    {
+     "id": "g-problema-capital-1",
+     "text": "Sus costes fijos son demasiado altos",
+     "correct": false
+    },
+    {
+     "id": "g-problema-capital-2",
+     "text": "Sus costes variables son demasiado altos",
+     "correct": false
+    },
+    {
+     "id": "g-problema-capital-3",
+     "text": "Vende poco para los activos que tiene",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-problema-margen",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "problema:margen",
+   "text": "Faro Games. Margen bruto: 48 % de las ventas (sector 71 %). Gastos de personal: 30 % (sector 31 %). Cobertura del punto muerto: 0,81.\n¿Cuál es el problema principal?",
+   "explain": "El margen bruto es el 48 % de las ventas, muy por debajo del sector (71 %), debido a que los costes variables se llevan el 52 %, y por eso no llega a cubrir sus costes fijos.",
+   "options": [
+    {
+     "id": "g-problema-margen-0",
+     "text": "Sus costes variables son demasiado altos",
+     "correct": true
+    },
+    {
+     "id": "g-problema-margen-1",
+     "text": "Cobra tarde y se queda sin caja",
+     "correct": false
+    },
+    {
+     "id": "g-problema-margen-2",
+     "text": "Su deuda vence a corto plazo y es cara",
+     "correct": false
+    },
+    {
+     "id": "g-problema-margen-3",
+     "text": "Tiene pocos fondos propios y depende de la deuda",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-problema-fijos",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "problema:fijos",
+   "text": "Nube Roja. Margen bruto: 71 % de las ventas (sector 71 %). Gastos de personal: 55 % (sector 40 %). Cobertura del punto muerto: 0,91.\n¿Cuál es el problema principal?",
+   "explain": "La cobertura del punto muerto es 0,91, por debajo del mínimo para no perder (1), debido a que el personal pesa el 55 % de las ventas, y solo evitaría pérdidas con otros ingresos.",
+   "options": [
+    {
+     "id": "g-problema-fijos-0",
+     "text": "Sus costes fijos son demasiado altos",
+     "correct": true
+    },
+    {
+     "id": "g-problema-fijos-1",
+     "text": "Tiene pocos fondos propios y depende de la deuda",
+     "correct": false
+    },
+    {
+     "id": "g-problema-fijos-2",
+     "text": "Tiene demasiado dinero parado",
+     "correct": false
+    },
+    {
+     "id": "g-problema-fijos-3",
+     "text": "Cobra tarde y se queda sin caja",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-problema-rotacion",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "problema:rotacion",
+   "text": "Zorro Azul. Rotación del activo: 0,48 (sector 1,10). Margen económico: 27 % (sector 16 %). ROA: 12,9 % (sector 17,6 %).\n¿Cuál es el problema principal?",
+   "explain": "El ROA es 12,9 %, por debajo del sector (17,6 %), debido a que su rotación es baja (0,48 frente a 1,10), lo que implica que tiene activos infrautilizados.",
+   "options": [
+    {
+     "id": "g-problema-rotacion-0",
+     "text": "Vende poco para los activos que tiene",
+     "correct": true
+    },
+    {
+     "id": "g-problema-rotacion-1",
+     "text": "Paga a sus proveedores demasiado pronto",
+     "correct": false
+    },
+    {
+     "id": "g-problema-rotacion-2",
+     "text": "Tiene pocos fondos propios y depende de la deuda",
+     "correct": false
+    },
+    {
+     "id": "g-problema-rotacion-3",
+     "text": "Su deuda vence a corto plazo y es cara",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-problema-pago",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "problema:pago",
+   "text": "Tramuntana. Plazo de pago: 11 días (sector 42). Plazo de cobro: 45 días (sector 46). Proveedores: 23.000 €.\n¿Cuál es el problema principal?",
+   "explain": "El plazo medio de pago es de 11 días, por debajo de lo recomendado (más de 30), debido a que apenas usa el crédito de proveedores (23.000 €), y necesita financiar los 34 días que faltan hasta cobrar.",
+   "options": [
+    {
+     "id": "g-problema-pago-0",
+     "text": "Paga a sus proveedores demasiado pronto",
+     "correct": true
+    },
+    {
+     "id": "g-problema-pago-1",
+     "text": "Sus costes fijos son demasiado altos",
+     "correct": false
+    },
+    {
+     "id": "g-problema-pago-2",
+     "text": "Vende poco para los activos que tiene",
+     "correct": false
+    },
+    {
+     "id": "g-problema-pago-3",
+     "text": "Sus costes variables son demasiado altos",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-frase-cobro",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "frase:cobro",
+   "text": "Marea Studio. Plazo de cobro: 111 días (sector 50). Disponibilidad: 0,11 (sector 0,32). Clientes: 83.000 €.\n¿Qué conclusión está bien razonada?",
+   "explain": "Una buena conclusión: dato, referencia, causa y consecuencia, y todo coherente con las cifras.",
+   "options": [
+    {
+     "id": "g-frase-cobro-0",
+     "text": "La disponibilidad es 0,11, muy por debajo del mínimo recomendado (0,2), debido a que tiene 83.000 € de clientes sin cobrar y puede tener problemas con sus pagos inmediatos.",
+     "correct": true
+    },
+    {
+     "id": "g-frase-cobro-1",
+     "text": "La disponibilidad es 0,11, por encima del máximo recomendado (0,05), debido a que tiene 83.000 € de clientes sin cobrar y tiene dinero parado que podría invertir.",
+     "correct": false,
+     "why": "La referencia está mal y por eso el diagnóstico sale al revés."
+    },
+    {
+     "id": "g-frase-cobro-2",
+     "text": "La disponibilidad es 0,11, muy por debajo del mínimo recomendado (0,2), debido a que cobra a sus clientes demasiado pronto y puede tener problemas con sus pagos inmediatos.",
+     "correct": false,
+     "why": "La causa no cuadra con los datos del enunciado."
+    },
+    {
+     "id": "g-frase-cobro-3",
+     "text": "La disponibilidad es 0,11, una cifra distinta a la del sector, así que la empresa tiene que mejorar este ratio lo antes posible para estar en una situación mejor que la actual.",
+     "correct": false,
+     "why": "No dice la referencia ni la causa, y «mejorar» no es concreto."
+    }
+   ]
+  },
+  {
+   "id": "g-frase-exceso",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "frase:exceso",
+   "text": "Ocho Bits. Liquidez: 4,21 (sector 1,9). Disponibilidad: 1,16 (sector 0,3). Disponible: 210.000 €.\n¿Qué conclusión está bien razonada?",
+   "explain": "Una buena conclusión: dato, referencia, causa y consecuencia, y todo coherente con las cifras.",
+   "options": [
+    {
+     "id": "g-frase-exceso-0",
+     "text": "La disponibilidad es 1,16, muy por encima de lo recomendado (0,2–0,4), debido a que acumula 210.000 € en caja, lo que provoca un coste de oportunidad.",
+     "correct": true
+    },
+    {
+     "id": "g-frase-exceso-1",
+     "text": "La disponibilidad es 1,16, muy por debajo de lo recomendado (2–3), debido a que acumula 210.000 € en caja y puede tener impagos a corto plazo.",
+     "correct": false,
+     "why": "La referencia está mal y por eso el diagnóstico sale al revés."
+    },
+    {
+     "id": "g-frase-exceso-2",
+     "text": "La disponibilidad es 1,16, muy por encima de lo recomendado (0,2–0,4), debido a que cobra tarde y no tiene caja, lo que provoca un coste de oportunidad.",
+     "correct": false,
+     "why": "La causa no cuadra con los datos del enunciado."
+    },
+    {
+     "id": "g-frase-exceso-3",
+     "text": "La disponibilidad es 1,16, una cifra distinta a la del sector, así que la empresa tiene que mejorar este ratio lo antes posible para estar en una situación mejor que la actual.",
+     "correct": false,
+     "why": "No dice la referencia ni la causa, y «mejorar» no es concreto."
+    }
+   ]
+  },
+  {
+   "id": "g-frase-corto",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "frase:corto",
+   "text": "Pixel Norte. Calidad de la deuda: 0,70 (sector 0,28). Gastos financieros: 5,5 % de las ventas (sector 1,3 %). Préstamos a corto: 131.000 €.\n¿Qué conclusión está bien razonada?",
+   "explain": "Una buena conclusión: dato, referencia, causa y consecuencia, y todo coherente con las cifras.",
+   "options": [
+    {
+     "id": "g-frase-corto-0",
+     "text": "La calidad de la deuda es 0,70, muy por encima del máximo recomendado (0,3), debido a que tiene 131.000 € de préstamos a corto plazo y le puede costar devolverlos a tiempo.",
+     "correct": true
+    },
+    {
+     "id": "g-frase-corto-1",
+     "text": "La calidad de la deuda es 0,70, muy por encima del mínimo recomendado (0,3), debido a que tiene 131.000 € de préstamos a corto plazo y es una deuda cómoda y de buena calidad.",
+     "correct": false,
+     "why": "La referencia está mal y por eso el diagnóstico sale al revés."
+    },
+    {
+     "id": "g-frase-corto-2",
+     "text": "La calidad de la deuda es 0,70, muy por encima del máximo recomendado (0,3), debido a que casi toda su deuda es a largo plazo y le puede costar devolverlos a tiempo.",
+     "correct": false,
+     "why": "La causa no cuadra con los datos del enunciado."
+    },
+    {
+     "id": "g-frase-corto-3",
+     "text": "La calidad de la deuda es 0,70, una cifra distinta a la del sector, así que la empresa tiene que mejorar este ratio lo antes posible para estar en una situación mejor que la actual.",
+     "correct": false,
+     "why": "No dice la referencia ni la causa, y «mejorar» no es concreto."
+    }
+   ]
+  },
+  {
+   "id": "g-frase-capital",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "frase:capital",
+   "text": "Marea Studio. Capitalización: 0,16 (sector 0,46). Endeudamiento: 0,78 (sector 0,52). Dividendos repartidos: 83.000 €.\n¿Qué conclusión está bien razonada?",
+   "explain": "Una buena conclusión: dato, referencia, causa y consecuencia, y todo coherente con las cifras.",
+   "options": [
+    {
+     "id": "g-frase-capital-0",
+     "text": "La capitalización es 0,16, por debajo de lo recomendado (0,4–0,5), debido, en parte, a que ha repartido 83.000 € en dividendos y eso hace que dependa de los acreedores.",
+     "correct": true
+    },
+    {
+     "id": "g-frase-capital-1",
+     "text": "La capitalización es 0,16, por encima de lo recomendado (0,05–0,1), debido, en parte, a que ha repartido 83.000 € en dividendos y por eso puede endeudarse mucho más.",
+     "correct": false,
+     "why": "La referencia está mal y por eso el diagnóstico sale al revés."
+    },
+    {
+     "id": "g-frase-capital-2",
+     "text": "La capitalización es 0,16, por debajo de lo recomendado (0,4–0,5), debido a que casi no utiliza financiación ajena y eso hace que dependa de los acreedores.",
+     "correct": false,
+     "why": "La causa no cuadra con los datos del enunciado."
+    },
+    {
+     "id": "g-frase-capital-3",
+     "text": "La capitalización es 0,16, una cifra distinta a la del sector, así que la empresa tiene que mejorar este ratio lo antes posible para estar en una situación mejor que la actual.",
+     "correct": false,
+     "why": "No dice la referencia ni la causa, y «mejorar» no es concreto."
+    }
+   ]
+  },
+  {
+   "id": "g-frase-margen",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "frase:margen",
+   "text": "Ocho Bits. Margen bruto: 47 % de las ventas (sector 71 %). Gastos de personal: 30 % (sector 31 %). Cobertura del punto muerto: 0,82.\n¿Qué conclusión está bien razonada?",
+   "explain": "Una buena conclusión: dato, referencia, causa y consecuencia, y todo coherente con las cifras.",
+   "options": [
+    {
+     "id": "g-frase-margen-0",
+     "text": "El margen bruto es el 47 % de las ventas, muy por debajo del sector (71 %), debido a que los costes variables se llevan el 53 % y por eso no llega a cubrir sus costes fijos.",
+     "correct": true
+    },
+    {
+     "id": "g-frase-margen-1",
+     "text": "El margen bruto es el 47 % de las ventas, muy por encima de lo habitual (30 %), debido a que los costes variables se llevan el 53 % y por eso cubre sus costes fijos de sobra.",
+     "correct": false,
+     "why": "La referencia está mal y por eso el diagnóstico sale al revés."
+    },
+    {
+     "id": "g-frase-margen-2",
+     "text": "El margen bruto es el 47 % de las ventas, muy por debajo del sector (71 %), debido a que los gastos de personal son demasiado altos y por eso no llega a cubrir sus costes fijos.",
+     "correct": false,
+     "why": "La causa no cuadra con los datos del enunciado."
+    },
+    {
+     "id": "g-frase-margen-3",
+     "text": "El margen bruto es el 47 % de las ventas, una cifra distinta a la del sector, así que la empresa tiene que mejorar este ratio lo antes posible para estar en una situación mejor que la actual.",
+     "correct": false,
+     "why": "No dice la referencia ni la causa, y «mejorar» no es concreto."
+    }
+   ]
+  },
+  {
+   "id": "g-frase-fijos",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "frase:fijos",
+   "text": "Nube Roja. Margen bruto: 71 % de las ventas (sector 71 %). Gastos de personal: 53 % (sector 40 %). Cobertura del punto muerto: 0,80.\n¿Qué conclusión está bien razonada?",
+   "explain": "Una buena conclusión: dato, referencia, causa y consecuencia, y todo coherente con las cifras.",
+   "options": [
+    {
+     "id": "g-frase-fijos-0",
+     "text": "La cobertura del punto muerto es 0,80, por debajo del mínimo para no perder (1), debido a que el personal pesa el 53 % de las ventas y solo evitaría pérdidas con otros ingresos.",
+     "correct": true
+    },
+    {
+     "id": "g-frase-fijos-1",
+     "text": "La cobertura del punto muerto es 0,80, por encima del mínimo para no perder (0,5), debido a que el personal pesa el 53 % de las ventas y tiene un colchón cómodo sin otros ingresos.",
+     "correct": false,
+     "why": "La referencia está mal y por eso el diagnóstico sale al revés."
+    },
+    {
+     "id": "g-frase-fijos-2",
+     "text": "La cobertura del punto muerto es 0,80, por debajo del mínimo para no perder (1), debido a que su margen bruto es inferior al del sector y solo evitaría pérdidas con otros ingresos.",
+     "correct": false,
+     "why": "La causa no cuadra con los datos del enunciado."
+    },
+    {
+     "id": "g-frase-fijos-3",
+     "text": "La cobertura del punto muerto es 0,80, una cifra distinta a la del sector, así que la empresa tiene que mejorar este ratio lo antes posible para estar en una situación mejor que la actual.",
+     "correct": false,
+     "why": "No dice la referencia ni la causa, y «mejorar» no es concreto."
+    }
+   ]
+  },
+  {
+   "id": "g-frase-rotacion",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "frase:rotacion",
+   "text": "Marea Studio. Rotación del activo: 0,36 (sector 1,10). Margen económico: 28 % (sector 16 %). ROA: 9,9 % (sector 17,6 %).\n¿Qué conclusión está bien razonada?",
+   "explain": "Una buena conclusión: dato, referencia, causa y consecuencia, y todo coherente con las cifras.",
+   "options": [
+    {
+     "id": "g-frase-rotacion-0",
+     "text": "El ROA es 9,9 %, por debajo del sector (17,6 %), debido a que su rotación es baja (0,36 frente a 1,10), lo que implica que tiene activos infrautilizados.",
+     "correct": true
+    },
+    {
+     "id": "g-frase-rotacion-1",
+     "text": "El ROA es 9,9 %, por encima de la referencia general (5 %), debido a que su rotación es baja (0,36 frente a 1,10), lo que implica que aprovecha muy bien sus activos.",
+     "correct": false,
+     "why": "La referencia está mal y por eso el diagnóstico sale al revés."
+    },
+    {
+     "id": "g-frase-rotacion-2",
+     "text": "El ROA es 9,9 %, por debajo del sector (17,6 %), debido a que su margen económico es inferior al del sector, lo que implica que tiene activos infrautilizados.",
+     "correct": false,
+     "why": "La causa no cuadra con los datos del enunciado."
+    },
+    {
+     "id": "g-frase-rotacion-3",
+     "text": "El ROA es 9,9 %, una cifra distinta a la del sector, así que la empresa tiene que mejorar este ratio lo antes posible para estar en una situación mejor que la actual.",
+     "correct": false,
+     "why": "No dice la referencia ni la causa, y «mejorar» no es concreto."
+    }
+   ]
+  },
+  {
+   "id": "g-frase-pago",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "frase:pago",
+   "text": "Marea Studio. Plazo de pago: 15 días (sector 42). Plazo de cobro: 45 días (sector 46). Proveedores: 10.000 €.\n¿Qué conclusión está bien razonada?",
+   "explain": "Una buena conclusión: dato, referencia, causa y consecuencia, y todo coherente con las cifras.",
+   "options": [
+    {
+     "id": "g-frase-pago-0",
+     "text": "El plazo medio de pago es de 15 días, por debajo de lo recomendado (más de 30), debido a que apenas usa el crédito de proveedores (10.000 €) y necesita financiar los 30 días que faltan hasta cobrar.",
+     "correct": true
+    },
+    {
+     "id": "g-frase-pago-1",
+     "text": "El plazo medio de pago es de 15 días, dentro de lo recomendado (menos de 30), debido a que apenas usa el crédito de proveedores (10.000 €) y así los proveedores financian toda su actividad.",
+     "correct": false,
+     "why": "La referencia está mal y por eso el diagnóstico sale al revés."
+    },
+    {
+     "id": "g-frase-pago-2",
+     "text": "El plazo medio de pago es de 15 días, por debajo de lo recomendado (más de 30), debido a que apura al máximo el crédito de proveedores y necesita financiar los 30 días que faltan hasta cobrar.",
+     "correct": false,
+     "why": "La causa no cuadra con los datos del enunciado."
+    },
+    {
+     "id": "g-frase-pago-3",
+     "text": "El plazo medio de pago es de 15 días, una cifra distinta a la del sector, así que la empresa tiene que mejorar este ratio lo antes posible para estar en una situación mejor que la actual.",
+     "correct": false,
+     "why": "No dice la referencia ni la causa, y «mejorar» no es concreto."
+    }
+   ]
+  },
+  {
+   "id": "g-falta-cobro",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "falta:cobro",
+   "text": "Un compañero escribe: «La disponibilidad es 0,07, muy por debajo del mínimo recomendado (0,2), debido a que tiene 77.000 € de clientes sin cobrar.»\n¿Qué le falta a esta conclusión?",
+   "explain": "Completa sería: «La disponibilidad es 0,07, muy por debajo del mínimo recomendado (0,2), debido a que tiene 77.000 € de clientes sin cobrar y puede tener problemas con sus pagos inmediatos.»",
+   "options": [
+    {
+     "id": "g-falta-cobro-0",
+     "text": "La consecuencia",
+     "correct": true
+    },
+    {
+     "id": "g-falta-cobro-1",
+     "text": "El dato",
+     "correct": false
+    },
+    {
+     "id": "g-falta-cobro-2",
+     "text": "La referencia",
+     "correct": false
+    },
+    {
+     "id": "g-falta-cobro-3",
+     "text": "La causa",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-falta-exceso",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "falta:exceso",
+   "text": "Un compañero escribe: «La disponibilidad es 1,38, debido a que acumula 228.000 € en caja, lo que provoca un coste de oportunidad.»\n¿Qué le falta a esta conclusión?",
+   "explain": "Completa sería: «La disponibilidad es 1,38, muy por encima de lo recomendado (0,2–0,4), debido a que acumula 228.000 € en caja, lo que provoca un coste de oportunidad.»",
+   "options": [
+    {
+     "id": "g-falta-exceso-0",
+     "text": "La referencia",
+     "correct": true
+    },
+    {
+     "id": "g-falta-exceso-1",
+     "text": "El dato",
+     "correct": false
+    },
+    {
+     "id": "g-falta-exceso-2",
+     "text": "La causa",
+     "correct": false
+    },
+    {
+     "id": "g-falta-exceso-3",
+     "text": "La consecuencia",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-falta-corto",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "falta:corto",
+   "text": "Un compañero escribe: «La calidad de la deuda es 0,63, debido a que tiene 72.000 € de préstamos a corto plazo y le puede costar devolverlos a tiempo.»\n¿Qué le falta a esta conclusión?",
+   "explain": "Completa sería: «La calidad de la deuda es 0,63, muy por encima del máximo recomendado (0,3), debido a que tiene 72.000 € de préstamos a corto plazo y le puede costar devolverlos a tiempo.»",
+   "options": [
+    {
+     "id": "g-falta-corto-0",
+     "text": "La referencia",
+     "correct": true
+    },
+    {
+     "id": "g-falta-corto-1",
+     "text": "El dato",
+     "correct": false
+    },
+    {
+     "id": "g-falta-corto-2",
+     "text": "La causa",
+     "correct": false
+    },
+    {
+     "id": "g-falta-corto-3",
+     "text": "La consecuencia",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-falta-capital",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "falta:capital",
+   "text": "Un compañero escribe: «La capitalización es 0,16, por debajo de lo recomendado (0,4–0,5), debido, en parte, a que ha repartido 51.000 € en dividendos.»\n¿Qué le falta a esta conclusión?",
+   "explain": "Completa sería: «La capitalización es 0,16, por debajo de lo recomendado (0,4–0,5), debido, en parte, a que ha repartido 51.000 € en dividendos y eso hace que dependa de los acreedores.»",
+   "options": [
+    {
+     "id": "g-falta-capital-0",
+     "text": "La consecuencia",
+     "correct": true
+    },
+    {
+     "id": "g-falta-capital-1",
+     "text": "El dato",
+     "correct": false
+    },
+    {
+     "id": "g-falta-capital-2",
+     "text": "La referencia",
+     "correct": false
+    },
+    {
+     "id": "g-falta-capital-3",
+     "text": "La causa",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-falta-margen",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "falta:margen",
+   "text": "Un compañero escribe: «El margen bruto no es bueno, muy por debajo del sector (71 %), debido a que los costes variables se llevan el 51 % y por eso no llega a cubrir sus costes fijos.»\n¿Qué le falta a esta conclusión?",
+   "explain": "Completa sería: «El margen bruto es el 49 % de las ventas, muy por debajo del sector (71 %), debido a que los costes variables se llevan el 51 % y por eso no llega a cubrir sus costes fijos.»",
+   "options": [
+    {
+     "id": "g-falta-margen-0",
+     "text": "El dato",
+     "correct": true
+    },
+    {
+     "id": "g-falta-margen-1",
+     "text": "La referencia",
+     "correct": false
+    },
+    {
+     "id": "g-falta-margen-2",
+     "text": "La causa",
+     "correct": false
+    },
+    {
+     "id": "g-falta-margen-3",
+     "text": "La consecuencia",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-falta-fijos",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "falta:fijos",
+   "text": "Un compañero escribe: «La cobertura del punto muerto es 0,88, por debajo del mínimo para no perder (1) y solo evitaría pérdidas con otros ingresos.»\n¿Qué le falta a esta conclusión?",
+   "explain": "Completa sería: «La cobertura del punto muerto es 0,88, por debajo del mínimo para no perder (1), debido a que el personal pesa el 62 % de las ventas y solo evitaría pérdidas con otros ingresos.»",
+   "options": [
+    {
+     "id": "g-falta-fijos-0",
+     "text": "La causa",
+     "correct": true
+    },
+    {
+     "id": "g-falta-fijos-1",
+     "text": "El dato",
+     "correct": false
+    },
+    {
+     "id": "g-falta-fijos-2",
+     "text": "La referencia",
+     "correct": false
+    },
+    {
+     "id": "g-falta-fijos-3",
+     "text": "La consecuencia",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-falta-rotacion",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "falta:rotacion",
+   "text": "Un compañero escribe: «El ROA no es bueno, por debajo del sector (17,6 %), debido a que su rotación es baja (0,46 frente a 1,10), lo que implica que tiene activos infrautilizados.»\n¿Qué le falta a esta conclusión?",
+   "explain": "Completa sería: «El ROA es 11,5 %, por debajo del sector (17,6 %), debido a que su rotación es baja (0,46 frente a 1,10), lo que implica que tiene activos infrautilizados.»",
+   "options": [
+    {
+     "id": "g-falta-rotacion-0",
+     "text": "El dato",
+     "correct": true
+    },
+    {
+     "id": "g-falta-rotacion-1",
+     "text": "La referencia",
+     "correct": false
+    },
+    {
+     "id": "g-falta-rotacion-2",
+     "text": "La causa",
+     "correct": false
+    },
+    {
+     "id": "g-falta-rotacion-3",
+     "text": "La consecuencia",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-falta-pago",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "gen": "falta:pago",
+   "text": "Un compañero escribe: «El plazo medio de pago es de 9 días, por debajo de lo recomendado (más de 30) y necesita financiar los 36 días que faltan hasta cobrar.»\n¿Qué le falta a esta conclusión?",
+   "explain": "Completa sería: «El plazo medio de pago es de 9 días, por debajo de lo recomendado (más de 30), debido a que apenas usa el crédito de proveedores (23.000 €) y necesita financiar los 36 días que faltan hasta cobrar.»",
+   "options": [
+    {
+     "id": "g-falta-pago-0",
+     "text": "La causa",
+     "correct": true
+    },
+    {
+     "id": "g-falta-pago-1",
+     "text": "El dato",
+     "correct": false
+    },
+    {
+     "id": "g-falta-pago-2",
+     "text": "La referencia",
+     "correct": false
+    },
+    {
+     "id": "g-falta-pago-3",
+     "text": "La consecuencia",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-recomienda-cobro",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "recomienda:cobro",
+   "text": "Zorro Azul. Plazo de cobro: 98 días (sector 50). Disponibilidad: 0,08 (sector 0,32). Clientes: 48.000 €.\n¿Qué recomendación ataca su problema?",
+   "explain": "Problema: cobra tarde y se queda sin caja. Las otras pueden sonar bien, pero resuelven problemas que aquí no aparecen.",
+   "options": [
+    {
+     "id": "g-recomienda-cobro-0",
+     "text": "Ofrecer descuento por pronto pago para cobrar a 60 días",
+     "correct": true
+    },
+    {
+     "id": "g-recomienda-cobro-1",
+     "text": "Invertir la caja que sobra en un juego nuevo",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-cobro-2",
+     "text": "Vender los activos que no usa para el negocio",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-cobro-3",
+     "text": "Renegociar las comisiones y subcontratas",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-recomienda-exceso",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "recomienda:exceso",
+   "text": "Quimera Labs. Liquidez: 4,45 (sector 1,9). Disponibilidad: 1,52 (sector 0,3). Disponible: 110.000 €.\n¿Qué recomendación ataca su problema?",
+   "explain": "Problema: tiene demasiado dinero parado. Las otras pueden sonar bien, pero resuelven problemas que aquí no aparecen.",
+   "options": [
+    {
+     "id": "g-recomienda-exceso-0",
+     "text": "Invertir la caja que sobra en un juego nuevo",
+     "correct": true
+    },
+    {
+     "id": "g-recomienda-exceso-1",
+     "text": "Vender los activos que no usa para el negocio",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-exceso-2",
+     "text": "Renegociar las comisiones y subcontratas",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-exceso-3",
+     "text": "Negociar con los proveedores pagar a 40 días",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-recomienda-corto",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "recomienda:corto",
+   "text": "Nube Roja. Calidad de la deuda: 0,56 (sector 0,28). Gastos financieros: 5,7 % de las ventas (sector 1,3 %). Préstamos a corto: 107.000 €.\n¿Qué recomendación ataca su problema?",
+   "explain": "Problema: su deuda vence a corto plazo y es cara. Las otras pueden sonar bien, pero resuelven problemas que aquí no aparecen.",
+   "options": [
+    {
+     "id": "g-recomienda-corto-0",
+     "text": "Renegociar los préstamos a corto para pasarlos a largo",
+     "correct": true
+    },
+    {
+     "id": "g-recomienda-corto-1",
+     "text": "Renegociar las comisiones y subcontratas",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-corto-2",
+     "text": "Ajustar la plantilla fija al nivel de ventas",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-corto-3",
+     "text": "Vender los activos que no usa para el negocio",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-recomienda-capital",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "recomienda:capital",
+   "text": "Quimera Labs. Capitalización: 0,21 (sector 0,46). Endeudamiento: 0,76 (sector 0,52). Dividendos repartidos: 22.000 €.\n¿Qué recomendación ataca su problema?",
+   "explain": "Problema: tiene pocos fondos propios y depende de la deuda. Las otras pueden sonar bien, pero resuelven problemas que aquí no aparecen.",
+   "options": [
+    {
+     "id": "g-recomienda-capital-0",
+     "text": "No repartir dividendos hasta reforzar los fondos propios",
+     "correct": true
+    },
+    {
+     "id": "g-recomienda-capital-1",
+     "text": "Negociar con los proveedores pagar a 40 días",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-capital-2",
+     "text": "Vender los activos que no usa para el negocio",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-capital-3",
+     "text": "Renegociar las comisiones y subcontratas",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-recomienda-margen",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "recomienda:margen",
+   "text": "Ocho Bits. Margen bruto: 48 % de las ventas (sector 71 %). Gastos de personal: 30 % (sector 31 %). Cobertura del punto muerto: 0,78.\n¿Qué recomendación ataca su problema?",
+   "explain": "Problema: sus costes variables son demasiado altos. Las otras pueden sonar bien, pero resuelven problemas que aquí no aparecen.",
+   "options": [
+    {
+     "id": "g-recomienda-margen-0",
+     "text": "Renegociar las comisiones y subcontratas",
+     "correct": true
+    },
+    {
+     "id": "g-recomienda-margen-1",
+     "text": "Invertir la caja que sobra en un juego nuevo",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-margen-2",
+     "text": "Negociar con los proveedores pagar a 40 días",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-margen-3",
+     "text": "No repartir dividendos hasta reforzar los fondos propios",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-recomienda-fijos",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "recomienda:fijos",
+   "text": "Ocho Bits. Margen bruto: 71 % de las ventas (sector 71 %). Gastos de personal: 65 % (sector 40 %). Cobertura del punto muerto: 0,82.\n¿Qué recomendación ataca su problema?",
+   "explain": "Problema: sus costes fijos son demasiado altos. Las otras pueden sonar bien, pero resuelven problemas que aquí no aparecen.",
+   "options": [
+    {
+     "id": "g-recomienda-fijos-0",
+     "text": "Ajustar la plantilla fija al nivel de ventas",
+     "correct": true
+    },
+    {
+     "id": "g-recomienda-fijos-1",
+     "text": "Invertir la caja que sobra en un juego nuevo",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-fijos-2",
+     "text": "Ofrecer descuento por pronto pago para cobrar a 60 días",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-fijos-3",
+     "text": "No repartir dividendos hasta reforzar los fondos propios",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-recomienda-rotacion",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "recomienda:rotacion",
+   "text": "Lumen Forge. Rotación del activo: 0,27 (sector 1,10). Margen económico: 26 % (sector 16 %). ROA: 7,0 % (sector 17,6 %).\n¿Qué recomendación ataca su problema?",
+   "explain": "Problema: vende poco para los activos que tiene. Las otras pueden sonar bien, pero resuelven problemas que aquí no aparecen.",
+   "options": [
+    {
+     "id": "g-recomienda-rotacion-0",
+     "text": "Vender los activos que no usa para el negocio",
+     "correct": true
+    },
+    {
+     "id": "g-recomienda-rotacion-1",
+     "text": "Negociar con los proveedores pagar a 40 días",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-rotacion-2",
+     "text": "Ofrecer descuento por pronto pago para cobrar a 60 días",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-rotacion-3",
+     "text": "Renegociar los préstamos a corto para pasarlos a largo",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-recomienda-pago",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "recomienda:pago",
+   "text": "Ocho Bits. Plazo de pago: 8 días (sector 42). Plazo de cobro: 45 días (sector 46). Proveedores: 15.000 €.\n¿Qué recomendación ataca su problema?",
+   "explain": "Problema: paga a sus proveedores demasiado pronto. Las otras pueden sonar bien, pero resuelven problemas que aquí no aparecen.",
+   "options": [
+    {
+     "id": "g-recomienda-pago-0",
+     "text": "Negociar con los proveedores pagar a 40 días",
+     "correct": true
+    },
+    {
+     "id": "g-recomienda-pago-1",
+     "text": "Vender los activos que no usa para el negocio",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-pago-2",
+     "text": "Renegociar las comisiones y subcontratas",
+     "correct": false
+    },
+    {
+     "id": "g-recomienda-pago-3",
+     "text": "Invertir la caja que sobra en un juego nuevo",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-norecomienda-cobro",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "norecomienda:cobro",
+   "text": "Tramuntana. Plazo de cobro: 124 días (sector 50). Disponibilidad: 0,09 (sector 0,32). Clientes: 108.000 €.\n¿Qué NO le recomendarías?",
+   "explain": "Problema: cobra tarde y se queda sin caja. Esa acción lo empeora.",
+   "options": [
+    {
+     "id": "g-norecomienda-cobro-0",
+     "text": "Dar más días de pago a los clientes",
+     "correct": true
+    },
+    {
+     "id": "g-norecomienda-cobro-1",
+     "text": "Pedir anticipos a los clientes al firmar",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-cobro-2",
+     "text": "Ofrecer descuento por pronto pago",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-cobro-3",
+     "text": "Reclamar las facturas ya vencidas",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-norecomienda-exceso",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "norecomienda:exceso",
+   "text": "Marea Studio. Liquidez: 4,37 (sector 1,9). Disponibilidad: 0,83 (sector 0,3). Disponible: 207.000 €.\n¿Qué NO le recomendarías?",
+   "explain": "Problema: tiene demasiado dinero parado. Esa acción lo empeora.",
+   "options": [
+    {
+     "id": "g-norecomienda-exceso-0",
+     "text": "Pedir un préstamo para reforzar la caja",
+     "correct": true
+    },
+    {
+     "id": "g-norecomienda-exceso-1",
+     "text": "Invertir parte de la caja en un juego nuevo",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-exceso-2",
+     "text": "Devolver préstamos con el dinero que sobra",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-exceso-3",
+     "text": "Colocar el excedente donde dé rentabilidad",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-norecomienda-corto",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "norecomienda:corto",
+   "text": "Marea Studio. Calidad de la deuda: 0,61 (sector 0,28). Gastos financieros: 5,1 % de las ventas (sector 1,3 %). Préstamos a corto: 86.000 €.\n¿Qué NO le recomendarías?",
+   "explain": "Problema: su deuda vence a corto plazo y es cara. Esa acción lo empeora.",
+   "options": [
+    {
+     "id": "g-norecomienda-corto-0",
+     "text": "Financiar inversiones con deuda a corto",
+     "correct": true
+    },
+    {
+     "id": "g-norecomienda-corto-1",
+     "text": "Pasar préstamos de corto a largo plazo",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-corto-2",
+     "text": "Devolver primero el préstamo más caro",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-corto-3",
+     "text": "Negociar un tipo de interés más bajo",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-norecomienda-capital",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "norecomienda:capital",
+   "text": "Lumen Forge. Capitalización: 0,22 (sector 0,46). Endeudamiento: 0,74 (sector 0,52). Dividendos repartidos: 35.000 €.\n¿Qué NO le recomendarías?",
+   "explain": "Problema: tiene pocos fondos propios y depende de la deuda. Esa acción lo empeora.",
+   "options": [
+    {
+     "id": "g-norecomienda-capital-0",
+     "text": "Repartir más dividendos a los socios",
+     "correct": true
+    },
+    {
+     "id": "g-norecomienda-capital-1",
+     "text": "Dejar de repartir dividendos unos años",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-capital-2",
+     "text": "Pedir a los socios una ampliación de capital",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-capital-3",
+     "text": "Reducir la deuda con el beneficio del año",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-norecomienda-margen",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "norecomienda:margen",
+   "text": "Faro Games. Margen bruto: 50 % de las ventas (sector 71 %). Gastos de personal: 30 % (sector 31 %). Cobertura del punto muerto: 0,77.\n¿Qué NO le recomendarías?",
+   "explain": "Problema: sus costes variables son demasiado altos. Esa acción lo empeora.",
+   "options": [
+    {
+     "id": "g-norecomienda-margen-0",
+     "text": "Bajar el precio sin tocar los costes",
+     "correct": true
+    },
+    {
+     "id": "g-norecomienda-margen-1",
+     "text": "Renegociar las comisiones de las plataformas",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-margen-2",
+     "text": "Buscar subcontratas más baratas",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-margen-3",
+     "text": "Revisar el precio de venta de sus juegos",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-norecomienda-fijos",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "norecomienda:fijos",
+   "text": "Cobalto Studio. Margen bruto: 71 % de las ventas (sector 71 %). Gastos de personal: 61 % (sector 40 %). Cobertura del punto muerto: 0,82.\n¿Qué NO le recomendarías?",
+   "explain": "Problema: sus costes fijos son demasiado altos. Esa acción lo empeora.",
+   "options": [
+    {
+     "id": "g-norecomienda-fijos-0",
+     "text": "Ampliar la plantilla fija",
+     "correct": true
+    },
+    {
+     "id": "g-norecomienda-fijos-1",
+     "text": "Contratar por proyecto en vez de ampliar plantilla",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-fijos-2",
+     "text": "Renegociar el alquiler de la oficina",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-fijos-3",
+     "text": "Reducir licencias y gastos fijos que no usa",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-norecomienda-rotacion",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "norecomienda:rotacion",
+   "text": "Marea Studio. Rotación del activo: 0,38 (sector 1,10). Margen económico: 21 % (sector 16 %). ROA: 8,1 % (sector 17,6 %).\n¿Qué NO le recomendarías?",
+   "explain": "Problema: vende poco para los activos que tiene. Esa acción lo empeora.",
+   "options": [
+    {
+     "id": "g-norecomienda-rotacion-0",
+     "text": "Comprar más inmovilizado",
+     "correct": true
+    },
+    {
+     "id": "g-norecomienda-rotacion-1",
+     "text": "Vender los activos que no usa",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-rotacion-2",
+     "text": "Vender más con los activos que ya tiene",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-rotacion-3",
+     "text": "Frenar nuevas compras de inmovilizado",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "g-norecomienda-pago",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "gen": "norecomienda:pago",
+   "text": "Pixel Norte. Plazo de pago: 17 días (sector 42). Plazo de cobro: 45 días (sector 46). Proveedores: 19.000 €.\n¿Qué NO le recomendarías?",
+   "explain": "Problema: paga a sus proveedores demasiado pronto. Esa acción lo empeora.",
+   "options": [
+    {
+     "id": "g-norecomienda-pago-0",
+     "text": "Pagar al contado a todos los proveedores",
+     "correct": true
+    },
+    {
+     "id": "g-norecomienda-pago-1",
+     "text": "Negociar más plazo con los proveedores",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-pago-2",
+     "text": "Agrupar los pagos a final de mes",
+     "correct": false
+    },
+    {
+     "id": "g-norecomienda-pago-3",
+     "text": "Pedir a los proveedores pagar a 40 días",
+     "correct": false
+    }
+   ]
   },
   {
    "id": "ft03",
    "type": "mc",
    "multi": false,
-   "text": "Liquidez y tesorería son exactamente iguales. ¿Por qué?",
    "topic": "Liquidez",
    "points": 1,
+   "text": "La liquidez y la tesorería de una empresa son iguales. ¿Por qué?",
    "options": [
     {
      "id": "ft03a",
-     "text": "Porque la empresa no tiene existencias",
+     "text": "No tiene existencias",
      "correct": true
     },
     {
      "id": "ft03b",
-     "text": "Porque no tiene clientes",
+     "text": "No tiene deuda a corto",
      "correct": false
     },
     {
      "id": "ft03c",
-     "text": "Porque el fondo de maniobra es cero",
+     "text": "No tiene clientes",
      "correct": false
     },
     {
      "id": "ft03d",
-     "text": "Porque no tiene deuda a corto",
+     "text": "Tiene el disponible a cero",
+     "correct": false
+    },
+    {
+     "id": "ft03e",
+     "text": "Su fondo de maniobra es cero",
      "correct": false
     }
    ],
-   "explain": "La tesorería quita las existencias del activo corriente. En empresas de servicios, como Digital Legends o Mercury Steam, no hay existencias y coinciden."
+   "explain": "La tesorería quita las existencias. En servicios, como los estudios de videojuegos, no hay y los dos ratios coinciden."
   },
   {
    "id": "ft04",
    "type": "mc",
    "multi": false,
-   "text": "El fondo de maniobra es negativo. ¿Qué significa?",
    "topic": "Liquidez",
    "points": 1,
+   "text": "¿Qué significa un fondo de maniobra negativo?",
    "options": [
     {
      "id": "ft04a",
-     "text": "Parte del activo no corriente se financia con deuda a corto plazo",
+     "text": "Paga parte del activo a largo con deuda a corto",
      "correct": true
     },
     {
      "id": "ft04b",
-     "text": "La empresa tiene pérdidas",
-     "correct": false,
-     "why": "Puede tener beneficios y FM negativo, como Digital Legends."
+     "text": "Tiene pérdidas en la cuenta de resultados de este año",
+     "correct": false
     },
     {
      "id": "ft04c",
-     "text": "No tiene deuda a largo plazo",
+     "text": "Debe más dinero del que vale todo su activo",
      "correct": false
     },
     {
      "id": "ft04d",
-     "text": "El patrimonio neto es negativo",
+     "text": "No tiene ningún préstamo a largo plazo",
+     "correct": false
+    },
+    {
+     "id": "ft04e",
+     "text": "Su patrimonio neto es menor que cero",
      "correct": false
     }
    ],
-   "explain": "FM = AC − PC = (PN + PNC) − ANC. Si es negativo, los recursos a largo no cubren las inversiones a largo."
+   "explain": "Fondo de maniobra = activo corriente − pasivo corriente. Puede ser negativo y la empresa tener beneficio, como Digital Legends."
   },
   {
    "id": "ft05",
    "type": "mc",
    "multi": false,
-   "text": "Tesorería alta (1,4) y disponibilidad muy baja (0,06). ¿Cuál es la causa más probable?",
    "topic": "Liquidez",
    "points": 1,
+   "text": "Tesorería alta y disponibilidad muy baja. ¿Cuál es la causa más probable?",
    "options": [
     {
      "id": "ft05a",
-     "text": "Casi todo el activo corriente son clientes pendientes de cobro",
+     "text": "Muchas facturas pendientes de cobro",
      "correct": true
     },
     {
      "id": "ft05b",
-     "text": "Tiene demasiadas existencias",
+     "text": "Muchas existencias en el almacén",
      "correct": false
     },
     {
      "id": "ft05c",
-     "text": "Tiene mucho dinero en el banco",
+     "text": "Mucho dinero en la cuenta del banco",
      "correct": false
     },
     {
      "id": "ft05d",
-     "text": "Tiene poca deuda a corto",
+     "text": "Muy poca deuda a corto plazo",
+     "correct": false
+    },
+    {
+     "id": "ft05e",
+     "text": "Muchos préstamos a largo plazo",
      "correct": false
     }
    ],
-   "explain": "Es el caso de Virtual Games. El dinero está en facturas: la solución es cobrar antes."
+   "explain": "La tesorería cuenta clientes + caja; la disponibilidad, solo caja. Es el caso de Virtual Games."
   },
   {
-   "id": "ft06",
+   "id": "fs01",
    "type": "mc",
    "multi": false,
-   "text": "¿Cuál es la referencia del ratio de fondo de maniobra (FM / pasivo corriente)?",
    "topic": "Liquidez",
    "points": 1,
+   "text": "¿Qué ratio mira si puede pagar mañana mismo, sin esperar a cobrar?",
    "options": [
     {
-     "id": "ft06a",
-     "text": "Entre 0,5 y 1,5",
+     "id": "fs01a",
+     "text": "Disponibilidad",
      "correct": true
     },
     {
-     "id": "ft06b",
-     "text": "Entre 0,2 y 0,4",
+     "id": "fs01b",
+     "text": "Liquidez",
      "correct": false
     },
     {
-     "id": "ft06c",
-     "text": "Entre 1,5 y 2,5",
+     "id": "fs01c",
+     "text": "Tesorería",
      "correct": false
     },
     {
-     "id": "ft06d",
-     "text": "Menor que 0,3",
+     "id": "fs01d",
+     "text": "Garantía",
+     "correct": false
+    },
+    {
+     "id": "fs01e",
+     "text": "Capitalización",
      "correct": false
     }
    ],
-   "explain": "Es coherente con la liquidez: si AC / PC está entre 1,5 y 2,5, (AC − PC) / PC está entre 0,5 y 1,5."
+   "explain": "Solo cuenta el dinero que ya tiene. Liquidez mira 6–12 meses; tesorería, 3–6."
+  },
+  {
+   "id": "fs02",
+   "type": "mc",
+   "multi": false,
+   "topic": "Liquidez",
+   "points": 1,
+   "text": "¿Por qué un ratio de liquidez de 4 no es una buena noticia?",
+   "options": [
+    {
+     "id": "fs02a",
+     "text": "Tiene recursos parados que no generan ventas",
+     "correct": true
+    },
+    {
+     "id": "fs02b",
+     "text": "Significa que no podrá pagar a sus proveedores",
+     "correct": false
+    },
+    {
+     "id": "fs02c",
+     "text": "Significa que su deuda a corto es muy alta",
+     "correct": false
+    },
+    {
+     "id": "fs02d",
+     "text": "Indica que está cerca de la quiebra técnica",
+     "correct": false
+    },
+    {
+     "id": "fs02e",
+     "text": "Indica que cobra demasiado tarde a todos",
+     "correct": false
+    }
+   ],
+   "explain": "Es un exceso con coste de oportunidad. Pasa en Mercury Steam."
+  },
+  {
+   "id": "fs03",
+   "type": "mc",
+   "multi": false,
+   "topic": "Liquidez",
+   "points": 1,
+   "text": "Dos empresas tienen liquidez 1,8. Una tiene caja y la otra, facturas a 120 días. ¿Qué concluyes?",
+   "options": [
+    {
+     "id": "fs03a",
+     "text": "La segunda tiene más riesgo, aunque el ratio sea igual",
+     "correct": true
+    },
+    {
+     "id": "fs03b",
+     "text": "Las dos tienen el mismo riesgo, porque el ratio es igual",
+     "correct": false
+    },
+    {
+     "id": "fs03c",
+     "text": "La primera tiene más riesgo, porque su caja no rinde",
+     "correct": false
+    },
+    {
+     "id": "fs03d",
+     "text": "Ninguna puede pagar, porque no llegan a la referencia",
+     "correct": false
+    },
+    {
+     "id": "fs03e",
+     "text": "La segunda está mejor, porque tiene más ventas futuras",
+     "correct": false
+    }
+   ],
+   "explain": "Nunca te quedes en un ratio: mira de qué está hecho el activo corriente."
+  },
+  {
+   "id": "fs04",
+   "type": "mc",
+   "multi": false,
+   "topic": "Liquidez",
+   "points": 1,
+   "text": "¿Qué acción mejora la liquidez sin pedir dinero nuevo?",
+   "options": [
+    {
+     "id": "fs04a",
+     "text": "Pasar un préstamo de corto a largo plazo",
+     "correct": true
+    },
+    {
+     "id": "fs04b",
+     "text": "Comprar maquinaria con el dinero de caja",
+     "correct": false
+    },
+    {
+     "id": "fs04c",
+     "text": "Adelantar el pago a los proveedores",
+     "correct": false
+    },
+    {
+     "id": "fs04d",
+     "text": "Repartir dividendos entre los socios",
+     "correct": false
+    },
+    {
+     "id": "fs04e",
+     "text": "Dar más plazo de pago a los clientes",
+     "correct": false
+    }
+   ],
+   "explain": "Baja el pasivo corriente sin tocar el activo corriente."
   },
   {
    "id": "ft07",
    "type": "mc",
    "multi": false,
-   "text": "¿Cómo se calculan los fondos propios?",
    "topic": "Deuda y capitalización",
    "points": 1,
+   "text": "¿Cómo se calculan los fondos propios?",
    "options": [
     {
      "id": "ft07a",
-     "text": "Patrimonio neto − subvenciones y donaciones",
+     "text": "Patrimonio neto − subvenciones",
      "correct": true
     },
     {
      "id": "ft07b",
-     "text": "Capital social",
+     "text": "Capital social + préstamos",
      "correct": false,
-     "why": "Faltan las reservas y los resultados. Fue el error del ROE en la respuesta del año pasado."
+     "why": "Los préstamos son deuda, no fondos propios."
     },
     {
      "id": "ft07c",
-     "text": "Activo − pasivo corriente",
-     "correct": false
+     "text": "Solo el capital social",
+     "correct": false,
+     "why": "Faltan reservas y resultados. Es el error del examen del año pasado."
     },
     {
      "id": "ft07d",
-     "text": "Capital + préstamos a largo plazo",
+     "text": "Activo total − pasivo corriente",
+     "correct": false
+    },
+    {
+     "id": "ft07e",
+     "text": "Patrimonio neto + subvenciones",
      "correct": false
     }
    ],
-   "explain": "Las subvenciones están en el patrimonio neto, pero no las han aportado ni generado los socios."
-  },
-  {
-   "id": "ft08",
-   "type": "mc",
-   "multi": false,
-   "text": "Calidad de la deuda = 0,61. ¿Qué indica?",
-   "topic": "Deuda y capitalización",
-   "points": 1,
-   "options": [
-    {
-     "id": "ft08a",
-     "text": "Mala calidad: demasiada deuda vence a corto plazo",
-     "correct": true
-    },
-    {
-     "id": "ft08b",
-     "text": "Buena calidad: hay poca deuda",
-     "correct": false,
-     "why": "En este ratio, más alto es peor."
-    },
-    {
-     "id": "ft08c",
-     "text": "Que el 61 % del activo es deuda",
-     "correct": false,
-     "why": "Eso es el endeudamiento."
-    },
-    {
-     "id": "ft08d",
-     "text": "Que los intereses son del 61 %",
-     "correct": false
-    }
-   ],
-   "explain": "Calidad = pasivo corriente / pasivo exigible. Debe ser menor que 0,3: cuanto menor, mejor."
-  },
-  {
-   "id": "ft09",
-   "type": "mc",
-   "multi": false,
-   "text": "Ratio de garantía de 0,9. ¿Qué significa?",
-   "topic": "Deuda y capitalización",
-   "points": 1,
-   "options": [
-    {
-     "id": "ft09a",
-     "text": "Quiebra técnica: las deudas superan a los activos",
-     "correct": true
-    },
-    {
-     "id": "ft09b",
-     "text": "Situación correcta",
-     "correct": false
-    },
-    {
-     "id": "ft09c",
-     "text": "Exceso de capitalización",
-     "correct": false
-    },
-    {
-     "id": "ft09d",
-     "text": "Falta de liquidez inmediata",
-     "correct": false
-    }
-   ],
-   "explain": "Garantía = activo / pasivo exigible. La referencia es 1,5–2,5; por debajo de 1 no bastaría vender todo para pagar."
-  },
-  {
-   "id": "ft10",
-   "type": "mc",
-   "multi": false,
-   "text": "Los gastos financieros son el 2,3 % de las ventas. ¿Cómo lo valoras?",
-   "topic": "Deuda y capitalización",
-   "points": 1,
-   "options": [
-    {
-     "id": "ft10a",
-     "text": "Precaución",
-     "correct": true
-    },
-    {
-     "id": "ft10b",
-     "text": "Correcto",
-     "correct": false
-    },
-    {
-     "id": "ft10c",
-     "text": "Excesivo",
-     "correct": false
-    },
-    {
-     "id": "ft10d",
-     "text": "No se puede valorar",
-     "correct": false
-    }
-   ],
-   "explain": "Menos de 1,5 %: correcto. Entre 1,5 % y 2,5 %: precaución. Más de 2,5 %: excesivo."
+   "explain": "Las subvenciones están en el patrimonio neto, pero no las ponen ni las generan los socios."
   },
   {
    "id": "ft11",
    "type": "mc",
    "multi": false,
-   "text": "Digital Legends tiene un coste medio de la deuda alto (12,7 %), pero gastos financieros / ventas correctos (1,2 %). ¿Cómo es posible?",
    "topic": "Deuda y capitalización",
    "points": 1,
+   "text": "Digital Legends paga un interés muy alto (12,7 %), pero sus gastos financieros son solo el 1,2 % de las ventas. ¿Cómo puede ser?",
    "options": [
     {
      "id": "ft11a",
-     "text": "Porque sus ventas son muy altas en relación con su deuda",
+     "text": "Vende mucho en relación con la deuda que tiene",
      "correct": true
     },
     {
      "id": "ft11b",
-     "text": "Porque no paga intereses",
+     "text": "Toda su deuda es a largo plazo y sin interés",
      "correct": false
     },
     {
      "id": "ft11c",
-     "text": "Porque su deuda es toda a largo plazo",
+     "text": "Los gastos financieros no incluyen intereses",
      "correct": false
     },
     {
      "id": "ft11d",
-     "text": "Es un error de cálculo",
+     "text": "Tiene más deuda que ventas durante el año",
+     "correct": false
+    },
+    {
+     "id": "ft11e",
+     "text": "Ha calculado mal uno de los dos ratios",
      "correct": false
     }
    ],
-   "explain": "Cada ratio divide los intereses entre una cosa: préstamos o ventas. Con muchas ventas, unos intereses caros pesan poco."
+   "explain": "Cada ratio compara los intereses con una cosa: los préstamos o las ventas."
   },
   {
    "id": "ft12",
    "type": "mc",
    "multi": false,
-   "text": "¿Qué acción mejora a la vez la liquidez y la calidad de la deuda?",
    "topic": "Deuda y capitalización",
    "points": 1,
+   "text": "¿Qué mejora a la vez la liquidez y la calidad de la deuda?",
    "options": [
     {
      "id": "ft12a",
-     "text": "Renegociar préstamos a corto para pasarlos a largo plazo",
+     "text": "Convertir deuda a corto en deuda a largo",
      "correct": true
     },
     {
      "id": "ft12b",
-     "text": "Repartir más dividendos",
-     "correct": false
-    },
-    {
-     "id": "ft12c",
      "text": "Pedir un préstamo a corto para tener caja",
      "correct": false
     },
     {
+     "id": "ft12c",
+     "text": "Comprar inmovilizado pagando al contado",
+     "correct": false
+    },
+    {
      "id": "ft12d",
-     "text": "Comprar inmovilizado al contado",
+     "text": "Repartir entre los socios más dividendos",
+     "correct": false
+    },
+    {
+     "id": "ft12e",
+     "text": "Cambiar deuda a largo por deuda a corto",
      "correct": false
     }
    ],
-   "explain": "Baja el pasivo corriente: suben los ratios de liquidez y baja PC / pasivo exigible. El endeudamiento total no cambia."
+   "explain": "Baja el pasivo corriente. El endeudamiento total no cambia."
   },
   {
-   "id": "ft13",
+   "id": "fs05",
    "type": "mc",
    "multi": false,
-   "text": "Cobertura de gastos financieros = 2,4. ¿Es buena?",
    "topic": "Deuda y capitalización",
    "points": 1,
+   "text": "Una empresa pasa 50.000 € de deuda de corto a largo plazo. ¿Qué ratio NO cambia?",
    "options": [
     {
-     "id": "ft13a",
-     "text": "No, la referencia es mayor que 10",
+     "id": "fs05a",
+     "text": "Endeudamiento",
      "correct": true
     },
     {
-     "id": "ft13b",
-     "text": "Sí, porque es mayor que 1",
+     "id": "fs05b",
+     "text": "Liquidez",
      "correct": false
     },
     {
-     "id": "ft13c",
-     "text": "Sí, la referencia es menor que 3",
+     "id": "fs05c",
+     "text": "Calidad de la deuda",
      "correct": false
     },
     {
-     "id": "ft13d",
-     "text": "Depende solo del sector",
+     "id": "fs05d",
+     "text": "Disponibilidad",
+     "correct": false
+    },
+    {
+     "id": "fs05e",
+     "text": "Fondo de maniobra",
      "correct": false
     }
    ],
-   "explain": "Indica cuántas veces podría pagar los intereses con lo que genera. 2,4 deja muy poco margen."
+   "explain": "La deuda total es la misma: solo cambia cuándo vence."
+  },
+  {
+   "id": "fs06",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "text": "¿Qué deuda no tiene coste financiero?",
+   "options": [
+    {
+     "id": "fs06a",
+     "text": "La deuda con proveedores",
+     "correct": true
+    },
+    {
+     "id": "fs06b",
+     "text": "El préstamo bancario a largo",
+     "correct": false
+    },
+    {
+     "id": "fs06c",
+     "text": "La póliza de crédito a corto",
+     "correct": false
+    },
+    {
+     "id": "fs06d",
+     "text": "El préstamo bancario a corto",
+     "correct": false
+    },
+    {
+     "id": "fs06e",
+     "text": "El leasing de los equipos",
+     "correct": false
+    }
+   ],
+   "explain": "Por eso conviene aprovechar el plazo de pago a proveedores antes de pedir un préstamo."
+  },
+  {
+   "id": "fs07",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "text": "¿Qué significa estar en quiebra técnica?",
+   "options": [
+    {
+     "id": "fs07a",
+     "text": "Debe más de lo que valen sus activos",
+     "correct": true
+    },
+    {
+     "id": "fs07b",
+     "text": "Lleva un año entero sin obtener beneficio",
+     "correct": false
+    },
+    {
+     "id": "fs07c",
+     "text": "No tiene dinero en caja para pagar hoy",
+     "correct": false
+    },
+    {
+     "id": "fs07d",
+     "text": "Sus gastos superan a sus ingresos",
+     "correct": false
+    },
+    {
+     "id": "fs07e",
+     "text": "Su deuda a corto supera a la deuda a largo",
+     "correct": false
+    }
+   ],
+   "explain": "Garantía menor que 1: activo / pasivo exigible."
+  },
+  {
+   "id": "fs08",
+   "type": "mc",
+   "multi": false,
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "text": "El coste medio de la deuda sube del 5 % al 11 %. ¿Cuál es la causa más probable?",
+   "options": [
+    {
+     "id": "fs08a",
+     "text": "Ha pedido más préstamos a corto plazo",
+     "correct": true
+    },
+    {
+     "id": "fs08b",
+     "text": "Ha negociado más plazo con proveedores",
+     "correct": false
+    },
+    {
+     "id": "fs08c",
+     "text": "Ha ampliado capital con nuevos socios",
+     "correct": false
+    },
+    {
+     "id": "fs08d",
+     "text": "Ha cobrado antes a todos sus clientes",
+     "correct": false
+    },
+    {
+     "id": "fs08e",
+     "text": "Ha devuelto su préstamo más caro",
+     "correct": false
+    }
+   ],
+   "explain": "La financiación bancaria a corto suele ser más cara. Es la explicación que da Pablo para Digital Legends."
   },
   {
    "id": "ft14",
    "type": "mc",
    "multi": false,
-   "text": "Plazo de cobro de 110 días y de pago de 55. ¿Qué consecuencia tiene?",
    "topic": "Cobros y rotación",
    "points": 1,
+   "text": "Cobra a 110 días y paga a 55. ¿Qué consecuencia tiene?",
    "options": [
     {
      "id": "ft14a",
-     "text": "Necesita financiar 55 días de actividad, normalmente con deuda",
+     "text": "Tiene que financiar 55 días de actividad",
      "correct": true
     },
     {
      "id": "ft14b",
-     "text": "Los proveedores financian a la empresa",
+     "text": "Sus proveedores le financian 55 días",
      "correct": false
     },
     {
      "id": "ft14c",
-     "text": "Mejora la liquidez",
+     "text": "Gana 55 días de liquidez en cada venta",
      "correct": false
     },
     {
      "id": "ft14d",
-     "text": "Aumenta la rotación de clientes",
+     "text": "Su rotación de clientes es muy alta",
+     "correct": false
+    },
+    {
+     "id": "ft14e",
+     "text": "Puede repartir dividendos 55 días antes",
      "correct": false
     }
    ],
-   "explain": "Paga antes de cobrar. Lo ideal es cobrar antes de pagar: cobro < 60 días y pago > 30 días."
-  },
-  {
-   "id": "ft15",
-   "type": "mc",
-   "multi": false,
-   "text": "Clientes: 50.000 €. Ventas: 365.000 €. ¿Cuál es el plazo medio de cobro?",
-   "topic": "Cobros y rotación",
-   "points": 1,
-   "options": [
-    {
-     "id": "ft15a",
-     "text": "50 días",
-     "correct": true
-    },
-    {
-     "id": "ft15b",
-     "text": "7,3 días",
-     "correct": false,
-     "why": "Eso es la rotación: ventas / clientes."
-    },
-    {
-     "id": "ft15c",
-     "text": "137 días",
-     "correct": false
-    },
-    {
-     "id": "ft15d",
-     "text": "30 días",
-     "correct": false
-    }
-   ],
-   "explain": "365 · 50.000 / 365.000 = 50 días. Está dentro de la referencia (< 60)."
+   "explain": "Paga antes de cobrar. Ese hueco suele acabar en deuda a corto."
   },
   {
    "id": "ft16",
    "type": "mc",
    "multi": false,
-   "text": "En el plazo medio de pago, ¿entre qué se divide a los proveedores?",
    "topic": "Cobros y rotación",
    "points": 1,
+   "text": "En el plazo medio de pago, ¿con qué se comparan los proveedores?",
    "options": [
     {
      "id": "ft16a",
-     "text": "Entre las compras (costes variables)",
+     "text": "Con las compras",
      "correct": true
     },
     {
      "id": "ft16b",
-     "text": "Entre las ventas",
+     "text": "Con las ventas",
      "correct": false
     },
     {
      "id": "ft16c",
-     "text": "Entre el pasivo corriente",
+     "text": "Con el activo",
      "correct": false
     },
     {
      "id": "ft16d",
-     "text": "Entre los gastos de personal",
+     "text": "Con los clientes",
+     "correct": false
+    },
+    {
+     "id": "ft16e",
+     "text": "Con el personal",
      "correct": false
     }
    ],
-   "explain": "Cobro: clientes con ventas. Pago: proveedores con compras."
+   "explain": "Clientes con ventas; proveedores con compras."
   },
   {
    "id": "ft17",
    "type": "mc",
    "multi": false,
-   "text": "Una rotación del activo de 0,21 significa que…",
    "topic": "Cobros y rotación",
    "points": 1,
+   "text": "¿Qué significa una rotación del activo de 0,21?",
    "options": [
     {
      "id": "ft17a",
-     "text": "por cada euro invertido en activo vende 0,21 €",
+     "text": "Vende 0,21 € por cada euro de activo",
      "correct": true
     },
     {
      "id": "ft17b",
-     "text": "gana un 21 % sobre las ventas",
+     "text": "Gana 0,21 € por cada euro vendido",
      "correct": false
     },
     {
      "id": "ft17c",
-     "text": "tarda 21 días en cobrar",
+     "text": "Tarda 0,21 años en cobrar sus ventas",
      "correct": false
     },
     {
      "id": "ft17d",
-     "text": "el 21 % del activo es corriente",
+     "text": "Tiene 0,21 € de deuda por euro de activo",
+     "correct": false
+    },
+    {
+     "id": "ft17e",
+     "text": "Renueva su activo cada 0,21 años",
      "correct": false
     }
    ],
-   "explain": "Rotación = ventas / activo. No tiene referencia fija: se compara con el sector o con otra empresa."
+   "explain": "Rotación = ventas / activo. Se compara con el sector: no tiene referencia fija."
   },
   {
    "id": "ft18",
    "type": "mc",
    "multi": false,
-   "text": "¿Cómo se mejora la rotación del activo?",
    "topic": "Cobros y rotación",
    "points": 1,
+   "text": "¿Cómo se mejora la rotación del activo?",
    "options": [
     {
      "id": "ft18a",
-     "text": "Vendiendo más con los mismos activos, o reduciendo los que no se usan",
+     "text": "Vendiendo más con los mismos activos",
      "correct": true
     },
     {
      "id": "ft18b",
-     "text": "Pidiendo más préstamos",
+     "text": "Ampliando el capital de los socios",
      "correct": false
     },
     {
      "id": "ft18c",
-     "text": "Subiendo el plazo de cobro",
+     "text": "Dando más días de pago a los clientes",
      "correct": false
     },
     {
      "id": "ft18d",
-     "text": "Ampliando capital",
+     "text": "Comprando más activos con un préstamo",
+     "correct": false
+    },
+    {
+     "id": "ft18e",
+     "text": "Guardando más dinero en la caja",
      "correct": false
     }
    ],
-   "explain": "Es un cociente: sube si crece el numerador (ventas) o baja el denominador (activo)."
+   "explain": "También sirve reducir los activos que no se usan."
+  },
+  {
+   "id": "fs09",
+   "type": "mc",
+   "multi": false,
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "text": "La rotación de clientes baja de 8 a 4. ¿Qué ha pasado?",
+   "options": [
+    {
+     "id": "fs09a",
+     "text": "Tarda el doble en cobrar",
+     "correct": true
+    },
+    {
+     "id": "fs09b",
+     "text": "Tarda la mitad en cobrar",
+     "correct": false
+    },
+    {
+     "id": "fs09c",
+     "text": "Tiene la mitad de clientes",
+     "correct": false
+    },
+    {
+     "id": "fs09d",
+     "text": "Vende el doble que antes",
+     "correct": false
+    },
+    {
+     "id": "fs09e",
+     "text": "Paga el doble de rápido",
+     "correct": false
+    }
+   ],
+   "explain": "365 / 8 = 46 días; 365 / 4 = 91 días. Rotación y plazo van al revés."
+  },
+  {
+   "id": "fs10",
+   "type": "mc",
+   "multi": false,
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "text": "Cobra a 30 días y paga a 60. ¿Qué concluyes?",
+   "options": [
+    {
+     "id": "fs10a",
+     "text": "Sus proveedores financian su actividad",
+     "correct": true
+    },
+    {
+     "id": "fs10b",
+     "text": "Necesita un préstamo para cubrir 30 días",
+     "correct": false
+    },
+    {
+     "id": "fs10c",
+     "text": "Está pagando a proveedores demasiado pronto",
+     "correct": false
+    },
+    {
+     "id": "fs10d",
+     "text": "Da demasiado crédito a sus clientes",
+     "correct": false
+    },
+    {
+     "id": "fs10e",
+     "text": "Tiene que cobrar más tarde para equilibrar",
+     "correct": false
+    }
+   ],
+   "explain": "Cobra antes de pagar: es la situación ideal, si no se retrasa en los pagos."
   },
   {
    "id": "ft19",
    "type": "mc",
    "multi": false,
-   "text": "¿Sobre qué se calculan los porcentajes del análisis vertical de la cuenta de resultados?",
    "topic": "Vertical y horizontal",
    "points": 1,
+   "text": "En la cuenta de resultados, ¿sobre qué se calcula el análisis vertical?",
    "options": [
     {
      "id": "ft19a",
@@ -586,7 +3139,7 @@
     },
     {
      "id": "ft19b",
-     "text": "Sobre el total del activo",
+     "text": "Sobre el total activo",
      "correct": false
     },
     {
@@ -598,516 +3151,1024 @@
      "id": "ft19d",
      "text": "Sobre el año anterior",
      "correct": false
+    },
+    {
+     "id": "ft19e",
+     "text": "Sobre los gastos totales",
+     "correct": false
     }
    ],
-   "explain": "Balance → total activo. Cuenta de resultados → ventas. Comparar con el año anterior es el análisis horizontal."
-  },
-  {
-   "id": "ft20",
-   "type": "mc",
-   "multi": false,
-   "text": "Los clientes pasan de 60.000 a 110.000 €. ¿Cuál es la variación horizontal?",
-   "topic": "Vertical y horizontal",
-   "points": 1,
-   "options": [
-    {
-     "id": "ft20a",
-     "text": "+83,3 %",
-     "correct": true
-    },
-    {
-     "id": "ft20b",
-     "text": "+45,5 %",
-     "correct": false,
-     "why": "Has dividido entre el año nuevo. Se divide entre el antiguo."
-    },
-    {
-     "id": "ft20c",
-     "text": "+50 %",
-     "correct": false,
-     "why": "Eso son los 50.000 € de diferencia, no el porcentaje."
-    },
-    {
-     "id": "ft20d",
-     "text": "+183 %",
-     "correct": false,
-     "why": "Eso es 110.000 / 60.000: falta restar 100 %."
-    }
-   ],
-   "explain": "(110.000 − 60.000) / 60.000 = 83,3 %."
+   "explain": "Balance → total activo. Resultados → ventas. El año anterior es para el horizontal."
   },
   {
    "id": "ft21",
    "type": "mc",
    "multi": false,
-   "text": "Las existencias pasan del 23 % al 14 % del activo. ¿Cómo se dice bien?",
    "topic": "Vertical y horizontal",
    "points": 1,
+   "text": "Las existencias pasan del 23 % al 14 % del activo. ¿Cómo se dice bien?",
    "options": [
     {
      "id": "ft21a",
-     "text": "Su peso relativo baja 9 puntos porcentuales",
+     "text": "Su peso baja 9 puntos porcentuales",
      "correct": true
     },
     {
      "id": "ft21b",
-     "text": "Las existencias bajan un 9 %",
+     "text": "Las existencias se reducen un 9 %",
      "correct": false
     },
     {
      "id": "ft21c",
-     "text": "Se venden un 9 % más de existencias",
+     "text": "El activo total se reduce un 9 %",
      "correct": false
     },
     {
      "id": "ft21d",
-     "text": "El activo baja un 9 %",
+     "text": "Las ventas de existencias suben un 9 %",
+     "correct": false
+    },
+    {
+     "id": "ft21e",
+     "text": "Su valor en euros baja un 9 %",
      "correct": false
     }
    ],
-   "explain": "Es un cambio de peso. Las existencias podrían incluso haber subido en euros si el activo ha crecido más."
+   "explain": "Es un cambio de peso. En euros podrían incluso haber subido."
   },
   {
    "id": "ft22",
    "type": "mc",
    "multi": false,
-   "text": "Una partida sube en euros, pero baja su peso sobre el activo. ¿Qué ha pasado?",
    "topic": "Vertical y horizontal",
    "points": 1,
+   "text": "Una partida sube en euros, pero baja su peso sobre el activo. ¿Por qué?",
    "options": [
     {
      "id": "ft22a",
-     "text": "El activo total ha crecido más que esa partida",
+     "text": "El activo total ha crecido más que ella",
      "correct": true
     },
     {
      "id": "ft22b",
-     "text": "Hay un error en el balance",
+     "text": "El activo total ha crecido menos que ella",
      "correct": false
     },
     {
      "id": "ft22c",
-     "text": "La partida ha perdido valor",
+     "text": "La partida ha perdido parte de su valor",
      "correct": false
     },
     {
      "id": "ft22d",
-     "text": "El activo total ha bajado",
+     "text": "Las ventas han crecido menos que ella",
+     "correct": false
+    },
+    {
+     "id": "ft22e",
+     "text": "El patrimonio neto ha bajado ese año",
      "correct": false
     }
    ],
-   "explain": "En las soluciones de clase se dice: «aumento absoluto y disminución relativa»."
+   "explain": "Pablo lo llama «aumento absoluto y disminución relativa»."
   },
   {
    "id": "ft23",
    "type": "mc",
    "multi": false,
-   "text": "Según la escala de la práctica 3, una partida que pesa un 30 % es…",
    "topic": "Vertical y horizontal",
    "points": 1,
+   "text": "Según la escala de clase, ¿cómo es una partida que pesa un 30 %?",
    "options": [
     {
      "id": "ft23a",
-     "text": "muy significativa",
+     "text": "Muy significativa",
      "correct": true
     },
     {
      "id": "ft23b",
-     "text": "poco significativa",
+     "text": "Significativa",
      "correct": false
     },
     {
      "id": "ft23c",
-     "text": "significativa",
+     "text": "Poco significativa",
      "correct": false
     },
     {
      "id": "ft23d",
-     "text": "extremadamente significativa",
+     "text": "No significativa",
+     "correct": false
+    },
+    {
+     "id": "ft23e",
+     "text": "Extremadamente significativa",
      "correct": false
     }
    ],
-   "explain": "Menos del 5 %: no significativa. 5–10: poco. 10–25: significativa. 25–50: muy. Más del 50: extremadamente."
+   "explain": "25–50 %: muy significativa. Más del 50 %: extremadamente."
   },
   {
-   "id": "ft24",
+   "id": "fs11",
    "type": "mc",
    "multi": false,
-   "text": "Las ventas suben un 25 % y los costes variables un 46 %. ¿Qué pasa con el margen bruto sobre ventas?",
    "topic": "Vertical y horizontal",
    "points": 1,
+   "text": "Los clientes suben un 80 % y las ventas, un 20 %. ¿Qué concluyes?",
    "options": [
     {
-     "id": "ft24a",
-     "text": "Baja",
+     "id": "fs11a",
+     "text": "Está cobrando más tarde que antes",
      "correct": true
     },
     {
-     "id": "ft24b",
-     "text": "Sube",
+     "id": "fs11b",
+     "text": "Está cobrando más pronto que antes",
      "correct": false
     },
     {
-     "id": "ft24c",
-     "text": "No cambia",
+     "id": "fs11c",
+     "text": "Ha conseguido un 80 % más de clientes",
      "correct": false
     },
     {
-     "id": "ft24d",
-     "text": "Sube un 21 %",
+     "id": "fs11d",
+     "text": "Sus ventas son más rentables que antes",
+     "correct": false
+    },
+    {
+     "id": "fs11e",
+     "text": "Ha reducido su riesgo de impago",
      "correct": false
     }
    ],
-   "explain": "Los costes crecen más deprisa que las ventas, así que queda menos margen por cada euro vendido."
+   "explain": "Si los clientes crecen mucho más que las ventas, el plazo de cobro se alarga."
   },
   {
-   "id": "ft25",
+   "id": "fs12",
    "type": "mc",
    "multi": false,
-   "text": "Costes fijos 90.000 €, precio 20 €, coste variable 8 €. ¿Punto muerto en unidades?",
-   "topic": "Punto de equilibrio",
+   "topic": "Vertical y horizontal",
    "points": 1,
+   "text": "El intangible crece mucho y lo que sube en el pasivo son los préstamos a corto. ¿Qué riesgo hay?",
    "options": [
     {
-     "id": "ft25a",
-     "text": "7.500",
+     "id": "fs12a",
+     "text": "Financia a corto algo que tarda años en dar ingresos",
      "correct": true
     },
     {
-     "id": "ft25b",
-     "text": "4.500",
-     "correct": false,
-     "why": "Has dividido entre el precio. Es entre el margen unitario."
+     "id": "fs12b",
+     "text": "Ninguno: el intangible se convierte pronto en dinero",
+     "correct": false
     },
     {
-     "id": "ft25c",
-     "text": "11.250",
-     "correct": false,
-     "why": "Has dividido entre el coste variable."
+     "id": "fs12c",
+     "text": "Tendrá demasiada caja y bajará su rentabilidad",
+     "correct": false
     },
     {
-     "id": "ft25d",
-     "text": "3.214",
-     "correct": false,
-     "why": "Has sumado 20 + 8. Se restan."
+     "id": "fs12d",
+     "text": "Sus proveedores dejarán de darle crédito comercial",
+     "correct": false
+    },
+    {
+     "id": "fs12e",
+     "text": "Su patrimonio neto subirá más que sus activos",
+     "correct": false
     }
    ],
-   "explain": "90.000 / (20 − 8) = 7.500."
+   "explain": "Las inversiones a largo se financian con fondos propios o deuda a largo."
   },
   {
-   "id": "ft26",
+   "id": "fs13",
    "type": "mc",
    "multi": false,
-   "text": "Costes fijos 120.000 € y margen bruto del 60 % de las ventas. ¿Punto muerto en euros?",
-   "topic": "Punto de equilibrio",
+   "topic": "Vertical y horizontal",
    "points": 1,
+   "text": "Las ventas suben un 25 % y el beneficio baja un 10 %. ¿Dónde miras primero?",
    "options": [
     {
-     "id": "ft26a",
-     "text": "200.000 €",
+     "id": "fs13a",
+     "text": "En qué gasto ha crecido más que las ventas",
      "correct": true
     },
     {
-     "id": "ft26b",
-     "text": "72.000 €",
-     "correct": false,
-     "why": "Has multiplicado. Se divide."
+     "id": "fs13b",
+     "text": "En si ha subido el capital social este año",
+     "correct": false
     },
     {
-     "id": "ft26c",
-     "text": "300.000 €",
-     "correct": false,
-     "why": "Has dividido entre el 40 % de costes variables."
+     "id": "fs13c",
+     "text": "En cuántos días tarda en pagar a proveedores",
+     "correct": false
     },
     {
-     "id": "ft26d",
-     "text": "192.000 €",
+     "id": "fs13d",
+     "text": "En si el activo corriente supera al pasivo",
+     "correct": false
+    },
+    {
+     "id": "fs13e",
+     "text": "En cuánto pesa el inmovilizado material",
      "correct": false
     }
    ],
-   "explain": "120.000 / 0,60 = 200.000 €."
-  },
-  {
-   "id": "ft27",
-   "type": "mc",
-   "multi": false,
-   "text": "Cobertura del punto muerto = 0,90. ¿Qué significa?",
-   "topic": "Punto de equilibrio",
-   "points": 1,
-   "options": [
-    {
-     "id": "ft27a",
-     "text": "Con las ventas solas no cubre sus costes",
-     "correct": true
-    },
-    {
-     "id": "ft27b",
-     "text": "Tiene un margen de seguridad del 90 %",
-     "correct": false
-    },
-    {
-     "id": "ft27c",
-     "text": "Gana un 10 % sobre ventas",
-     "correct": false
-    },
-    {
-     "id": "ft27d",
-     "text": "Vende un 90 % más del mínimo",
-     "correct": false
-    }
-   ],
-   "explain": "Cobertura = ventas / punto muerto. Menor que 1 → pérdidas, salvo que tenga otros ingresos."
+   "explain": "Recorre la cuenta de arriba abajo: costes variables, personal, otros gastos, financieros."
   },
   {
    "id": "ft28",
    "type": "mc",
    "multi": false,
-   "text": "Digital Legends y Mercury Steam tienen cobertura menor que 1 y aun así ganan dinero. ¿Por qué?",
    "topic": "Punto de equilibrio",
    "points": 1,
+   "text": "Digital Legends y Mercury Steam tienen cobertura menor que 1 y ganan dinero. ¿Por qué?",
    "options": [
     {
      "id": "ft28a",
-     "text": "Por los otros ingresos de explotación",
+     "text": "Tienen otros ingresos de explotación",
      "correct": true
     },
     {
      "id": "ft28b",
-     "text": "Porque no pagan impuestos",
+     "text": "No pagan impuestos sobre beneficios",
      "correct": false
     },
     {
      "id": "ft28c",
-     "text": "Porque no tienen costes fijos",
+     "text": "No tienen ningún coste fijo",
      "correct": false
     },
     {
      "id": "ft28d",
-     "text": "Porque sus ventas bajan",
+     "text": "Venden más de lo que producen",
+     "correct": false
+    },
+    {
+     "id": "ft28e",
+     "text": "Sus costes variables son negativos",
      "correct": false
     }
    ],
-   "explain": "El punto muerto básico solo cuenta ventas. Por eso en la práctica 5 se recalcula restando los otros ingresos a los costes fijos."
+   "explain": "El punto muerto básico solo cuenta las ventas. Por eso se recalcula con los otros ingresos."
   },
   {
    "id": "ft29",
    "type": "mc",
    "multi": false,
-   "text": "¿Qué baja el punto muerto?",
    "topic": "Punto de equilibrio",
    "points": 1,
+   "text": "¿Qué hace BAJAR el punto muerto?",
    "options": [
     {
      "id": "ft29a",
-     "text": "Reducir costes fijos o aumentar el margen de contribución",
+     "text": "Reducir los costes fijos",
      "correct": true
     },
     {
      "id": "ft29b",
-     "text": "Aumentar la plantilla fija",
-     "correct": false
+     "text": "Vender más unidades",
+     "correct": false,
+     "why": "Mejora la cobertura, pero no mueve el punto muerto."
     },
     {
      "id": "ft29c",
-     "text": "Bajar el precio sin tocar costes",
+     "text": "Bajar el precio de venta",
      "correct": false,
-     "why": "Bajar el precio reduce el margen y sube el punto muerto."
+     "why": "Reduce el margen y lo sube."
     },
     {
      "id": "ft29d",
-     "text": "Vender más unidades",
-     "correct": false,
-     "why": "Vender más mejora la cobertura, no el punto muerto."
+     "text": "Ampliar la plantilla fija",
+     "correct": false
+    },
+    {
+     "id": "ft29e",
+     "text": "Subir el coste variable",
+     "correct": false
     }
    ],
-   "explain": "PM = costes fijos / margen. Vender más mejora la cobertura, pero no mueve el punto muerto."
+   "explain": "Punto muerto = costes fijos / margen."
   },
   {
-   "id": "ft30",
+   "id": "fs14",
    "type": "mc",
    "multi": false,
-   "text": "ROA = margen económico × rotación. Margen 26 % y rotación 0,45. ¿ROA?",
-   "topic": "Rentabilidad y conclusiones",
+   "topic": "Punto de equilibrio",
    "points": 1,
+   "text": "¿Qué gasto es un coste FIJO en las prácticas de clase?",
    "options": [
     {
-     "id": "ft30a",
-     "text": "11,7 %",
+     "id": "fs14a",
+     "text": "Los gastos de personal",
      "correct": true
     },
     {
-     "id": "ft30b",
-     "text": "57,8 %",
+     "id": "fs14b",
+     "text": "Las compras de mercancías",
      "correct": false
     },
     {
-     "id": "ft30c",
-     "text": "26,45 %",
+     "id": "fs14c",
+     "text": "Las comisiones por cada venta",
      "correct": false
     },
     {
-     "id": "ft30d",
-     "text": "1,7 %",
+     "id": "fs14d",
+     "text": "Los aprovisionamientos",
+     "correct": false
+    },
+    {
+     "id": "fs14e",
+     "text": "Las subcontratas por copia vendida",
      "correct": false
     }
    ],
-   "explain": "0,26 · 0,45 = 0,117. Una empresa con buen margen puede rendir poco si rota poco."
+   "explain": "Fijos: personal, otros gastos de explotación, amortizaciones, gastos financieros e impuestos."
+  },
+  {
+   "id": "fs15",
+   "type": "mc",
+   "multi": false,
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "text": "Alfa vende 180.000 € con cobertura 1,2. Beta vende 300.000 € con cobertura 0,9. ¿Qué concluyes?",
+   "options": [
+    {
+     "id": "fs15a",
+     "text": "Alfa es menos arriesgada, aunque venda menos",
+     "correct": true
+    },
+    {
+     "id": "fs15b",
+     "text": "Beta es menos arriesgada, porque vende más",
+     "correct": false
+    },
+    {
+     "id": "fs15c",
+     "text": "Las dos tienen pérdidas con sus ventas",
+     "correct": false
+    },
+    {
+     "id": "fs15d",
+     "text": "Beta tiene un colchón del 90 % de sus ventas",
+     "correct": false
+    },
+    {
+     "id": "fs15e",
+     "text": "Alfa necesita vender un 20 % más para no perder",
+     "correct": false
+    }
+   ],
+   "explain": "Lo importante es cuánto superas tu punto muerto, no cuánto vendes."
+  },
+  {
+   "id": "fs16",
+   "type": "mc",
+   "multi": false,
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "text": "Una empresa solo cubre costes gracias a los otros ingresos. ¿Qué riesgo señalas?",
+   "options": [
+    {
+     "id": "fs16a",
+     "text": "Si desaparecen, entraría en pérdidas",
+     "correct": true
+    },
+    {
+     "id": "fs16b",
+     "text": "Si aumentan, bajaría su rentabilidad",
+     "correct": false
+    },
+    {
+     "id": "fs16c",
+     "text": "Su punto muerto es imposible de calcular",
+     "correct": false
+    },
+    {
+     "id": "fs16d",
+     "text": "Tiene demasiado dinero parado en caja",
+     "correct": false
+    },
+    {
+     "id": "fs16e",
+     "text": "Sus ventas crecerán demasiado deprisa",
+     "correct": false
+    }
+   ],
+   "explain": "Recomienda mantenerlos y, a la vez, mejorar ventas, margen o costes fijos."
   },
   {
    "id": "ft31",
    "type": "mc",
    "multi": false,
-   "text": "Mercury Steam gana 69 € por cada 100 € vendidos y Digital Legends 18 €, pero Digital tiene mejor ROE. ¿Por qué?",
-   "topic": "Rentabilidad y conclusiones",
+   "topic": "Rentabilidad",
    "points": 1,
+   "text": "Mercury gana 69 € por cada 100 vendidos y Digital 18 €, pero Digital tiene mejor ROE. ¿Por qué?",
    "options": [
     {
      "id": "ft31a",
-     "text": "Digital lo consigue con muchos menos activos y fondos propios",
+     "text": "Usa muchos menos activos y fondos propios",
      "correct": true
     },
     {
      "id": "ft31b",
-     "text": "Digital paga más impuestos",
+     "text": "Paga muchos menos impuestos que Mercury",
      "correct": false
     },
     {
      "id": "ft31c",
-     "text": "Mercury tiene pérdidas",
+     "text": "Reparte muchos más dividendos a sus socios",
      "correct": false
     },
     {
      "id": "ft31d",
-     "text": "El ROE no depende del beneficio",
+     "text": "Cobra a sus clientes mucho antes que Mercury",
+     "correct": false
+    },
+    {
+     "id": "ft31e",
+     "text": "Tiene una deuda mucho más barata y a largo",
      "correct": false
     }
    ],
-   "explain": "Es la conclusión de la práctica 5: su menor volumen de activos y fondos propios compensa el menor beneficio."
+   "explain": "Es la conclusión de la práctica 5."
   },
   {
-   "id": "ft32",
+   "id": "fs17",
    "type": "mc",
    "multi": false,
-   "text": "¿Cuál es la mejor frase de conclusión?",
-   "topic": "Rentabilidad y conclusiones",
+   "topic": "Rentabilidad",
    "points": 1,
+   "text": "Buen margen y mal ROA. ¿Qué está fallando?",
    "options": [
     {
-     "id": "ft32a",
-     "text": "«La disponibilidad (0,06) está por debajo del mínimo (0,2) porque tiene 42.000 € sin cobrar; puede tener problemas de pagos inmediatos»",
+     "id": "fs17a",
+     "text": "La rotación: vende poco para su activo",
      "correct": true
     },
     {
-     "id": "ft32b",
-     "text": "«La disponibilidad es 0,06»",
+     "id": "fs17b",
+     "text": "Los impuestos: paga más que el sector",
      "correct": false
     },
     {
-     "id": "ft32c",
-     "text": "«La empresa va mal de liquidez»",
+     "id": "fs17c",
+     "text": "El margen: gana poco en cada venta",
      "correct": false
     },
     {
-     "id": "ft32d",
-     "text": "«La disponibilidad es baja y hay que mejorarla»",
+     "id": "fs17d",
+     "text": "La deuda: paga demasiados intereses",
+     "correct": false
+    },
+    {
+     "id": "fs17e",
+     "text": "El personal: tiene demasiada plantilla",
      "correct": false
     }
    ],
-   "explain": "Dato + referencia + causa + consecuencia. Las demás repiten el dato u opinan sin apoyarse en nada."
+   "explain": "ROA = margen económico × rotación."
   },
   {
-   "id": "ft33",
+   "id": "fs18",
    "type": "mc",
    "multi": false,
+   "topic": "Rentabilidad",
+   "points": 1,
+   "text": "¿Por qué se suman las amortizaciones en el flujo de caja económico?",
+   "options": [
+    {
+     "id": "fs18a",
+     "text": "Son un gasto que no hace salir dinero",
+     "correct": true
+    },
+    {
+     "id": "fs18b",
+     "text": "Son un ingreso que cobrará el año que viene",
+     "correct": false
+    },
+    {
+     "id": "fs18c",
+     "text": "Son una deuda que no tiene intereses",
+     "correct": false
+    },
+    {
+     "id": "fs18d",
+     "text": "Son un beneficio que no paga impuestos",
+     "correct": false
+    },
+    {
+     "id": "fs18e",
+     "text": "Son un pago que ya se hizo a los socios",
+     "correct": false
+    }
+   ],
+   "explain": "Restan beneficio, pero el dinero sigue en la empresa."
+  },
+  {
+   "id": "fs19",
+   "type": "mc",
+   "multi": false,
+   "topic": "Rentabilidad",
+   "points": 1,
+   "text": "El ROE sube solo porque ha aumentado mucho la deuda. ¿Qué comentas?",
+   "options": [
+    {
+     "id": "fs19a",
+     "text": "Gana rentabilidad, pero asume más riesgo",
+     "correct": true
+    },
+    {
+     "id": "fs19b",
+     "text": "Gana rentabilidad y además reduce su riesgo",
+     "correct": false
+    },
+    {
+     "id": "fs19c",
+     "text": "Pierde rentabilidad, porque hay más activo",
+     "correct": false
+    },
+    {
+     "id": "fs19d",
+     "text": "No cambia nada, porque la deuda no cuenta",
+     "correct": false
+    },
+    {
+     "id": "fs19e",
+     "text": "Mejora su solvencia gracias a los intereses",
+     "correct": false
+    }
+   ],
+   "explain": "Es el apalancamiento: con menos fondos propios, el mismo beneficio da más ROE."
+  },
+  {
+   "id": "fs20",
+   "type": "mc",
+   "multi": false,
+   "topic": "Rentabilidad",
+   "points": 1,
+   "text": "Las ventas por empleado son de 70.000 € y en el sector, de 90.000 €. ¿Qué concluyes?",
+   "options": [
+    {
+     "id": "fs20a",
+     "text": "Su plantilla es menos productiva que la media",
+     "correct": true
+    },
+    {
+     "id": "fs20b",
+     "text": "Su plantilla cobra menos que la del sector",
+     "correct": false
+    },
+    {
+     "id": "fs20c",
+     "text": "Tiene 20.000 empleados menos que la media",
+     "correct": false
+    },
+    {
+     "id": "fs20d",
+     "text": "Sus ventas totales son menores que la media",
+     "correct": false
+    },
+    {
+     "id": "fs20e",
+     "text": "Su beneficio por empleado es de 20.000 €",
+     "correct": false
+    }
+   ],
+   "explain": "Es el caso de Virtual Games: conviene subir ventas sin ampliar plantilla."
+  },
+  {
+   "id": "fs21",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "text": "¿Qué palabra introduce mejor la causa en una conclusión?",
+   "options": [
+    {
+     "id": "fs21a",
+     "text": "«Debido a…»",
+     "correct": true
+    },
+    {
+     "id": "fs21b",
+     "text": "«Por lo tanto…»",
+     "correct": false
+    },
+    {
+     "id": "fs21c",
+     "text": "«Sin embargo…»",
+     "correct": false
+    },
+    {
+     "id": "fs21d",
+     "text": "«En cambio…»",
+     "correct": false
+    },
+    {
+     "id": "fs21e",
+     "text": "«En resumen…»",
+     "correct": false
+    }
+   ],
+   "explain": "«Por lo tanto» introduce la consecuencia; «sin embargo» y «en cambio», un contraste."
+  },
+  {
+   "id": "fs22",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "text": "¿En qué orden conviene escribir una conclusión?",
+   "options": [
+    {
+     "id": "fs22a",
+     "text": "Dato, referencia, causa y consecuencia",
+     "correct": true
+    },
+    {
+     "id": "fs22b",
+     "text": "Consecuencia, recomendación, dato y causa",
+     "correct": false
+    },
+    {
+     "id": "fs22c",
+     "text": "Recomendación, referencia, dato y opinión",
+     "correct": false
+    },
+    {
+     "id": "fs22d",
+     "text": "Causa, opinión, recomendación y referencia",
+     "correct": false
+    },
+    {
+     "id": "fs22e",
+     "text": "Dato, opinión, recomendación y resumen",
+     "correct": false
+    }
+   ],
+   "explain": "Primero cómo está, luego por qué y al final qué puede pasar. Las recomendaciones van aparte."
+  },
+  {
+   "id": "fs23",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "text": "«La empresa tiene una liquidez de 0,9.» ¿Por qué no es una conclusión?",
+   "options": [
+    {
+     "id": "fs23a",
+     "text": "Repite el dato sin interpretarlo",
+     "correct": true
+    },
+    {
+     "id": "fs23b",
+     "text": "Usa un ratio que no es importante",
+     "correct": false
+    },
+    {
+     "id": "fs23c",
+     "text": "Da una cifra imposible en ese ratio",
+     "correct": false
+    },
+    {
+     "id": "fs23d",
+     "text": "Le falta calcular el punto muerto",
+     "correct": false
+    },
+    {
+     "id": "fs23e",
+     "text": "Debería ir en las recomendaciones",
+     "correct": false
+    }
+   ],
+   "explain": "El ratio ya te lo dan. Los puntos están en interpretarlo."
+  },
+  {
+   "id": "fs24",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "text": "¿Cuál de estas frases une mejor varios ratios?",
+   "options": [
+    {
+     "id": "fs24a",
+     "text": "Cobra tarde, por eso no tiene caja y recurre a deuda cara",
+     "correct": true
+    },
+    {
+     "id": "fs24b",
+     "text": "Cobra a 110 días, la caja es baja y la deuda es del 61 %",
+     "correct": false
+    },
+    {
+     "id": "fs24c",
+     "text": "El cobro está mal, la caja está mal y la deuda también",
+     "correct": false
+    },
+    {
+     "id": "fs24d",
+     "text": "Tiene tres ratios por debajo de la media de su sector",
+     "correct": false
+    },
+    {
+     "id": "fs24e",
+     "text": "El cobro, la caja y la deuda son tres ratios importantes",
+     "correct": false
+    }
+   ],
+   "explain": "Enlaza causa y efecto. Las demás solo enumeran."
+  },
+  {
+   "id": "fs25",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "text": "La rotación del activo es 1,4. ¿Qué necesitas para concluir?",
+   "options": [
+    {
+     "id": "fs25a",
+     "text": "La rotación del sector o de otra empresa",
+     "correct": true
+    },
+    {
+     "id": "fs25b",
+     "text": "La referencia fija, que es entre 1 y 2",
+     "correct": false
+    },
+    {
+     "id": "fs25c",
+     "text": "El número de empleados que tiene",
+     "correct": false
+    },
+    {
+     "id": "fs25d",
+     "text": "El capital social que aportaron los socios",
+     "correct": false
+    },
+    {
+     "id": "fs25e",
+     "text": "El plazo medio de pago a proveedores",
+     "correct": false
+    }
+   ],
+   "explain": "Las rotaciones no tienen referencia fija: se comparan."
+  },
+  {
+   "id": "fs26",
+   "type": "mc",
+   "multi": false,
+   "topic": "Comentar y concluir",
+   "points": 1,
+   "text": "Un ratio está bien. ¿Lo comentas en el examen?",
+   "options": [
+    {
+     "id": "fs26a",
+     "text": "Sí, en breve, y recomiendas mantenerlo",
+     "correct": true
+    },
+    {
+     "id": "fs26b",
+     "text": "No, solo se comentan los problemas graves",
+     "correct": false
+    },
+    {
+     "id": "fs26c",
+     "text": "Sí, y recomiendas cambiarlo por si acaso",
+     "correct": false
+    },
+    {
+     "id": "fs26d",
+     "text": "No, porque restaría puntos a lo demás",
+     "correct": false
+    },
+    {
+     "id": "fs26e",
+     "text": "Sí, pero sin decir la cifra ni la referencia",
+     "correct": false
+    }
+   ],
+   "explain": "Pablo comenta también lo que va bien y recomienda mantenerlo."
+  },
+  {
+   "id": "fs27",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
    "text": "¿Cuál es la recomendación más concreta?",
-   "topic": "Rentabilidad y conclusiones",
-   "points": 1,
    "options": [
     {
-     "id": "ft33a",
-     "text": "Ofrecer descuento por pronto pago para bajar el cobro de 110 a 60 días y devolver préstamos a corto con ese dinero",
+     "id": "fs27a",
+     "text": "Dar un 2 % de descuento a quien pague en 30 días",
      "correct": true
     },
     {
-     "id": "ft33b",
-     "text": "Mejorar la liquidez",
+     "id": "fs27b",
+     "text": "Mejorar la gestión del cobro a los clientes",
      "correct": false
     },
     {
-     "id": "ft33c",
-     "text": "Reducir gastos y aumentar ingresos",
+     "id": "fs27c",
+     "text": "Intentar que los clientes paguen mucho antes",
      "correct": false
     },
     {
-     "id": "ft33d",
-     "text": "Gestionar mejor los clientes",
+     "id": "fs27d",
+     "text": "Cuidar la liquidez durante los próximos meses",
+     "correct": false
+    },
+    {
+     "id": "fs27e",
+     "text": "Controlar mejor las facturas de la empresa",
      "correct": false
     }
    ],
-   "explain": "Pablo pide recomendaciones concretas: qué hacer, con qué cifra y qué problema resuelve."
+   "explain": "Dice qué hacer, cómo y con qué cifra."
   },
   {
-   "id": "ft34",
+   "id": "fs28",
    "type": "mc",
    "multi": false,
-   "text": "Una empresa tiene liquidez 3,1, capitalización 0,62 y rotación 0,45. ¿Qué le recomiendas?",
-   "topic": "Rentabilidad y conclusiones",
+   "topic": "Recomendar",
    "points": 1,
+   "text": "¿Qué debe llevar toda recomendación?",
    "options": [
     {
-     "id": "ft34a",
-     "text": "Invertir el exceso de caja en proyectos que generen ventas, o devolver deuda",
+     "id": "fs28a",
+     "text": "Una acción y el problema que resuelve",
      "correct": true
     },
     {
-     "id": "ft34b",
-     "text": "Pedir más préstamos a largo plazo para tener caja",
+     "id": "fs28b",
+     "text": "Una fórmula y el resultado del ratio",
      "correct": false
     },
     {
-     "id": "ft34c",
-     "text": "Ampliar capital",
+     "id": "fs28c",
+     "text": "Una opinión y un deseo para la empresa",
      "correct": false
     },
     {
-     "id": "ft34d",
-     "text": "Alargar el plazo de cobro",
+     "id": "fs28d",
+     "text": "Un dato del sector y su referencia",
+     "correct": false
+    },
+    {
+     "id": "fs28e",
+     "text": "Una crítica y el nombre del responsable",
      "correct": false
     }
    ],
-   "explain": "Le sobran recursos y los usa poco. Es un caso parecido al de Mercury Steam."
+   "explain": "Acción + cómo + qué mejora. Una cifra u objetivo suma."
   },
   {
-   "id": "ft35",
+   "id": "fs29",
    "type": "mc",
    "multi": false,
-   "text": "¿Qué es la autofinanciación?",
-   "topic": "Rentabilidad y conclusiones",
+   "topic": "Recomendar",
    "points": 1,
+   "text": "Hay exceso de caja y deuda cara a la vez. ¿Qué recomiendas?",
    "options": [
     {
-     "id": "ft35a",
-     "text": "Flujo de caja económico − dividendos",
+     "id": "fs29a",
+     "text": "Usar la caja que sobra para devolver deuda",
      "correct": true
     },
     {
-     "id": "ft35b",
-     "text": "Beneficio neto − dividendos",
-     "correct": false,
-     "why": "Faltan las amortizaciones y los deterioros. Otro error de la respuesta del año pasado."
-    },
-    {
-     "id": "ft35c",
-     "text": "Préstamos − disponible",
+     "id": "fs29b",
+     "text": "Pedir otro préstamo y guardar más caja",
      "correct": false
     },
     {
-     "id": "ft35d",
-     "text": "Ventas − costes variables",
+     "id": "fs29c",
+     "text": "Dar más plazo a los clientes para vender",
+     "correct": false
+    },
+    {
+     "id": "fs29d",
+     "text": "Ampliar capital para tener más dinero",
+     "correct": false
+    },
+    {
+     "id": "fs29e",
+     "text": "Retrasar el pago a todos los proveedores",
      "correct": false
     }
    ],
-   "explain": "Flujo de caja económico = beneficio neto + amortizaciones + deterioros. Se suman porque son gastos que no suponen salida de dinero."
+   "explain": "Resuelve los dos problemas a la vez: pagas menos intereses y dejas de tener dinero parado."
+  },
+  {
+   "id": "fs30",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "text": "¿Qué dos recomendaciones se contradicen?",
+   "options": [
+    {
+     "id": "fs30a",
+     "text": "Reducir deuda a corto y pedir un préstamo a corto",
+     "correct": true
+    },
+    {
+     "id": "fs30b",
+     "text": "Cobrar antes a clientes y devolver deuda a corto",
+     "correct": false
+    },
+    {
+     "id": "fs30c",
+     "text": "Reducir costes fijos y renegociar comisiones",
+     "correct": false
+    },
+    {
+     "id": "fs30d",
+     "text": "Limitar dividendos y reforzar fondos propios",
+     "correct": false
+    },
+    {
+     "id": "fs30e",
+     "text": "Pagar más tarde y cobrar antes a los clientes",
+     "correct": false
+    }
+   ],
+   "explain": "Antes de entregar, repasa que tus recomendaciones no choquen entre sí."
+  },
+  {
+   "id": "fs31",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "text": "Quieres que una empresa dependa menos de la deuda. ¿Qué recomiendas?",
+   "options": [
+    {
+     "id": "fs31a",
+     "text": "Dejar en la empresa los beneficios de este año",
+     "correct": true
+    },
+    {
+     "id": "fs31b",
+     "text": "Repartir entre los socios los beneficios de este año",
+     "correct": false
+    },
+    {
+     "id": "fs31c",
+     "text": "Cambiar la deuda a largo plazo por deuda a corto",
+     "correct": false
+    },
+    {
+     "id": "fs31d",
+     "text": "Comprar más activos pagando con un préstamo",
+     "correct": false
+    },
+    {
+     "id": "fs31e",
+     "text": "Pagar a los proveedores antes de que venza",
+     "correct": false
+    }
+   ],
+   "explain": "Suben los fondos propios sin pedir dinero a nadie."
+  },
+  {
+   "id": "fs32",
+   "type": "mc",
+   "multi": false,
+   "topic": "Recomendar",
+   "points": 1,
+   "text": "La empresa necesita financiar el desarrollo de un juego de 3 años. ¿Qué recomiendas?",
+   "options": [
+    {
+     "id": "fs32a",
+     "text": "Un préstamo a largo plazo o capital de socios",
+     "correct": true
+    },
+    {
+     "id": "fs32b",
+     "text": "Una póliza de crédito que venza en 6 meses",
+     "correct": false
+    },
+    {
+     "id": "fs32c",
+     "text": "Retrasar el pago de las nóminas del equipo",
+     "correct": false
+    },
+    {
+     "id": "fs32d",
+     "text": "Usar toda la caja y quedarse sin disponible",
+     "correct": false
+    },
+    {
+     "id": "fs32e",
+     "text": "Un préstamo a corto que se renueva cada año",
+     "correct": false
+    }
+   ],
+   "explain": "El plazo de la financiación debe encajar con el de la inversión."
   }
  ]
 }
