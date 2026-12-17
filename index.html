@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Test Builder</title>
+<title>Burbuja</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <body>
 <header>
   <div class="bar">
-    <h1><svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M8.5 16.8l4.6 4.6 10.4-10.8" fill="none" stroke="var(--on-accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26.5" cy="6" r="2.2" fill="var(--on-accent)" opacity=".55"/></svg><span class="brand">Test Builder</span></h1>
+    <h1><svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="14.5" cy="17.5" r="14" fill="var(--accent)"/><path d="M8.4 18l4.4 4.4 8.4-8.9" fill="none" stroke="var(--on-accent)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28.4" cy="3.6" r="3.1" fill="var(--accent)"/></svg><span class="brand">Burbuja</span></h1>
     <div class="tabs row">
       <button data-mode="lib" class="active">Biblioteca</button>
       <button data-mode="take"><span class="long">Hacer </span><span class="cap">test</span></button>
@@ -917,7 +917,7 @@
   $("#bkOut").addEventListener("click", () => {
     const d = { app: "test-builder", at: new Date().toISOString(), data: Object.fromEntries(bkKeys().map(k => [k, localStorage.getItem(k)])) };
     const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(d)], { type: "application/json" }));
-    a.download = "progreso_test_builder.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    a.download = "progreso_burbuja.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
   $("#bkIn").addEventListener("click", () => $("#bkFile").click());
   $("#bkFile").addEventListener("change", async e => {
