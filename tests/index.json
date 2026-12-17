@@ -1,5 +1,29 @@
 [
   {
+    "file": "finances_simulacro.json",
+    "subject": "Anàlisi Financer i Comptable",
+    "tools": [
+      "calc"
+    ],
+    "color": "ocre"
+  },
+  {
+    "file": "finances_examen_2025.json",
+    "subject": "Anàlisi Financer i Comptable",
+    "tools": [
+      "calc"
+    ],
+    "color": "ocre"
+  },
+  {
+    "file": "finances_test.json",
+    "subject": "Anàlisi Financer i Comptable",
+    "tools": [
+      "calc"
+    ],
+    "color": "ocre"
+  },
+  {
     "file": "test_temas4-6.json",
     "subject": "Empreses. Estudi de casos",
     "color": "petroleo"

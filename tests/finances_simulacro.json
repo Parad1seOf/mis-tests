@@ -1,0 +1,730 @@
+{
+ "title": "Simulacro · Anàlisi Financer i Comptable (con el formato del 18 de diciembre)",
+ "desc": "Tres ejercicios inventados con el formato que ha descrito Pablo: ratios ya calculados, algún cálculo (vertical, horizontal, punto de equilibrio), comentarios, conclusiones y recomendaciones. Dos horas, en papel, con calculadora.",
+ "shuffleQ": false,
+ "shuffleO": false,
+ "instant": false,
+ "kind": "exam",
+ "data": {
+  "neb": [
+   {
+    "caption": "Nébula Games, balance (€)",
+    "table": [
+     [
+      "",
+      "2026",
+      "2025"
+     ],
+     [
+      "ACTIVO NO CORRIENTE",
+      "220.000",
+      "160.000"
+     ],
+     [
+      "Inmovilizado intangible",
+      "180.000",
+      "120.000"
+     ],
+     [
+      "Inmovilizado material",
+      "30.000",
+      "32.000"
+     ],
+     [
+      "Inversiones financieras L/P",
+      "10.000",
+      "8.000"
+     ],
+     [
+      "ACTIVO CORRIENTE",
+      "120.000",
+      "100.000"
+     ],
+     [
+      "Clientes (realizable)",
+      "110.000",
+      "60.000"
+     ],
+     [
+      "Disponible",
+      "10.000",
+      "40.000"
+     ],
+     [
+      "TOTAL ACTIVO",
+      "340.000",
+      "260.000"
+     ],
+     [
+      "PATRIMONIO NETO",
+      "128.500",
+      "115.000"
+     ],
+     [
+      "Capital",
+      "60.000",
+      "60.000"
+     ],
+     [
+      "Reservas",
+      "55.000",
+      "40.000"
+     ],
+     [
+      "Resultado del ejercicio",
+      "13.500",
+      "15.000"
+     ],
+     [
+      "PASIVO NO CORRIENTE (préstamos L/P)",
+      "60.000",
+      "70.000"
+     ],
+     [
+      "PASIVO CORRIENTE",
+      "151.500",
+      "75.000"
+     ],
+     [
+      "Préstamos C/P",
+      "101.500",
+      "40.000"
+     ],
+     [
+      "Proveedores",
+      "50.000",
+      "35.000"
+     ]
+    ]
+   },
+   {
+    "caption": "Nébula Games, cuenta de resultados (€)",
+    "table": [
+     [
+      "",
+      "2026",
+      "2025"
+     ],
+     [
+      "Ventas",
+      "400.000",
+      "320.000"
+     ],
+     [
+      "Costes variables",
+      "140.000",
+      "96.000"
+     ],
+     [
+      "MARGEN BRUTO",
+      "260.000",
+      "224.000"
+     ],
+     [
+      "Gastos de personal",
+      "170.000",
+      "140.000"
+     ],
+     [
+      "Otros gastos de explotación",
+      "45.000",
+      "42.000"
+     ],
+     [
+      "EBITDA",
+      "45.000",
+      "42.000"
+     ],
+     [
+      "Amortizaciones",
+      "15.000",
+      "14.000"
+     ],
+     [
+      "BAII",
+      "30.000",
+      "28.000"
+     ],
+     [
+      "Gastos financieros",
+      "12.000",
+      "8.000"
+     ],
+     [
+      "BAI",
+      "18.000",
+      "20.000"
+     ],
+     [
+      "Impuestos (25 %)",
+      "4.500",
+      "5.000"
+     ],
+     [
+      "BENEFICIO NETO",
+      "13.500",
+      "15.000"
+     ]
+    ]
+   }
+  ],
+  "orb": [
+   {
+    "caption": "Orbital Studio y media del sector",
+    "table": [
+     [
+      "",
+      "Orbital",
+      "Sector"
+     ],
+     [
+      "Liquidez",
+      "3,10",
+      "1,90"
+     ],
+     [
+      "Tesorería",
+      "3,10",
+      "1,10"
+     ],
+     [
+      "Disponibilidad",
+      "1,20",
+      "0,30"
+     ],
+     [
+      "Capitalización",
+      "0,62",
+      "0,45"
+     ],
+     [
+      "Endeudamiento",
+      "0,38",
+      "0,55"
+     ],
+     [
+      "Calidad de la deuda",
+      "0,22",
+      "0,30"
+     ],
+     [
+      "Gastos financieros / ventas",
+      "0,8 %",
+      "1,4 %"
+     ],
+     [
+      "Cobertura gastos financieros",
+      "18",
+      "12"
+     ],
+     [
+      "Plazo medio de cobro",
+      "35 días",
+      "50 días"
+     ],
+     [
+      "Plazo medio de pago",
+      "20 días",
+      "40 días"
+     ],
+     [
+      "Rotación del activo",
+      "0,45",
+      "1,10"
+     ],
+     [
+      "Margen económico (BAII / ventas)",
+      "26,0 %",
+      "16,0 %"
+     ],
+     [
+      "Margen neto (BN / ventas)",
+      "21,0 %",
+      "12,0 %"
+     ],
+     [
+      "Rendimiento (ROA)",
+      "11,7 %",
+      "17,6 %"
+     ],
+     [
+      "Rentabilidad (ROE)",
+      "15,2 %",
+      "29,3 %"
+     ],
+     [
+      "Política de dividendos",
+      "0,70",
+      "0,30"
+     ]
+    ]
+   }
+  ],
+  "pm": [
+   {
+    "caption": "Dos estudios de videojuegos",
+    "table": [
+     [
+      "",
+      "Estudio Alfa",
+      "Estudio Beta"
+     ],
+     [
+      "Ventas",
+      "180.000 €",
+      "300.000 €"
+     ],
+     [
+      "Unidades vendidas",
+      "9.000",
+      "—"
+     ],
+     [
+      "Precio por unidad",
+      "20 €",
+      "—"
+     ],
+     [
+      "Costes variables",
+      "8 € por unidad",
+      "90.000 €"
+     ],
+     [
+      "Costes fijos",
+      "90.000 €",
+      "231.000 €"
+     ],
+     [
+      "Otros ingresos de explotación",
+      "0 €",
+      "60.000 €"
+     ]
+    ]
+   }
+  ]
+ },
+ "minutes": 120,
+ "questions": [
+  {
+   "id": "mk001",
+   "topic": "Ejercicio 1 · Vertical y horizontal (4 puntos)",
+   "text": "Nébula Games. ANÁLISIS VERTICAL del balance de 2026: peso de cada partida sobre el total del activo (en %).",
+   "points": 0.5,
+   "type": "fields",
+   "fields": [
+    {
+     "label": "Inmovilizado intangible",
+     "accept": [
+      "52.9"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Clientes",
+     "accept": [
+      "32.4"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Disponible",
+     "accept": [
+      "2.9"
+     ],
+     "tol": 0.1
+    },
+    {
+     "label": "Patrimonio neto",
+     "accept": [
+      "37.8"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Pasivo no corriente",
+     "accept": [
+      "17.6"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Pasivo corriente",
+     "accept": [
+      "44.6"
+     ],
+     "tol": 0.15
+    }
+   ],
+   "explain": "Partida / total activo · 100. Por ejemplo, intangible = 180.000 / 340.000 = 52,9 %. En 2025 eran: 46,2 %, 23,1 %, 15,4 %, 44,2 %, 26,9 % y 28,8 %.",
+   "data": "neb"
+  },
+  {
+   "id": "mk002",
+   "topic": "Ejercicio 1 · Vertical y horizontal (4 puntos)",
+   "text": "ANÁLISIS HORIZONTAL del balance: variación de 2025 a 2026 (en %, con signo).",
+   "points": 0.5,
+   "type": "fields",
+   "fields": [
+    {
+     "label": "Total activo",
+     "accept": [
+      "30.8"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Clientes",
+     "accept": [
+      "83.3"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Disponible",
+     "accept": [
+      "-75"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Pasivo corriente",
+     "accept": [
+      "102"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Préstamos C/P",
+     "accept": [
+      "153.8",
+      "153.75"
+     ],
+     "tol": 0.15
+    }
+   ],
+   "explain": "(2026 − 2025) / 2025 · 100. Disponible = (10.000 − 40.000) / 40.000 = −75 %. El denominador siempre es el año antiguo.",
+   "data": "neb"
+  },
+  {
+   "id": "mk003",
+   "topic": "Ejercicio 1 · Vertical y horizontal (4 puntos)",
+   "text": "Cuenta de resultados: vertical de 2026 (sobre ventas) y horizontal (en %).",
+   "points": 0.5,
+   "type": "fields",
+   "fields": [
+    {
+     "label": "Costes variables / ventas 2026",
+     "accept": [
+      "35"
+     ],
+     "tol": 0.1
+    },
+    {
+     "label": "Margen bruto / ventas 2026",
+     "accept": [
+      "65"
+     ],
+     "tol": 0.1
+    },
+    {
+     "label": "Beneficio neto / ventas 2026",
+     "accept": [
+      "3.4",
+      "3.375"
+     ],
+     "tol": 0.06
+    },
+    {
+     "label": "Variación de las ventas",
+     "accept": [
+      "25"
+     ],
+     "tol": 0.1
+    },
+    {
+     "label": "Variación de los costes variables",
+     "accept": [
+      "45.8"
+     ],
+     "tol": 0.15
+    },
+    {
+     "label": "Variación del beneficio neto",
+     "accept": [
+      "-10"
+     ],
+     "tol": 0.1
+    }
+   ],
+   "explain": "En 2025 los costes variables eran el 30 % y el beneficio neto el 4,7 % de las ventas. Las ventas suben un 25 %, pero los costes variables suben un 45,8 %: por eso el beneficio baja un 10 %.",
+   "data": "neb"
+  },
+  {
+   "id": "mk004",
+   "topic": "Ejercicio 1 · Vertical y horizontal (4 puntos)",
+   "text": "Comenta los cambios más importantes del BALANCE de Nébula entre 2025 y 2026.",
+   "points": 1,
+   "type": "text",
+   "solution": "INVERSIÓN (ACTIVO). El activo crece un 31 %, sobre todo por el intangible (+50 %), que ya pesa un 53 %: es normal en un estudio que desarrolla juegos. Los clientes suben un 83 %, mucho más que las ventas (+25 %): está cobrando más tarde. El disponible cae un 75 % y pasa del 15,4 % al 2,9 % del activo.\n\nFINANCIACIÓN. El patrimonio neto crece poco (+12 %) y su peso baja del 44,2 % al 37,8 %. El pasivo corriente se duplica (+102 %) y pasa del 28,8 % al 44,6 %, por los préstamos a corto (+154 %). El pasivo no corriente baja.\n\nCONCLUSIÓN. Ha pagado inversiones a largo plazo (intangible) con deuda a corto. El activo corriente (120.000 €) ya no cubre el pasivo corriente (151.500 €): el fondo de maniobra es −31.500 € cuando en 2025 era +25.000 €. Hay riesgo de impago.",
+   "accept": [],
+   "rows": 10,
+   "data": "neb"
+  },
+  {
+   "id": "mk005",
+   "topic": "Ejercicio 1 · Vertical y horizontal (4 puntos)",
+   "text": "Comenta la CUENTA DE RESULTADOS: ¿por qué vende más y gana menos?",
+   "points": 0.75,
+   "type": "text",
+   "solution": "Las ventas crecen un 25 %, pero el beneficio neto baja un 10 % y pasa del 4,7 % al 3,4 % de las ventas.\n\nCausas: (1) los costes variables crecen casi el doble que las ventas (+46 %) y pasan del 30 % al 35 %, así que el margen bruto cae del 70 % al 65 %; (2) los gastos financieros suben un 50 % por los nuevos préstamos a corto.\n\nEn cambio, personal (43 %) y otros gastos (11 %) pesan menos o casi igual que antes, así que el problema no está en la estructura.\n\nConclusión: crece, pero con ventas menos rentables.",
+   "accept": [],
+   "rows": 8,
+   "data": "neb"
+  },
+  {
+   "id": "mk006",
+   "topic": "Ejercicio 1 · Vertical y horizontal (4 puntos)",
+   "text": "Da 3 recomendaciones concretas a Nébula.",
+   "points": 0.75,
+   "type": "text",
+   "solution": "1. Cobrar antes: volver al plazo de 2025 (68 días; ahora son 100) con anticipos y descuento por pronto pago. Libera unos 35.000 € para la caja. → Falta de liquidez.\n2. Pasar parte de los préstamos a corto a largo plazo: el intangible tarda años en dar ingresos y debe financiarse a largo. → Fondo de maniobra negativo y calidad de la deuda.\n3. Recuperar el margen bruto: renegociar comisiones de plataformas y subcontratas, o revisar precios. Volver al 30 % de costes variables da 20.000 € más. → Caída del beneficio.\n\nTambién valen: frenar nuevas inversiones en intangible hasta recuperar caja, o ampliar capital.",
+   "accept": [],
+   "rows": 8,
+   "data": "neb"
+  },
+  {
+   "id": "mk007",
+   "topic": "Ejercicio 2 · Ratios e interpretación (3 puntos)",
+   "text": "Orbital Studio. Te dan los ratios calculados. Interpreta cada uno con su referencia.",
+   "points": 1,
+   "type": "fields",
+   "fields": [
+    {
+     "label": "Liquidez 3,10",
+     "accept": [
+      "atención: excesivo"
+     ],
+     "options": [
+      "correcto",
+      "precaución: algo bajo",
+      "problemas: muy bajo",
+      "atención: excesivo"
+     ]
+    },
+    {
+     "label": "Disponibilidad 1,20",
+     "accept": [
+      "atención: excesivo"
+     ],
+     "options": [
+      "correcto",
+      "precaución: algo bajo",
+      "problemas: muy bajo",
+      "atención: excesivo"
+     ]
+    },
+    {
+     "label": "Capitalización 0,62",
+     "accept": [
+      "atención: excesivo"
+     ],
+     "options": [
+      "correcto",
+      "precaución: algo bajo",
+      "problemas: muy bajo",
+      "atención: excesivo"
+     ]
+    },
+    {
+     "label": "Calidad de la deuda 0,22",
+     "accept": [
+      "buena"
+     ],
+     "options": [
+      "buena",
+      "mala"
+     ]
+    },
+    {
+     "label": "Gastos financieros 0,8 %",
+     "accept": [
+      "correctos"
+     ],
+     "options": [
+      "correctos",
+      "precaución",
+      "excesivos"
+     ]
+    },
+    {
+     "label": "Plazo medio de pago 20 días",
+     "accept": [
+      "corto: paga demasiado pronto"
+     ],
+     "options": [
+      "corto: paga demasiado pronto",
+      "correcto"
+     ]
+    },
+    {
+     "label": "Rotación 0,45",
+     "accept": [
+      "baja respecto al sector"
+     ],
+     "options": [
+      "baja respecto al sector",
+      "alta respecto al sector"
+     ]
+    }
+   ],
+   "explain": "Referencias: liquidez 1,5–2,5; disponibilidad 0,2–0,4; capitalización 0,4–0,5; calidad < 0,3; gastos financieros < 1,5 %; plazo de pago > 30 días. La rotación no tiene referencia fija: se compara con el sector (1,10).\nAquí el problema es el contrario que en Virtual Games: le sobra dinero parado.",
+   "data": "orb"
+  },
+  {
+   "id": "mk008",
+   "topic": "Ejercicio 2 · Ratios e interpretación (3 puntos)",
+   "text": "Concluye sobre la situación financiera y el desempeño económico de Orbital frente al sector.",
+   "points": 1,
+   "type": "text",
+   "solution": "SITUACIÓN FINANCIERA. Es muy solvente, pero tiene recursos infrautilizados. Liquidez 3,10 (ref. 1,5–2,5) y disponibilidad 1,20 (ref. 0,2–0,4): hay exceso de caja, con un coste de oportunidad. Está sobrecapitalizada (0,62; ref. 0,4–0,5) y poco endeudada (0,38; ref. 0,5–0,6). La deuda es de buena calidad (0,22) y los intereses no son un problema (0,8 % de ventas, cobertura 18). Cobra pronto (35 días) y paga demasiado pronto (20 días; ref. > 30).\n\nDESEMPEÑO ECONÓMICO. Es más eficiente que el sector: gana 21 € por cada 100 € vendidos, frente a 12 €. Pero vende poco para los activos que tiene: rotación 0,45 frente a 1,10. Por eso el ROA (11,7 %) es inferior al del sector (17,6 %) aunque su margen sea mejor. ROA = margen × rotación = 26 % × 0,45.\n\nEl ROE (15,2 % frente a 29,3 %) es bajo por esa rotación y por tener tantos fondos propios. Reparte el 70 % del beneficio.\n\nEN RESUMEN: empresa segura y con buen margen, pero con demasiado activo parado.",
+   "accept": [],
+   "rows": 12,
+   "data": "orb"
+  },
+  {
+   "id": "mk009",
+   "topic": "Ejercicio 2 · Ratios e interpretación (3 puntos)",
+   "text": "Recomienda acciones concretas a Orbital.",
+   "points": 1,
+   "type": "text",
+   "solution": "1. Usar el exceso de caja: invertir en nuevos juegos o segmentos que den ventas. → Exceso de liquidez y baja rotación.\n2. O devolver con él deuda con coste, si no hay proyectos rentables. → Exceso de disponible y gastos financieros.\n3. Vender o reducir activos que no se usan (inversiones financieras, inmovilizado). → Baja rotación y ROA.\n4. Pagar a proveedores a 30–40 días, como el sector. → Financiación gratis.\n5. Aumentar ventas sin perder margen: venta directa, nuevos mercados. → Rotación.\n6. Mantener el margen y el plazo de cobro, que son sus puntos fuertes.\n\nOjo: aquí NO toca recomendar «mejorar la liquidez» ni «reducir deuda a corto»: ya están bien.",
+   "accept": [],
+   "rows": 10,
+   "data": "orb"
+  },
+  {
+   "id": "mk010",
+   "topic": "Ejercicio 3 · Punto de equilibrio (3 puntos)",
+   "text": "Estudio Alfa: calcula el punto de equilibrio en unidades y en euros.",
+   "points": 0.75,
+   "type": "fields",
+   "fields": [
+    {
+     "label": "Margen unitario (€)",
+     "accept": [
+      "12"
+     ]
+    },
+    {
+     "label": "Punto muerto (unidades)",
+     "accept": [
+      "7500"
+     ]
+    },
+    {
+     "label": "Punto muerto (€)",
+     "accept": [
+      "150000"
+     ]
+    },
+    {
+     "label": "Cobertura",
+     "accept": [
+      "1.2"
+     ]
+    }
+   ],
+   "explain": "Margen unitario = 20 − 8 = 12 €. PM = 90.000 / 12 = 7.500 unidades · 20 € = 150.000 €. Cobertura = 180.000 / 150.000 = 1,2 → vende un 20 % más del mínimo.",
+   "data": "pm"
+  },
+  {
+   "id": "mk011",
+   "topic": "Ejercicio 3 · Punto de equilibrio (3 puntos)",
+   "text": "Estudio Beta: calcula el punto de equilibrio en euros, sin y con los otros ingresos de explotación.",
+   "points": 0.75,
+   "type": "fields",
+   "fields": [
+    {
+     "label": "Margen de contribución (%)",
+     "accept": [
+      "70"
+     ],
+     "tol": 0.1
+    },
+    {
+     "label": "Punto muerto (€)",
+     "accept": [
+      "330000"
+     ]
+    },
+    {
+     "label": "Cobertura",
+     "accept": [
+      "0.909"
+     ],
+     "tol": 0.005
+    },
+    {
+     "label": "PM con otros ingresos (€)",
+     "accept": [
+      "244286"
+     ],
+     "tol": 500
+    },
+    {
+     "label": "Cobertura con otros ingresos",
+     "accept": [
+      "1.228"
+     ],
+     "tol": 0.01
+    }
+   ],
+   "explain": "Margen = (300.000 − 90.000) / 300.000 = 70 %. PM = 231.000 / 0,70 = 330.000 €. Cobertura = 0,91 < 1. Con otros ingresos: (231.000 − 60.000) / 0,70 = 244.286 €; cobertura 1,23.",
+   "data": "pm"
+  },
+  {
+   "id": "mk012",
+   "topic": "Ejercicio 3 · Punto de equilibrio (3 puntos)",
+   "text": "Si Beta reduce un 10 % sus costes fijos (sin contar los otros ingresos), ¿cuál es su nuevo punto muerto?",
+   "points": 0.5,
+   "type": "fields",
+   "fields": [
+    {
+     "label": "Nuevos costes fijos (€)",
+     "accept": [
+      "207900"
+     ]
+    },
+    {
+     "label": "Nuevo punto muerto (€)",
+     "accept": [
+      "297000"
+     ]
+    },
+    {
+     "label": "¿Cubre costes solo con las ventas?",
+     "accept": [
+      "Sí, por poco"
+     ],
+     "options": [
+      "Sí, por poco",
+      "No"
+     ]
+    }
+   ],
+   "explain": "231.000 · 0,9 = 207.900 €. PM = 207.900 / 0,70 = 297.000 €. Cobertura = 300.000 / 297.000 = 1,01.",
+   "data": "pm"
+  },
+  {
+   "id": "mk013",
+   "topic": "Ejercicio 3 · Punto de equilibrio (3 puntos)",
+   "text": "Compara los dos estudios y da una recomendación a cada uno.",
+   "points": 1,
+   "type": "text",
+   "solution": "ALFA cubre sus costes solo con las ventas (cobertura 1,2): puede perder casi un 17 % de ventas (30.000 de 180.000 €) antes de entrar en pérdidas. BETA vende más y tiene mejor margen (70 % frente a 60 %), pero sus costes fijos son muy altos y con las ventas solas no llega (0,91). Depende de los otros ingresos: si desaparecieran, tendría pérdidas.\n\nVender más no significa ser más rentable: cuenta cuánto superas tu punto muerto.\n\nRECOMENDACIONES. Alfa: bajar el coste variable (renegociar comisiones) o subir el precio para ganar colchón. Beta: recortar al menos un 10 % de costes fijos (por ejemplo, alquiler, licencias o personal), con lo que ya cubriría costes solo con ventas, y mantener los otros ingresos.",
+   "accept": [],
+   "rows": 9,
+   "data": "pm"
+  }
+ ]
+}

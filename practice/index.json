@@ -1,5 +1,27 @@
 [
   {
+    "file": "finances.html",
+    "subject": "Anàlisi Financer i Comptable",
+    "title": "Empresas nuevas para analizar",
+    "short": "Interpretar ratios, calcular y resolver casos completos con datos distintos cada vez.",
+    "desc": "",
+    "color": "ocre",
+    "topics": [
+      {
+        "label": "Semáforo de ratios",
+        "hash": "semaforo"
+      },
+      {
+        "label": "Cálculos",
+        "hash": "calculos"
+      },
+      {
+        "label": "Caso completo",
+        "hash": "caso"
+      }
+    ]
+  },
+  {
     "file": "analisis_de_dades.html",
     "subject": "Anàlisi de Dades",
     "title": "Ejercicios del examen escrito",

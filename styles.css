@@ -164,6 +164,10 @@ header { position: sticky; top: 0; z-index: 10; background: var(--card); border-
 .result.ok { color: var(--ok); } .result.bad { color: var(--bad); }
 .flag { border-color: transparent; background: none; padding: 2px 8px; color: var(--muted); font-size: 14px; min-height: 32px; }
 .flag.on { color: var(--warn); font-weight: 700; }
+.data-box { border: 1px solid var(--border); border-radius: var(--r-s); margin: 0 0 14px; background: var(--sunk); }
+.data-box > summary { cursor: pointer; font-weight: 600; padding: 10px 14px; color: var(--accent); }
+.data-box .qtable-wrap { padding: 0 14px 10px; margin: 0; }
+.data-box .qtable { background: var(--card); font-size: 15px; } .data-box .qtable td { text-align: right; padding: 4px 14px; } .data-box .qtable th { padding: 4px 14px; } .data-box .qtable tr > th:first-child { text-align: left; }
 textarea.ans { margin-top: 4px; }
 .qtable-wrap { overflow-x: auto; margin: 4px 0 12px; }
 .qtable { border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -305,7 +309,7 @@ details.g-sec.done > summary .g-num { background: var(--ok); border-color: var(-
   #takeFooter #scoreBox { flex: 1 1 auto; }
   #takeFooter button { flex: 1 1 auto; padding: 6px 10px; }
   #takeFooter #clock { order: -1; }
-  #takeFooter #scoreBox { flex-basis: 50%; }
+  #takeFooter #scoreBox { flex-basis: calc(100% - 110px); }
   .one #resetTake, #scoreBox .long { display: none; }
   .tp { display: block; }
   .tpr { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 5px 10px; align-items: center; margin-bottom: 14px; }

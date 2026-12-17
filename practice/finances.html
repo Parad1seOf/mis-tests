@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Práctica · Anàlisi Financer i Comptable</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../styles.css">
+<script>try{var t=localStorage.getItem("tb-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+  .bar a.btn { min-height: 38px; }
+  .ptabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 20px; }
+  .ptabs button[aria-selected=true] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+  .big-r { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin: 0 0 4px; }
+  .big-r b { font-size: 44px; letter-spacing: -.03em; line-height: 1.1; }
+  .big-r span { font-size: 21px; font-weight: 700; }
+  .opts { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin: 16px 0; }
+  .opts button { text-align: left; padding: 12px 14px; }
+  .opts .good { background: var(--ok-soft); border-color: var(--ok); } .opts .wrong { background: var(--bad-soft); border-color: var(--bad); }
+  .opts button:disabled { opacity: 1; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+  .qtable { width: 100%; } .qtable td { text-align: right; } .qtable tr > th:first-child { text-align: left; } .qtable td, .qtable th { padding: 5px 12px; }
+  .chk { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 4px 16px; margin: 8px 0 14px; }
+  .chk label { display: flex; gap: 10px; padding: 8px 10px; border-radius: 8px; cursor: pointer; align-items: flex-start; }
+  .chk label:hover { background: var(--sunk); } .chk input { margin-top: 5px; flex: none; }
+  .chk .hit { background: var(--ok-soft); } .chk .miss { background: var(--bad-soft); } .chk small { display: block; color: var(--muted); }
+  h3 { margin: 22px 0 8px; } .card > h3:first-child { margin-top: 0; }
+  @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body data-color="ocre">
+<header><div class="bar"><a class="btn" href="../index.html">‹ Volver</a><span style="flex:1"></span>
+  <button id="calcBtn" class="icon" title="Calculadora y tablas" aria-expanded="false">Calculadora</button><button id="themeBtn" class="icon" aria-label="Cambiar tema">☾</button></div></header>
+<main>
+  <h2 class="page-h" style="margin-bottom:6px">Empresas nuevas para analizar</h2>
+  <p class="hint" id="score" style="margin:0 0 18px"></p>
+  <div class="ptabs" role="tablist"><button role="tab" data-t="semaforo">Semáforo de ratios</button><button role="tab" data-t="calculos">Cálculos</button><button role="tab" data-t="caso">Caso completo</button></div>
+  <section id="semaforo" hidden><div class="card" id="sBox"></div></section>
+  <section id="calculos" hidden><div class="card" id="cBox"></div></section>
+  <section id="caso" hidden><div id="kBox"></div></section>
+</main>
+<div id="calc" class="card" role="dialog" aria-label="Calculadora" hidden></div>
+<script src="../calc.js"></script>
+<script>
+(() => {
+const $ = s => document.querySelector(s), R = (a, b) => a + Math.random() * (b - a), RI = (a, b) => Math.floor(R(a, b + 1)), pick = a => a[Math.floor(Math.random() * a.length)];
+const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = RI(0, i); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const n = (x, d = 2) => x.toLocaleString("es-ES", { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: "always" }).replace("-", "−"), eu = x => n(x, 0) + " €", pc = x => n(x * 100, 1) + " %";
+const KEY = "tb-practice:finances.html"; let sc = {}; try { sc = JSON.parse(localStorage.getItem(KEY)) || {}; } catch {}
+function tally(k, ok, tot) { sc[k] = sc[k] || [0, 0]; sc[k][0] += ok; sc[k][1] += tot; try { localStorage.setItem(KEY, JSON.stringify(sc)); } catch {} paintScore(); }
+function paintScore() { const v = Object.values(sc).reduce((a, x) => [a[0] + x[0], a[1] + x[1]], [0, 0]); $("#score").textContent = v[1] ? `Llevas ${v[0]} de ${v[1]} respuestas bien (${Math.round(v[0] / v[1] * 100)} %).` : "Cada ejercicio usa números distintos. Tus aciertos se guardan."; }
+// "150.000" = 150 or 150 thousand, "1.234,5", "60 %"
+function nums(v) { const r = String(v).replace(/[\s€%]/g, "").replace(/[−–]/g, "-"); if (!r) return []; const l = [Number(r.replace(/,/g, "."))]; if (/^[-+]?\d{1,3}(\.\d{3})+(,\d+)?$/.test(r)) l.push(Number(r.replace(/\./g, "").replace(",", "."))); return l.filter(Number.isFinite); }
+const near = (v, e, t) => nums(v).some(x => Math.abs(x - e) <= t);
+
+/* ---------- Reference bands (slides of sessions 18 and 20) ---------- */
+const B = {
+  liq: { n: "Ratio de liquidez", f: "activo corriente / pasivo corriente", ref: "1,5–2,5", r: [.6, 3.4], b: [[1, "Problemas: falta de liquidez a medio plazo"], [1.5, "Precaución: liquidez algo baja"], [2.5, "Correcto: equilibrio"], [1e9, "Exceso: activos corrientes infrautilizados"]], a: ["Pasar deuda de corto a largo plazo.", "Pasar deuda de corto a largo plazo.", "Mantener.", "Invertir el exceso o devolver deuda."] },
+  tes: { n: "Ratio de tesorería", f: "(realizable + disponible) / pasivo corriente", ref: "0,8–1,2", r: [.3, 2], b: [[.5, "Problemas: falta de liquidez a corto plazo"], [.8, "Precaución: tesorería algo baja"], [1.2, "Correcto: equilibrio"], [1e9, "Exceso: realizable y disponible infrautilizados"]], a: ["Cobrar antes y alargar la deuda a corto.", "Cobrar antes a los clientes.", "Mantener.", "Revisar si son facturas sin cobrar o dinero parado."] },
+  dis: { n: "Ratio de disponibilidad", f: "disponible / pasivo corriente", ref: "0,2–0,4", r: [.03, .8], b: [[.1, "Problemas: falta de liquidez inmediata"], [.2, "Precaución: disponible algo bajo"], [.4, "Correcto: equilibrio"], [1e9, "Exceso: disponible infrautilizado"]], a: ["Cobrar a clientes con descuento por pronto pago.", "Cobrar antes.", "Mantener.", "Invertir o devolver deuda con coste."] },
+  rfm: { n: "Ratio de fondo de maniobra", f: "(activo corriente − pasivo corriente) / pasivo corriente", ref: "0,5–1,5", r: [-.4, 2.2], b: [[0, "Problemas: negativo, financia activo a largo con deuda a corto"], [.5, "Precaución: positivo pero bajo"], [1.5, "Correcto: equilibrio"], [1e9, "Exceso: demasiado activo corriente"]], a: ["Pasar deuda a largo plazo o aumentar fondos propios.", "Reforzar la financiación a largo.", "Mantener.", "Usar el exceso para invertir o devolver deuda."] },
+  cap: { n: "Ratio de capitalización", f: "fondos propios / activo", ref: "0,4–0,5", r: [.12, .75], b: [[.25, "Problemas: descapitalización"], [.4, "Precaución: baja capitalización"], [.5, "Correcto: equilibrio"], [1e9, "Exceso: sobrecapitalización"]], a: ["Ampliar capital y no repartir dividendos.", "Reducir dividendos.", "Mantener.", "Aprovechar para invertir."] },
+  end: { n: "Ratio de endeudamiento", f: "pasivo exigible / activo", ref: "0,5–0,6", r: [.28, .85], b: [[.5, "Bajo: poca deuda"], [.6001, "Correcto"], [1e9, "Excesivo: demasiada deuda"]], a: ["Podría financiar proyectos con deuda a largo.", "Mantener.", "Devolver deuda, empezando por la de corto plazo con coste."] },
+  cal: { n: "Calidad de la deuda", f: "pasivo corriente / pasivo exigible", ref: "menor que 0,3", r: [.1, .8], b: [[.3, "Buena: casi toda la deuda es a largo"], [1e9, "Mala: demasiada deuda a corto plazo"]], a: ["Mantener.", "Renegociar deuda de corto a largo plazo."] },
+  gar: { n: "Ratio de garantía", f: "activo / pasivo exigible", ref: "1,5–2,5", r: [.8, 3.3], b: [[1, "Quiebra técnica"], [1.5, "Bajo: poca distancia a la quiebra"], [2.5, "Correcto"], [1e9, "Alto: muy poca deuda"]], a: ["Ampliar capital con urgencia.", "Reducir deuda.", "Mantener.", "Sin riesgo: puede usar algo más de deuda."] },
+  gfv: { n: "Gastos financieros / ventas", f: "gastos financieros / ventas", ref: "menor que 1,5 %", r: [.004, .06], p: 1, b: [[.015, "Correcto"], [.025, "Precaución"], [1e9, "Excesivos"]], a: ["Mantener.", "Vigilar la deuda nueva.", "Devolver la deuda más cara."] },
+  cob: { n: "Cobertura de gastos financieros", f: "(BAI + gastos financieros + amortizaciones) / gastos financieros", ref: "mayor que 10", r: [1.5, 26], d: 1, b: [[10, "Baja: le cuesta pagar los intereses"], [1e9, "Buena: paga los intereses con holgura"]], a: ["Reducir deuda o mejorar el beneficio.", "Mantener."] },
+  pmc: { n: "Plazo medio de cobro", f: "365 · clientes / ventas", ref: "menor que 60 días", r: [15, 130], u: " días", d: 0, b: [[60, "Correcto: cobra pronto"], [1e9, "Largo: cobra demasiado tarde"]], a: ["Mantener.", "Descuento por pronto pago, anticipos, reclamar facturas."] },
+  pmp: { n: "Plazo medio de pago", f: "365 · proveedores / compras", ref: "mayor que 30 días", r: [6, 90], u: " días", d: 0, b: [[30, "Corto: paga demasiado pronto"], [1e9, "Correcto: aprovecha el crédito de proveedores"]], a: ["Negociar más plazo con proveedores.", "Mantener, sin retrasarse."] },
+  cpm: { n: "Cobertura del punto muerto", f: "ventas / punto muerto", ref: "mayor que 1", r: [.6, 1.7], b: [[1, "Pérdidas: las ventas no cubren los costes"], [1e9, "Cubre sus costes con las ventas"]], a: ["Reducir costes fijos o mejorar el margen.", "Mantener el colchón."] },
+  dev: { n: "Capacidad de devolución de préstamos", f: "(beneficio neto + amortizaciones) / préstamos", ref: "mayor que 0,5", r: [.1, 1.6], b: [[.5, "Baja: genera poco para devolverlos"], [1e9, "Buena: puede devolverlos"]], a: ["Generar más beneficio o alargar plazos.", "Mantener."] }
+};
+const band = (k, v) => B[k].b.findIndex(([t]) => v < t), show = (k, v) => B[k].p ? pc(v) : n(v, B[k].d ?? 2) + (B[k].u || "");
+
+/* ---------- 1. Traffic light ---------- */
+let S, last = [];
+function sNew() {
+  const ks = Object.keys(B).filter(k => !last.includes(k)), k = pick(ks); last = [...last, k].slice(-5);
+  let v, i = RI(0, B[k].b.length - 1), t = 0;
+  do { v = R(...B[k].r); v = B[k].p ? Math.round(v * 1000) / 1000 : B[k].d === 0 ? Math.round(v) : Math.round(v * 100) / 100; } while ((band(k, v) !== i || B[k].b.some(([x]) => Math.abs(v - x) < (B[k].r[1] - B[k].r[0]) * .015)) && t++ < 500);
+  S = { k, v, i: band(k, v), run: S?.run || 0 };
+  $("#sBox").innerHTML = `<div class="big-r"><span>${B[k].n}</span><b>${show(k, v)}</b></div><p class="hint" style="margin:0">${B[k].f}</p><div class="opts">${B[k].b.map(([, l], j) => `<button data-o="${j}">${l}</button>`).join("")}</div><div id="sFb"><span class="hint">${S.run > 1 ? `Racha: ${S.run}` : "¿Cómo lo interpretas?"}</span></div>`;
+}
+$("#sBox").addEventListener("click", e => {
+  if (e.target.closest("[data-next]")) return sNew();
+  const b = e.target.closest("[data-o]"); if (!b || b.disabled) return;
+  const ok = +b.dataset.o === S.i, x = B[S.k]; S.run = ok ? S.run + 1 : 0; tally("semaforo", ok ? 1 : 0, 1);
+  $("#sBox").querySelectorAll("[data-o]").forEach((o, j) => { o.disabled = true; if (j === S.i) o.classList.add("good"); else if (o === b) o.classList.add("wrong"); });
+  $("#sFb").innerHTML = `<div class="explain"><b>${ok ? "Correcto." : "No."}</b> La referencia es <b>${x.ref}</b> y aquí sale ${show(S.k, S.v)}.\n<b>Qué recomendar:</b> ${x.a[S.i]}</div><div class="row" style="margin-top:14px"><button class="primary" data-next>Siguiente</button><span class="hint">Racha: ${S.run}</span></div>`;
+  $("#sFb [data-next]").focus({ preventScroll: true });
+});
+
+/* ---------- 2. Calculations ---------- */
+const tab = (head, rows) => `<div class="qtable-wrap"><table class="qtable"><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr>${rows.map(r => `<tr><th>${r[0]}</th>${r.slice(1).map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</table></div>`;
+const k1 = (a, b, s = 1000) => Math.round(R(a, b) / s) * s;
+const C = {
+  vertical() {
+    const a = { i: k1(60e3, 300e3), m: k1(10e3, 60e3), c: k1(20e3, 140e3), d: k1(4e3, 60e3) }, T = a.i + a.m + a.c + a.d, pcx = k1(.2 * T, .5 * T), pnc = k1(.1 * T, .25 * T), pn = T - pcx - pnc, L = { i: "Inmovilizado intangible", m: "Inmovilizado material", c: "Clientes", d: "Disponible", pn: "Patrimonio neto", pnc: "Pasivo no corriente", pc: "Pasivo corriente" }, V = { ...a, pn, pnc, pc: pcx };
+    const ks = shuf(Object.keys(L)).slice(0, 4);
+    return { t: "Análisis vertical del balance", q: "Calcula el peso de cada partida sobre el total del activo (en %).", h: tab(["", "€"], [...Object.keys(a).map(k => [L[k], n(a[k], 0)]), ["TOTAL ACTIVO", n(T, 0)], ["Patrimonio neto", n(pn, 0)], ["Pasivo no corriente", n(pnc, 0)], ["Pasivo corriente", n(pcx, 0)]]),
+      f: ks.map(k => [L[k] + " (%)", V[k] / T * 100, .15]), tip: v => "Divide cada partida entre el total del activo, no entre su grupo.", s: ks.map(k => `${L[k]}: ${n(V[k], 0)} / ${n(T, 0)} = <b>${pc(V[k] / T)}</b>`).join("<br>") };
+  },
+  horizontal() {
+    const L = shuf(["Ventas", "Costes variables", "Clientes", "Disponible", "Préstamos C/P", "Inmovilizado intangible", "Gastos de personal", "Beneficio neto"]).slice(0, 4), d = L.map(l => { const a = k1(20e3, 200e3); let b; do { b = k1(a * .35, a * 2.3); } while (a === b); return [l, a, b]; });
+    return { t: "Análisis horizontal", q: "Calcula la variación porcentual (con signo) del año anterior al actual.", h: tab(["", "Año actual", "Año anterior"], d.map(([l, a, b]) => [l, n(b, 0), n(a, 0)])), f: d.map(([l, a, b]) => [l + " (%)", (b - a) / a * 100, .2, (b - a) / b * 100]), tip: () => "Se divide entre el año ANTERIOR, no entre el actual.", s: d.map(([l, a, b]) => `${l}: (${n(b, 0)} − ${n(a, 0)}) / ${n(a, 0)} = <b>${b > a ? "+" : ""}${pc((b - a) / a)}</b>`).join("<br>") };
+  },
+  equilibrio() {
+    const P = RI(10, 60), v = RI(Math.ceil(P * .2), Math.floor(P * .7)), u = RI(20, 90) * 100, CF = (P - v) * u, ve = Math.round(u * R(.75, 1.6) / 100) * 100, co = ve / u;
+    return { t: "Punto de equilibrio en unidades", q: `Un estudio vende un juego a <b>${P} €</b>. Cada copia le cuesta <b>${v} €</b> en comisiones y costes variables. Sus costes fijos son <b>${eu(CF)}</b> y este año ha vendido <b>${n(ve, 0)}</b> copias.`, h: "", f: [["Margen unitario (€)", P - v, .01], ["Punto muerto (unidades)", u, 2, CF / P], ["Punto muerto (€)", u * P, 60], ["Cobertura", co, .012, u / ve]], tip: i => i === 1 ? "Divide los costes fijos entre el MARGEN unitario, no entre el precio." : "Cobertura = ventas / punto muerto, no al revés.", s: `Margen unitario = ${P} − ${v} = <b>${P - v} €</b><br>Punto muerto = ${n(CF, 0)} / ${P - v} = <b>${n(u, 0)} unidades</b> · ${P} € = <b>${eu(u * P)}</b><br>Cobertura = ${n(ve, 0)} / ${n(u, 0)} = <b>${n(co)}</b> → ${co >= 1 ? "cubre costes y tiene beneficio" : "está en pérdidas"}.` };
+  },
+  equilibrio2() {
+    const V = k1(200e3, 900e3), cv = k1(V * .15, V * .5), per = k1(V * .25, V * .45), og = k1(V * .05, V * .2), am = k1(V * .02, V * .08), gf = k1(V * .01, V * .05), oi = k1(V * .08, V * .3), CF = per + og + am + gf, m = (V - cv) / V, pm = CF / m, p2 = (CF - oi) / m;
+    return { t: "Punto de equilibrio en euros, con otros ingresos", q: "Separa los costes fijos y calcula el punto muerto sin y con los otros ingresos de explotación (aquí no hay impuestos).", h: tab(["", "€"], [["Ventas", n(V, 0)], ["Aprovisionamientos", n(cv, 0)], ["Otros ingresos de explotación", n(oi, 0)], ["Gastos de personal", n(per, 0)], ["Otros gastos de explotación", n(og, 0)], ["Amortizaciones", n(am, 0)], ["Gastos financieros", n(gf, 0)]]), f: [["Costes fijos (€)", CF, 1], ["Margen de contribución (%)", m * 100, .15, cv / V * 100], ["Punto muerto (€)", pm, pm * .006, CF * m], ["Cobertura", V / pm, .012], ["Punto muerto con otros ingresos (€)", p2, Math.abs(p2) * .006 + 1]], tip: i => i === 1 ? "Ese es el peso de los costes variables. El margen es lo que queda hasta 100 %." : "Se divide entre el margen, no se multiplica.", s: `Costes fijos = ${n(per, 0)} + ${n(og, 0)} + ${n(am, 0)} + ${n(gf, 0)} = <b>${eu(CF)}</b><br>Margen = (${n(V, 0)} − ${n(cv, 0)}) / ${n(V, 0)} = <b>${pc(m)}</b><br>Punto muerto = ${n(CF, 0)} / ${n(m, 4)} = <b>${eu(pm)}</b>; cobertura = <b>${n(V / pm)}</b><br>Con otros ingresos: (${n(CF, 0)} − ${n(oi, 0)}) / ${n(m, 4)} = <b>${eu(p2)}</b><br>${V / pm < 1 ? (V > p2 ? "Con las ventas solas no cubre costes: depende de los otros ingresos." : "Ni con los otros ingresos cubre sus costes.") : "Cubre sus costes solo con las ventas."}` };
+  },
+  plazos() {
+    const V = k1(150e3, 700e3), cl = k1(V * .06, V * .33), cv = k1(V * .2, V * .5), pr = k1(cv * .04 + 1e3, cv * .25 + 1e3), a = 365 * cl / V, b = 365 * pr / cv;
+    return { t: "Plazos medios de cobro y pago", q: "Calcula los dos plazos, en días.", h: tab(["", "€"], [["Ventas", n(V, 0)], ["Compras", n(cv, 0)], ["Clientes", n(cl, 0)], ["Proveedores", n(pr, 0)]]), f: [["Plazo medio de cobro", a, 1], ["Plazo medio de pago", b, 1, 365 * pr / V]], tip: () => "Los proveedores se dividen entre las COMPRAS, no entre las ventas.", s: `Cobro = 365 · ${n(cl, 0)} / ${n(V, 0)} = <b>${n(a, 0)} días</b> (referencia < 60: ${a < 60 ? "correcto" : "largo"})<br>Pago = 365 · ${n(pr, 0)} / ${n(cv, 0)} = <b>${n(b, 0)} días</b> (referencia > 30: ${b > 30 ? "correcto" : "corto"})<br>${a > b ? `Cobra ${n(a - b, 0)} días después de pagar: tiene que financiar ese hueco.` : "Cobra antes de pagar: los proveedores la financian."}` };
+  },
+  fondo() {
+    const anc = k1(80e3, 300e3), ac = k1(50e3, 250e3), T = anc + ac, p = k1(T * .15, T * .5), l = k1(T * .1, T * .25), sub = k1(2e3, 15e3), pn = T - p - l, FM = ac - p, fp = pn - sub;
+    return { t: "Fondo de maniobra y fondos propios", q: "Calcula el fondo de maniobra y la capitalización.", h: tab(["", "€"], [["Activo no corriente", n(anc, 0)], ["Activo corriente", n(ac, 0)], ["Patrimonio neto", n(pn, 0)], ["&nbsp;&nbsp;del que son subvenciones", n(sub, 0)], ["Pasivo no corriente", n(l, 0)], ["Pasivo corriente", n(p, 0)]]), f: [["Fondo de maniobra (€)", FM, 1, anc - p], ["Fondos propios (€)", fp, 1, pn], ["Capitalización", fp / T, .006, pn / T]], tip: i => i === 0 ? "Es activo CORRIENTE menos pasivo corriente." : "Resta las subvenciones al patrimonio neto.", s: `Fondo de maniobra = ${n(ac, 0)} − ${n(p, 0)} = <b>${eu(FM)}</b>${FM < 0 ? ": negativo, parte del activo a largo se paga con deuda a corto" : ""}<br>Fondos propios = ${n(pn, 0)} − ${n(sub, 0)} = <b>${eu(fp)}</b><br>Capitalización = ${n(fp, 0)} / ${n(T, 0)} = <b>${n(fp / T)}</b> → ${B.cap.b[band("cap", fp / T)][1].toLowerCase()}` };
+  }
+};
+let Q, cKind = "";
+function cNew() {
+  const k = cKind || pick(Object.keys(C)); Q = C[k]();
+  const L = { "": "Mezclados", vertical: "Vertical", horizontal: "Horizontal", equilibrio: "Equilibrio (unidades)", equilibrio2: "Equilibrio (euros)", plazos: "Plazos", fondo: "Fondo de maniobra" };
+  $("#cBox").innerHTML = `<div class="row" style="margin-bottom:14px"><label class="hint row">Tipo <select id="cK">${Object.entries(L).map(([v, l]) => `<option value="${v}"${v === cKind ? " selected" : ""}>${l}</option>`).join("")}</select></label></div><h3>${Q.t}</h3><p class="qtext" style="white-space:normal">${Q.q}</p>${Q.h}<div class="fields">${Q.f.map(([l], i) => `<label>${l}<input type="text" inputmode="text" autocomplete="off" data-i="${i}"></label>`).join("")}</div><div class="row" style="margin-top:16px"><button class="primary" data-chk>Comprobar</button><button data-new>Otro ejercicio</button></div><div id="cFb"></div>`;
+}
+$("#cBox").addEventListener("change", e => { if (e.target.id === "cK") { cKind = e.target.value; cNew(); } });
+$("#cBox").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("input")) { e.preventDefault(); $("#cBox [data-chk]")?.click(); } });
+$("#cBox").addEventListener("click", e => {
+  if (e.target.closest("[data-new]")) return cNew();
+  const b = e.target.closest("[data-chk]"); if (!b) return;
+  const ins = [...$("#cBox").querySelectorAll("[data-i]")]; if (!ins.some(i => i.value.trim())) { $("#cFb").innerHTML = `<p class="hint">Escribe al menos una respuesta.</p>`; return; }
+  let ok = 0; const tips = new Set();
+  ins.forEach((el, i) => { const [l, v, t, bad] = Q.f[i], g = near(el.value, v, t); ok += g; el.className = g ? "ok" : "bad"; el.disabled = true;
+    if (!g && el.value.trim()) { if (bad != null && near(el.value, bad, t)) tips.add(`${l}: ${Q.tip(i)}`); else if (near(el.value, -v, t)) tips.add(`${l}: revisa el signo.`); else if (near(el.value, v / 100, Math.abs(v) / 5000) ) tips.add(`${l}: se pide en porcentaje.`); } });
+  tally("calculos", ok, ins.length); b.remove();
+  $("#cFb").innerHTML = `${tips.size ? `<div class="tip"><b>Pista:</b> ${[...tips].join("<br>")}</div>` : ""}<div class="explain" style="white-space:normal"><b>${ok} de ${ins.length} bien.</b><br>${Q.s}</div>`;
+});
+
+/* ---------- 3. Full case ---------- */
+const NAMES = ["Lumen Forge", "Pixel Norte", "Cobalto Studio", "Faro Games", "Tramuntana Interactive", "Nube Roja", "Ocho Bits", "Marea Studio", "Quimera Labs"];
+function company(h) { // h = healthy sector
+  for (let t = 0; t < 4000; t++) {
+    const A = h ? k1(250e3, 500e3) : k1(90e3, 600e3), w = h ? 0 : 1, V = k1(A * (h ? 1 : .35), A * (h ? 1.5 : 1.8));
+    const cl = k1(V * (h ? .1 : .05), V * (h ? .15 : .34), 100), lo = !h && Math.random() < .5, di = k1(A * (h ? .04 : .01), A * (h ? .08 : lo ? .05 : .28), 100), inv = k1(0, A * (h ? .05 : .12), 100), AC = cl + di + inv; if (AC > A * .75) continue;
+    const pr = k1(V * .01, V * .06, 100), PC = k1(A * (h ? .12 : .08), A * (h ? .2 : .5), 100), PNC = k1(A * (h ? .32 : .1), A * (h ? .4 : .4), 100), lc = PC - pr; if (lc < 0) continue;
+    const PE = PC + PNC, PN = A - PE, sub = k1(0, A * .05, 100), FP = PN - sub, loans = lc + PNC; if (FP < A * .13) continue;
+    const gf = Math.round(loans * R(h ? .03 : .03, h ? .045 : .12) / 100) * 100, cv = k1(V * (h ? .24 : .15), V * (h ? .32 : .48), 100), per = k1(V * (h ? .34 : .25), V * (h ? .42 : .52), 100), og = k1(V * .06, V * .13, 100), am = k1(V * .03, V * .07, 100), oi = k1(0, V * (h ? .06 : .2), 100);
+    const MB = V - cv, EB = MB + oi - per - og, BAII = EB - am, BAI = BAII - gf; if (BAI < V * (h ? .08 : .008) || BAI > V * .4) continue;
+    const imp = Math.round(BAI * .25 / 100) * 100, BN = BAI - imp, div = h ? Math.round(BN * .3 / 100) * 100 : pick([0, 0, Math.round(BN * .7 / 100) * 100]), CF = per + og + am + gf + imp, m = MB / V;
+    const r = { liq: AC / PC, dis: di / PC, rfm: (AC - PC) / PC, cap: FP / A, end: PE / A, cal: PC / PE, gfv: gf / V, cob: (BAI + gf + am) / gf, dev: (BN + am) / loans, pmc: 365 * cl / V, pmp: 365 * pr / cv, rot: V / A, mb: m, perv: per / V, ros: BN / V, roa: BAII / A, roe: BN / FP, pm: CF / m, cpm: V / (CF / m), cpm2: V / ((CF - oi) / m), oiv: oi / V, pdiv: div / BN };
+    const close = [["liq", 1, 1.5, 2.5], ["dis", .1, .2, .4], ["cap", .25, .4, .5], ["end", .6], ["cal", .3], ["gfv", .015, .025], ["cob", 10], ["pmc", 60], ["pmp", 30], ["cpm", 1]].some(([k, ...ts]) => ts.some(x => Math.abs(r[k] - x) < x * .03)); if (close) continue;
+    if (h && (r.liq < 1.5 || r.liq > 2.6 || r.gfv > .025 || r.cob < 8)) continue;
+    return { A, V, cl, di, inv, AC, ANC: A - AC, pr, PC, PNC, lc, PE, PN, sub, gf, cv, per, og, am, oi, MB, EB, BAII, BAI, imp, BN, div, CF, r };
+  }
+}
+const PB = [ // [id, label, test, why, recommendation id]
+  ["liqL", "Falta de liquidez a medio plazo", r => r.liq < 1.5, r => `liquidez ${n(r.liq)} (ref. 1,5–2,5)`],
+  ["disL", "Falta de liquidez inmediata", r => r.dis < .2, r => `disponibilidad ${n(r.dis)} (ref. 0,2–0,4)`],
+  ["exc", "Exceso de liquidez / dinero parado", r => r.dis > .4 || r.liq > 2.5, r => `liquidez ${n(r.liq)} y disponibilidad ${n(r.dis)}`],
+  ["capL", "Baja capitalización o demasiada deuda", r => r.cap < .4 || r.end > .6, r => `capitalización ${n(r.cap)} (ref. 0,4–0,5) y endeudamiento ${n(r.end)} (ref. 0,5–0,6)`],
+  ["cal", "Mala calidad de la deuda", r => r.cal > .3, r => `el ${pc(r.cal)} vence a corto plazo (ref. < 30 %)`],
+  ["gf", "Gastos financieros altos", r => r.gfv > .015, r => `${pc(r.gfv)} de las ventas (ref. < 1,5 %)`],
+  ["cob", "Plazo de cobro demasiado largo", r => r.pmc > 60, r => `${n(r.pmc, 0)} días (ref. < 60)`],
+  ["pag", "Paga demasiado pronto a proveedores", r => r.pmp < 30, r => `${n(r.pmp, 0)} días (ref. > 30)`],
+  ["rot", "Baja rotación del activo", (r, s) => r.rot < s.rot * .85, (r, s) => `${n(r.rot)} frente a ${n(s.rot)} del sector`],
+  ["mar", "Margen bruto inferior al sector", (r, s) => r.mb < s.mb * .93, (r, s) => `${pc(r.mb)} frente a ${pc(s.mb)}`],
+  ["pm", "No cubre costes solo con las ventas", r => r.cpm < 1, r => `cobertura del punto muerto ${n(r.cpm)}`]
+];
+const RC = [["largo", "Renegociar préstamos de corto para pasarlos a largo plazo", ["liqL", "cal"]], ["pronto", "Ofrecer descuento por pronto pago y pedir anticipos a clientes", ["cob", "disL"]], ["dev", "Devolver la deuda más cara", ["capL", "gf"]], ["invertir", "Usar el dinero parado en nuevos juegos o para devolver deuda", ["exc", "rot"]], ["plazo", "Negociar más plazo con los proveedores", ["pag"]], ["margen", "Renegociar comisiones y subcontratas, o revisar precios", ["mar", "pm"]], ["fijos", "Reducir costes fijos (personal, alquiler, licencias)", ["pm"]], ["capital", "Limitar dividendos o ampliar capital", ["capL"]], ["prest", "Pedir un préstamo a corto plazo para tener más caja", []], ["cobrar", "Dar más días a los clientes para vender más", []]];
+let K;
+function kNew() {
+  let c, s, P, t = 0; do { c = company(false); s = company(true); P = c && s ? PB.filter(p => p[2](c.r, s.r)).map(p => p[0]) : []; } while ((P.length < 3 || P.length > 7) && t++ < 60);
+  K = { c, s, P, name: pick(NAMES), good: RC.filter(r => r[2].some(x => P.includes(x))).map(r => r[0]) };
+  const r = c.r, q = s.r, ro = (l, k, f) => [l, f(r[k]), f(q[k])], d = x => n(x, 2), dd = x => n(x, 0) + " días";
+  $("#kBox").innerHTML = `<div class="card"><h3>${K.name}</h3><p class="qtext" style="white-space:normal">Estudio de videojuegos, empresa de servicios sin existencias. Te dan los estados y los ratios, como en el examen. Compáralo con las referencias y con la media del sector.</p>
+   <details class="data-box"><summary>Balance y cuenta de resultados</summary><div class="two">${tab(["Balance", "€", "%"], [["Activo no corriente", c.ANC], ["Activo corriente", c.AC], ["&nbsp;&nbsp;Clientes", c.cl], ["&nbsp;&nbsp;Inversiones financieras C/P", c.inv], ["&nbsp;&nbsp;Disponible", c.di], ["TOTAL ACTIVO", c.A], ["Patrimonio neto", c.PN], ["&nbsp;&nbsp;Subvenciones", c.sub], ["Pasivo no corriente (préstamos)", c.PNC], ["Pasivo corriente", c.PC], ["&nbsp;&nbsp;Préstamos C/P", c.lc], ["&nbsp;&nbsp;Proveedores", c.pr]].map(([l, x]) => [l, n(x, 0), pc(x / c.A)]))}${tab(["Resultados", "€", "%"], [["Ventas", c.V], ["Costes variables", c.cv], ["Margen bruto", c.MB], ["Otros ingresos", c.oi], ["Personal", c.per], ["Otros gastos", c.og], ["EBITDA", c.EB], ["Amortizaciones", c.am], ["BAII", c.BAII], ["Gastos financieros", c.gf], ["BAI", c.BAI], ["Impuestos", c.imp], ["Beneficio neto", c.BN], ["Dividendos", c.div]].map(([l, x]) => [l, n(x, 0), pc(x / c.V)]))}</div></details>
+   ${tab(["Ratio", K.name, "Sector"], [ro("Liquidez (= tesorería)", "liq", d), ro("Disponibilidad", "dis", d), ro("Capitalización", "cap", d), ro("Endeudamiento", "end", d), ro("Calidad de la deuda", "cal", d), ro("Gastos financieros / ventas", "gfv", pc), ro("Cobertura gastos financieros", "cob", d), ro("Plazo medio de cobro", "pmc", dd), ro("Plazo medio de pago", "pmp", dd), ro("Rotación del activo", "rot", d), ro("Margen bruto / ventas", "mb", pc), ro("Beneficio neto / ventas", "ros", pc), ro("Cobertura del punto muerto", "cpm", d), ro("ROA", "roa", pc), ro("ROE", "roe", pc)])}</div>
+   <div class="card"><h3>1. Marca todos los problemas que ves</h3><div class="chk" id="kP">${PB.map(p => `<label data-v="${p[0]}"><input type="checkbox"><span>${p[1]}</span></label>`).join("")}</div>
+   <h3>2. Marca las recomendaciones que tienen sentido</h3><div class="chk" id="kR">${shuf(RC).map(x => `<label data-v="${x[0]}"><input type="checkbox"><span>${x[1]}</span></label>`).join("")}</div>
+   <h3>3. Escribe tu conclusión</h3><p class="hint" style="margin:0 0 8px">Dato, referencia, causa y consecuencia. Mejor en papel, como en el examen.</p><textarea id="kT" rows="6" placeholder="${K.name} presenta…"></textarea>
+   <div class="row" style="margin-top:16px"><button class="primary" data-chk>Corregir</button><button data-new>Otra empresa</button></div><div id="kFb"></div></div>`;
+}
+function model() {
+  const { c, s, P, name } = K, r = c.r, q = s.r, has = x => P.includes(x), out = [];
+  const li = r.liq > 2.5 ? "por encima de la referencia" : r.liq >= 1.5 ? "dentro de la referencia" : r.liq >= 1 ? "algo por debajo de la referencia" : "muy por debajo de la referencia";
+  out.push(`<b>Liquidez.</b> ${name} tiene una liquidez de ${n(r.liq)}, ${li} (1,5–2,5; sector ${n(q.liq)}). La disponibilidad es ${n(r.dis)} (ref. 0,2–0,4)${has("disL") ? `: ${c.cl > c.di * 2 ? `debido a que tiene ${eu(c.cl)} sin cobrar y solo ${eu(c.di)} en caja, ` : ""}puede tener problemas con los pagos inmediatos` : r.dis > .4 ? ": tiene dinero parado, con un coste de oportunidad" : ", correcta"}.`);
+  out.push(`<b>Deuda.</b> Capitalización ${n(r.cap)} (ref. 0,4–0,5) y endeudamiento ${n(r.end)} (ref. 0,5–0,6): ${has("capL") ? "depende demasiado de la deuda" : r.cap > .5 ? "muy capitalizada y con poca deuda" : "dentro de lo recomendado"}. ${has("cal") ? `La deuda es de mala calidad: el ${pc(r.cal)} vence a corto plazo` : "La calidad de la deuda es buena"}. Los gastos financieros son el ${pc(r.gfv)} de las ventas${r.gfv > .025 ? ", excesivos" : r.gfv > .015 ? ", para vigilar" : ", correctos"}, y la cobertura es ${n(r.cob, 1)}${r.cob < 10 ? " (debería superar 10)" : ""}.`);
+  out.push(`<b>Cobros y pagos.</b> Cobra a ${n(r.pmc, 0)} días y paga a ${n(r.pmp, 0)}. ${r.pmc > r.pmp ? `Tiene que financiar ${n(r.pmc - r.pmp, 0)} días de actividad.` : "Los proveedores financian su actividad."}`);
+  out.push(`<b>Desempeño económico.</b> De cada 100 € vendidos quedan ${n(r.mb * 100, 0)} € de margen bruto (sector ${n(q.mb * 100, 0)}) y ${n(r.ros * 100, 1)} € de beneficio (sector ${n(q.ros * 100, 1)}). Cobertura del punto muerto: ${n(r.cpm)}${r.cpm < 1 ? (r.cpm2 >= 1 ? ", así que depende de los otros ingresos de explotación" : ", no cubre costes") : ", cubre costes con sus ventas"}. El ROA es ${pc(r.roa)} (sector ${pc(q.roa)}): su margen es ${c.BAII / c.V < s.BAII / s.V ? "menor" : "mayor"} y su rotación ${r.rot < q.rot ? "menor" : "mayor"}.`);
+  out.push(`<b>Recomendaciones.</b> ${RC.filter(x => K.good.includes(x[0])).map((x, i) => `${i + 1}) ${x[1]} → ${x[2].filter(has).map(h => PB.find(p => p[0] === h)[1].toLowerCase()).join(" y ")}.`).join(" ")}`);
+  return out.join("<br><br>");
+}
+$("#kBox").addEventListener("click", e => {
+  if (e.target.closest("[data-new]")) { kNew(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+  const b = e.target.closest("[data-chk]"); if (!b) return;
+  let ok = 0, tot = 0;
+  [["#kP", K.P], ["#kR", K.good]].forEach(([id, good]) => $(id).querySelectorAll("label").forEach(l => {
+    const i = l.querySelector("input"), should = good.includes(l.dataset.v), right = i.checked === should; i.disabled = true; tot++; ok += right;
+    if (should || i.checked) l.classList.add(right ? "hit" : "miss");
+    const p = PB.find(x => x[0] === l.dataset.v && id === "#kP"), sp = l.querySelector("span");
+    if (p && should) sp.insertAdjacentHTML("beforeend", `<small>${i.checked ? "" : "Se te ha pasado: "}${p[3](K.c.r, K.s.r)}</small>`);
+    else if (i.checked && !should) sp.insertAdjacentHTML("beforeend", `<small>${l.dataset.v === "prest" ? "Más deuda a corto empeora la liquidez y la calidad de la deuda" : l.dataset.v === "cobrar" ? "Alarga el cobro y quita caja" : "Aquí no es un problema"}</small>`);
+    else if (should && !i.checked) sp.insertAdjacentHTML("beforeend", `<small>Esta también tenía sentido</small>`);
+  }));
+  tally("caso", ok, tot); b.remove();
+  $("#kFb").innerHTML = `<div class="explain" style="white-space:normal"><b>${ok} de ${tot} decisiones bien.</b> Compara tu texto con esta respuesta modelo:<br><br>${model()}</div>`;
+});
+
+/* ---------- Tabs and theme ---------- */
+const T = ["semaforo", "calculos", "caso"], init = { semaforo: sNew, calculos: cNew, caso: kNew }, done = {};
+function go() { const h = location.hash.slice(1), t = T.includes(h) ? h : T[0]; T.forEach(x => { $("#" + x).hidden = x !== t; $(`[data-t=${x}]`).setAttribute("aria-selected", x === t); }); if (!done[t]) { done[t] = 1; init[t](); } scrollTo(0, 0); }
+document.querySelectorAll(".ptabs [data-t]").forEach(b => b.addEventListener("click", () => { history.replaceState(null, "", "#" + b.dataset.t); go(); }));
+addEventListener("hashchange", go); if ("scrollRestoration" in history) history.scrollRestoration = "manual"; addEventListener("load", () => requestAnimationFrame(() => scrollTo(0, 0)));
+const root = document.documentElement, dark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches, pt = () => { $("#themeBtn").textContent = dark() ? "☀" : "☾"; };
+$("#themeBtn").addEventListener("click", () => { root.dataset.theme = dark() ? "light" : "dark"; try { localStorage.setItem("tb-theme", root.dataset.theme); } catch {} pt(); });
+pt(); paintScore(); go();
+})();
+</script>
+</body>
+</html>

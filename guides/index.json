@@ -1,5 +1,15 @@
 [
   {
+    "file": "guia_finances.html",
+    "subject": "Anàlisi Financer i Comptable",
+    "title": "Guía de examen · Anàlisi Financer i Comptable",
+    "desc": "Referencias, cálculos, cómo redactar conclusiones y recomendaciones, y las prácticas 3, 4 y 5 resumidas.",
+    "tools": [
+      "calc"
+    ],
+    "color": "ocre"
+  },
+  {
     "file": "guia_analisis_de_dades.html",
     "subject": "Anàlisi de Dades",
     "title": "Guía de examen · Anàlisi de Dades",

@@ -1,0 +1,1113 @@
+{
+ "title": "Test de repaso · Anàlisi Financer i Comptable (interpretar ratios)",
+ "desc": "35 preguntas cortas para fijar referencias, causas y recomendaciones antes del examen escrito.",
+ "shuffleQ": true,
+ "shuffleO": true,
+ "instant": true,
+ "questions": [
+  {
+   "id": "ft01",
+   "type": "mc",
+   "multi": false,
+   "text": "Una empresa tiene un ratio de liquidez de 1,2. ¿Cómo lo interpretas?",
+   "topic": "Liquidez",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft01a",
+     "text": "Precaución: posibles problemas de liquidez a medio plazo",
+     "correct": true
+    },
+    {
+     "id": "ft01b",
+     "text": "Situación correcta",
+     "correct": false,
+     "why": "Correcta es entre 1,5 y 2,5."
+    },
+    {
+     "id": "ft01c",
+     "text": "Falta de liquidez grave",
+     "correct": false,
+     "why": "Grave sería por debajo de 1."
+    },
+    {
+     "id": "ft01d",
+     "text": "Exceso de liquidez",
+     "correct": false,
+     "why": "Exceso es por encima de 2,5."
+    }
+   ],
+   "explain": "La referencia es 1,5–2,5. Entre 1 y 1,5 es precaución; por debajo de 1, problemas; por encima de 2,5, infrautilización."
+  },
+  {
+   "id": "ft02",
+   "type": "mc",
+   "multi": false,
+   "text": "Disponibilidad = 0,69. ¿Qué indica?",
+   "topic": "Liquidez",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft02a",
+     "text": "Demasiado dinero parado en caja (coste de oportunidad)",
+     "correct": true
+    },
+    {
+     "id": "ft02b",
+     "text": "Que faltan recursos para pagos inmediatos",
+     "correct": false
+    },
+    {
+     "id": "ft02c",
+     "text": "Que está dentro de la referencia",
+     "correct": false
+    },
+    {
+     "id": "ft02d",
+     "text": "Que la empresa está en quiebra técnica",
+     "correct": false
+    }
+   ],
+   "explain": "La referencia es 0,2–0,4. Es el caso de Mercury Steam en la práctica 4: exceso de disponible."
+  },
+  {
+   "id": "ft03",
+   "type": "mc",
+   "multi": false,
+   "text": "Liquidez y tesorería son exactamente iguales. ¿Por qué?",
+   "topic": "Liquidez",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft03a",
+     "text": "Porque la empresa no tiene existencias",
+     "correct": true
+    },
+    {
+     "id": "ft03b",
+     "text": "Porque no tiene clientes",
+     "correct": false
+    },
+    {
+     "id": "ft03c",
+     "text": "Porque el fondo de maniobra es cero",
+     "correct": false
+    },
+    {
+     "id": "ft03d",
+     "text": "Porque no tiene deuda a corto",
+     "correct": false
+    }
+   ],
+   "explain": "La tesorería quita las existencias del activo corriente. En empresas de servicios, como Digital Legends o Mercury Steam, no hay existencias y coinciden."
+  },
+  {
+   "id": "ft04",
+   "type": "mc",
+   "multi": false,
+   "text": "El fondo de maniobra es negativo. ¿Qué significa?",
+   "topic": "Liquidez",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft04a",
+     "text": "Parte del activo no corriente se financia con deuda a corto plazo",
+     "correct": true
+    },
+    {
+     "id": "ft04b",
+     "text": "La empresa tiene pérdidas",
+     "correct": false,
+     "why": "Puede tener beneficios y FM negativo, como Digital Legends."
+    },
+    {
+     "id": "ft04c",
+     "text": "No tiene deuda a largo plazo",
+     "correct": false
+    },
+    {
+     "id": "ft04d",
+     "text": "El patrimonio neto es negativo",
+     "correct": false
+    }
+   ],
+   "explain": "FM = AC − PC = (PN + PNC) − ANC. Si es negativo, los recursos a largo no cubren las inversiones a largo."
+  },
+  {
+   "id": "ft05",
+   "type": "mc",
+   "multi": false,
+   "text": "Tesorería alta (1,4) y disponibilidad muy baja (0,06). ¿Cuál es la causa más probable?",
+   "topic": "Liquidez",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft05a",
+     "text": "Casi todo el activo corriente son clientes pendientes de cobro",
+     "correct": true
+    },
+    {
+     "id": "ft05b",
+     "text": "Tiene demasiadas existencias",
+     "correct": false
+    },
+    {
+     "id": "ft05c",
+     "text": "Tiene mucho dinero en el banco",
+     "correct": false
+    },
+    {
+     "id": "ft05d",
+     "text": "Tiene poca deuda a corto",
+     "correct": false
+    }
+   ],
+   "explain": "Es el caso de Virtual Games. El dinero está en facturas: la solución es cobrar antes."
+  },
+  {
+   "id": "ft06",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Cuál es la referencia del ratio de fondo de maniobra (FM / pasivo corriente)?",
+   "topic": "Liquidez",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft06a",
+     "text": "Entre 0,5 y 1,5",
+     "correct": true
+    },
+    {
+     "id": "ft06b",
+     "text": "Entre 0,2 y 0,4",
+     "correct": false
+    },
+    {
+     "id": "ft06c",
+     "text": "Entre 1,5 y 2,5",
+     "correct": false
+    },
+    {
+     "id": "ft06d",
+     "text": "Menor que 0,3",
+     "correct": false
+    }
+   ],
+   "explain": "Es coherente con la liquidez: si AC / PC está entre 1,5 y 2,5, (AC − PC) / PC está entre 0,5 y 1,5."
+  },
+  {
+   "id": "ft07",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Cómo se calculan los fondos propios?",
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft07a",
+     "text": "Patrimonio neto − subvenciones y donaciones",
+     "correct": true
+    },
+    {
+     "id": "ft07b",
+     "text": "Capital social",
+     "correct": false,
+     "why": "Faltan las reservas y los resultados. Fue el error del ROE en la respuesta del año pasado."
+    },
+    {
+     "id": "ft07c",
+     "text": "Activo − pasivo corriente",
+     "correct": false
+    },
+    {
+     "id": "ft07d",
+     "text": "Capital + préstamos a largo plazo",
+     "correct": false
+    }
+   ],
+   "explain": "Las subvenciones están en el patrimonio neto, pero no las han aportado ni generado los socios."
+  },
+  {
+   "id": "ft08",
+   "type": "mc",
+   "multi": false,
+   "text": "Calidad de la deuda = 0,61. ¿Qué indica?",
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft08a",
+     "text": "Mala calidad: demasiada deuda vence a corto plazo",
+     "correct": true
+    },
+    {
+     "id": "ft08b",
+     "text": "Buena calidad: hay poca deuda",
+     "correct": false,
+     "why": "En este ratio, más alto es peor."
+    },
+    {
+     "id": "ft08c",
+     "text": "Que el 61 % del activo es deuda",
+     "correct": false,
+     "why": "Eso es el endeudamiento."
+    },
+    {
+     "id": "ft08d",
+     "text": "Que los intereses son del 61 %",
+     "correct": false
+    }
+   ],
+   "explain": "Calidad = pasivo corriente / pasivo exigible. Debe ser menor que 0,3: cuanto menor, mejor."
+  },
+  {
+   "id": "ft09",
+   "type": "mc",
+   "multi": false,
+   "text": "Ratio de garantía de 0,9. ¿Qué significa?",
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft09a",
+     "text": "Quiebra técnica: las deudas superan a los activos",
+     "correct": true
+    },
+    {
+     "id": "ft09b",
+     "text": "Situación correcta",
+     "correct": false
+    },
+    {
+     "id": "ft09c",
+     "text": "Exceso de capitalización",
+     "correct": false
+    },
+    {
+     "id": "ft09d",
+     "text": "Falta de liquidez inmediata",
+     "correct": false
+    }
+   ],
+   "explain": "Garantía = activo / pasivo exigible. La referencia es 1,5–2,5; por debajo de 1 no bastaría vender todo para pagar."
+  },
+  {
+   "id": "ft10",
+   "type": "mc",
+   "multi": false,
+   "text": "Los gastos financieros son el 2,3 % de las ventas. ¿Cómo lo valoras?",
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft10a",
+     "text": "Precaución",
+     "correct": true
+    },
+    {
+     "id": "ft10b",
+     "text": "Correcto",
+     "correct": false
+    },
+    {
+     "id": "ft10c",
+     "text": "Excesivo",
+     "correct": false
+    },
+    {
+     "id": "ft10d",
+     "text": "No se puede valorar",
+     "correct": false
+    }
+   ],
+   "explain": "Menos de 1,5 %: correcto. Entre 1,5 % y 2,5 %: precaución. Más de 2,5 %: excesivo."
+  },
+  {
+   "id": "ft11",
+   "type": "mc",
+   "multi": false,
+   "text": "Digital Legends tiene un coste medio de la deuda alto (12,7 %), pero gastos financieros / ventas correctos (1,2 %). ¿Cómo es posible?",
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft11a",
+     "text": "Porque sus ventas son muy altas en relación con su deuda",
+     "correct": true
+    },
+    {
+     "id": "ft11b",
+     "text": "Porque no paga intereses",
+     "correct": false
+    },
+    {
+     "id": "ft11c",
+     "text": "Porque su deuda es toda a largo plazo",
+     "correct": false
+    },
+    {
+     "id": "ft11d",
+     "text": "Es un error de cálculo",
+     "correct": false
+    }
+   ],
+   "explain": "Cada ratio divide los intereses entre una cosa: préstamos o ventas. Con muchas ventas, unos intereses caros pesan poco."
+  },
+  {
+   "id": "ft12",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Qué acción mejora a la vez la liquidez y la calidad de la deuda?",
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft12a",
+     "text": "Renegociar préstamos a corto para pasarlos a largo plazo",
+     "correct": true
+    },
+    {
+     "id": "ft12b",
+     "text": "Repartir más dividendos",
+     "correct": false
+    },
+    {
+     "id": "ft12c",
+     "text": "Pedir un préstamo a corto para tener caja",
+     "correct": false
+    },
+    {
+     "id": "ft12d",
+     "text": "Comprar inmovilizado al contado",
+     "correct": false
+    }
+   ],
+   "explain": "Baja el pasivo corriente: suben los ratios de liquidez y baja PC / pasivo exigible. El endeudamiento total no cambia."
+  },
+  {
+   "id": "ft13",
+   "type": "mc",
+   "multi": false,
+   "text": "Cobertura de gastos financieros = 2,4. ¿Es buena?",
+   "topic": "Deuda y capitalización",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft13a",
+     "text": "No, la referencia es mayor que 10",
+     "correct": true
+    },
+    {
+     "id": "ft13b",
+     "text": "Sí, porque es mayor que 1",
+     "correct": false
+    },
+    {
+     "id": "ft13c",
+     "text": "Sí, la referencia es menor que 3",
+     "correct": false
+    },
+    {
+     "id": "ft13d",
+     "text": "Depende solo del sector",
+     "correct": false
+    }
+   ],
+   "explain": "Indica cuántas veces podría pagar los intereses con lo que genera. 2,4 deja muy poco margen."
+  },
+  {
+   "id": "ft14",
+   "type": "mc",
+   "multi": false,
+   "text": "Plazo de cobro de 110 días y de pago de 55. ¿Qué consecuencia tiene?",
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft14a",
+     "text": "Necesita financiar 55 días de actividad, normalmente con deuda",
+     "correct": true
+    },
+    {
+     "id": "ft14b",
+     "text": "Los proveedores financian a la empresa",
+     "correct": false
+    },
+    {
+     "id": "ft14c",
+     "text": "Mejora la liquidez",
+     "correct": false
+    },
+    {
+     "id": "ft14d",
+     "text": "Aumenta la rotación de clientes",
+     "correct": false
+    }
+   ],
+   "explain": "Paga antes de cobrar. Lo ideal es cobrar antes de pagar: cobro < 60 días y pago > 30 días."
+  },
+  {
+   "id": "ft15",
+   "type": "mc",
+   "multi": false,
+   "text": "Clientes: 50.000 €. Ventas: 365.000 €. ¿Cuál es el plazo medio de cobro?",
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft15a",
+     "text": "50 días",
+     "correct": true
+    },
+    {
+     "id": "ft15b",
+     "text": "7,3 días",
+     "correct": false,
+     "why": "Eso es la rotación: ventas / clientes."
+    },
+    {
+     "id": "ft15c",
+     "text": "137 días",
+     "correct": false
+    },
+    {
+     "id": "ft15d",
+     "text": "30 días",
+     "correct": false
+    }
+   ],
+   "explain": "365 · 50.000 / 365.000 = 50 días. Está dentro de la referencia (< 60)."
+  },
+  {
+   "id": "ft16",
+   "type": "mc",
+   "multi": false,
+   "text": "En el plazo medio de pago, ¿entre qué se divide a los proveedores?",
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft16a",
+     "text": "Entre las compras (costes variables)",
+     "correct": true
+    },
+    {
+     "id": "ft16b",
+     "text": "Entre las ventas",
+     "correct": false
+    },
+    {
+     "id": "ft16c",
+     "text": "Entre el pasivo corriente",
+     "correct": false
+    },
+    {
+     "id": "ft16d",
+     "text": "Entre los gastos de personal",
+     "correct": false
+    }
+   ],
+   "explain": "Cobro: clientes con ventas. Pago: proveedores con compras."
+  },
+  {
+   "id": "ft17",
+   "type": "mc",
+   "multi": false,
+   "text": "Una rotación del activo de 0,21 significa que…",
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft17a",
+     "text": "por cada euro invertido en activo vende 0,21 €",
+     "correct": true
+    },
+    {
+     "id": "ft17b",
+     "text": "gana un 21 % sobre las ventas",
+     "correct": false
+    },
+    {
+     "id": "ft17c",
+     "text": "tarda 21 días en cobrar",
+     "correct": false
+    },
+    {
+     "id": "ft17d",
+     "text": "el 21 % del activo es corriente",
+     "correct": false
+    }
+   ],
+   "explain": "Rotación = ventas / activo. No tiene referencia fija: se compara con el sector o con otra empresa."
+  },
+  {
+   "id": "ft18",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Cómo se mejora la rotación del activo?",
+   "topic": "Cobros y rotación",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft18a",
+     "text": "Vendiendo más con los mismos activos, o reduciendo los que no se usan",
+     "correct": true
+    },
+    {
+     "id": "ft18b",
+     "text": "Pidiendo más préstamos",
+     "correct": false
+    },
+    {
+     "id": "ft18c",
+     "text": "Subiendo el plazo de cobro",
+     "correct": false
+    },
+    {
+     "id": "ft18d",
+     "text": "Ampliando capital",
+     "correct": false
+    }
+   ],
+   "explain": "Es un cociente: sube si crece el numerador (ventas) o baja el denominador (activo)."
+  },
+  {
+   "id": "ft19",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Sobre qué se calculan los porcentajes del análisis vertical de la cuenta de resultados?",
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft19a",
+     "text": "Sobre las ventas",
+     "correct": true
+    },
+    {
+     "id": "ft19b",
+     "text": "Sobre el total del activo",
+     "correct": false
+    },
+    {
+     "id": "ft19c",
+     "text": "Sobre el beneficio neto",
+     "correct": false
+    },
+    {
+     "id": "ft19d",
+     "text": "Sobre el año anterior",
+     "correct": false
+    }
+   ],
+   "explain": "Balance → total activo. Cuenta de resultados → ventas. Comparar con el año anterior es el análisis horizontal."
+  },
+  {
+   "id": "ft20",
+   "type": "mc",
+   "multi": false,
+   "text": "Los clientes pasan de 60.000 a 110.000 €. ¿Cuál es la variación horizontal?",
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft20a",
+     "text": "+83,3 %",
+     "correct": true
+    },
+    {
+     "id": "ft20b",
+     "text": "+45,5 %",
+     "correct": false,
+     "why": "Has dividido entre el año nuevo. Se divide entre el antiguo."
+    },
+    {
+     "id": "ft20c",
+     "text": "+50 %",
+     "correct": false,
+     "why": "Eso son los 50.000 € de diferencia, no el porcentaje."
+    },
+    {
+     "id": "ft20d",
+     "text": "+183 %",
+     "correct": false,
+     "why": "Eso es 110.000 / 60.000: falta restar 100 %."
+    }
+   ],
+   "explain": "(110.000 − 60.000) / 60.000 = 83,3 %."
+  },
+  {
+   "id": "ft21",
+   "type": "mc",
+   "multi": false,
+   "text": "Las existencias pasan del 23 % al 14 % del activo. ¿Cómo se dice bien?",
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft21a",
+     "text": "Su peso relativo baja 9 puntos porcentuales",
+     "correct": true
+    },
+    {
+     "id": "ft21b",
+     "text": "Las existencias bajan un 9 %",
+     "correct": false
+    },
+    {
+     "id": "ft21c",
+     "text": "Se venden un 9 % más de existencias",
+     "correct": false
+    },
+    {
+     "id": "ft21d",
+     "text": "El activo baja un 9 %",
+     "correct": false
+    }
+   ],
+   "explain": "Es un cambio de peso. Las existencias podrían incluso haber subido en euros si el activo ha crecido más."
+  },
+  {
+   "id": "ft22",
+   "type": "mc",
+   "multi": false,
+   "text": "Una partida sube en euros, pero baja su peso sobre el activo. ¿Qué ha pasado?",
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft22a",
+     "text": "El activo total ha crecido más que esa partida",
+     "correct": true
+    },
+    {
+     "id": "ft22b",
+     "text": "Hay un error en el balance",
+     "correct": false
+    },
+    {
+     "id": "ft22c",
+     "text": "La partida ha perdido valor",
+     "correct": false
+    },
+    {
+     "id": "ft22d",
+     "text": "El activo total ha bajado",
+     "correct": false
+    }
+   ],
+   "explain": "En las soluciones de clase se dice: «aumento absoluto y disminución relativa»."
+  },
+  {
+   "id": "ft23",
+   "type": "mc",
+   "multi": false,
+   "text": "Según la escala de la práctica 3, una partida que pesa un 30 % es…",
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft23a",
+     "text": "muy significativa",
+     "correct": true
+    },
+    {
+     "id": "ft23b",
+     "text": "poco significativa",
+     "correct": false
+    },
+    {
+     "id": "ft23c",
+     "text": "significativa",
+     "correct": false
+    },
+    {
+     "id": "ft23d",
+     "text": "extremadamente significativa",
+     "correct": false
+    }
+   ],
+   "explain": "Menos del 5 %: no significativa. 5–10: poco. 10–25: significativa. 25–50: muy. Más del 50: extremadamente."
+  },
+  {
+   "id": "ft24",
+   "type": "mc",
+   "multi": false,
+   "text": "Las ventas suben un 25 % y los costes variables un 46 %. ¿Qué pasa con el margen bruto sobre ventas?",
+   "topic": "Vertical y horizontal",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft24a",
+     "text": "Baja",
+     "correct": true
+    },
+    {
+     "id": "ft24b",
+     "text": "Sube",
+     "correct": false
+    },
+    {
+     "id": "ft24c",
+     "text": "No cambia",
+     "correct": false
+    },
+    {
+     "id": "ft24d",
+     "text": "Sube un 21 %",
+     "correct": false
+    }
+   ],
+   "explain": "Los costes crecen más deprisa que las ventas, así que queda menos margen por cada euro vendido."
+  },
+  {
+   "id": "ft25",
+   "type": "mc",
+   "multi": false,
+   "text": "Costes fijos 90.000 €, precio 20 €, coste variable 8 €. ¿Punto muerto en unidades?",
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft25a",
+     "text": "7.500",
+     "correct": true
+    },
+    {
+     "id": "ft25b",
+     "text": "4.500",
+     "correct": false,
+     "why": "Has dividido entre el precio. Es entre el margen unitario."
+    },
+    {
+     "id": "ft25c",
+     "text": "11.250",
+     "correct": false,
+     "why": "Has dividido entre el coste variable."
+    },
+    {
+     "id": "ft25d",
+     "text": "3.214",
+     "correct": false,
+     "why": "Has sumado 20 + 8. Se restan."
+    }
+   ],
+   "explain": "90.000 / (20 − 8) = 7.500."
+  },
+  {
+   "id": "ft26",
+   "type": "mc",
+   "multi": false,
+   "text": "Costes fijos 120.000 € y margen bruto del 60 % de las ventas. ¿Punto muerto en euros?",
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft26a",
+     "text": "200.000 €",
+     "correct": true
+    },
+    {
+     "id": "ft26b",
+     "text": "72.000 €",
+     "correct": false,
+     "why": "Has multiplicado. Se divide."
+    },
+    {
+     "id": "ft26c",
+     "text": "300.000 €",
+     "correct": false,
+     "why": "Has dividido entre el 40 % de costes variables."
+    },
+    {
+     "id": "ft26d",
+     "text": "192.000 €",
+     "correct": false
+    }
+   ],
+   "explain": "120.000 / 0,60 = 200.000 €."
+  },
+  {
+   "id": "ft27",
+   "type": "mc",
+   "multi": false,
+   "text": "Cobertura del punto muerto = 0,90. ¿Qué significa?",
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft27a",
+     "text": "Con las ventas solas no cubre sus costes",
+     "correct": true
+    },
+    {
+     "id": "ft27b",
+     "text": "Tiene un margen de seguridad del 90 %",
+     "correct": false
+    },
+    {
+     "id": "ft27c",
+     "text": "Gana un 10 % sobre ventas",
+     "correct": false
+    },
+    {
+     "id": "ft27d",
+     "text": "Vende un 90 % más del mínimo",
+     "correct": false
+    }
+   ],
+   "explain": "Cobertura = ventas / punto muerto. Menor que 1 → pérdidas, salvo que tenga otros ingresos."
+  },
+  {
+   "id": "ft28",
+   "type": "mc",
+   "multi": false,
+   "text": "Digital Legends y Mercury Steam tienen cobertura menor que 1 y aun así ganan dinero. ¿Por qué?",
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft28a",
+     "text": "Por los otros ingresos de explotación",
+     "correct": true
+    },
+    {
+     "id": "ft28b",
+     "text": "Porque no pagan impuestos",
+     "correct": false
+    },
+    {
+     "id": "ft28c",
+     "text": "Porque no tienen costes fijos",
+     "correct": false
+    },
+    {
+     "id": "ft28d",
+     "text": "Porque sus ventas bajan",
+     "correct": false
+    }
+   ],
+   "explain": "El punto muerto básico solo cuenta ventas. Por eso en la práctica 5 se recalcula restando los otros ingresos a los costes fijos."
+  },
+  {
+   "id": "ft29",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Qué baja el punto muerto?",
+   "topic": "Punto de equilibrio",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft29a",
+     "text": "Reducir costes fijos o aumentar el margen de contribución",
+     "correct": true
+    },
+    {
+     "id": "ft29b",
+     "text": "Aumentar la plantilla fija",
+     "correct": false
+    },
+    {
+     "id": "ft29c",
+     "text": "Bajar el precio sin tocar costes",
+     "correct": false,
+     "why": "Bajar el precio reduce el margen y sube el punto muerto."
+    },
+    {
+     "id": "ft29d",
+     "text": "Vender más unidades",
+     "correct": false,
+     "why": "Vender más mejora la cobertura, no el punto muerto."
+    }
+   ],
+   "explain": "PM = costes fijos / margen. Vender más mejora la cobertura, pero no mueve el punto muerto."
+  },
+  {
+   "id": "ft30",
+   "type": "mc",
+   "multi": false,
+   "text": "ROA = margen económico × rotación. Margen 26 % y rotación 0,45. ¿ROA?",
+   "topic": "Rentabilidad y conclusiones",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft30a",
+     "text": "11,7 %",
+     "correct": true
+    },
+    {
+     "id": "ft30b",
+     "text": "57,8 %",
+     "correct": false
+    },
+    {
+     "id": "ft30c",
+     "text": "26,45 %",
+     "correct": false
+    },
+    {
+     "id": "ft30d",
+     "text": "1,7 %",
+     "correct": false
+    }
+   ],
+   "explain": "0,26 · 0,45 = 0,117. Una empresa con buen margen puede rendir poco si rota poco."
+  },
+  {
+   "id": "ft31",
+   "type": "mc",
+   "multi": false,
+   "text": "Mercury Steam gana 69 € por cada 100 € vendidos y Digital Legends 18 €, pero Digital tiene mejor ROE. ¿Por qué?",
+   "topic": "Rentabilidad y conclusiones",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft31a",
+     "text": "Digital lo consigue con muchos menos activos y fondos propios",
+     "correct": true
+    },
+    {
+     "id": "ft31b",
+     "text": "Digital paga más impuestos",
+     "correct": false
+    },
+    {
+     "id": "ft31c",
+     "text": "Mercury tiene pérdidas",
+     "correct": false
+    },
+    {
+     "id": "ft31d",
+     "text": "El ROE no depende del beneficio",
+     "correct": false
+    }
+   ],
+   "explain": "Es la conclusión de la práctica 5: su menor volumen de activos y fondos propios compensa el menor beneficio."
+  },
+  {
+   "id": "ft32",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Cuál es la mejor frase de conclusión?",
+   "topic": "Rentabilidad y conclusiones",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft32a",
+     "text": "«La disponibilidad (0,06) está por debajo del mínimo (0,2) porque tiene 42.000 € sin cobrar; puede tener problemas de pagos inmediatos»",
+     "correct": true
+    },
+    {
+     "id": "ft32b",
+     "text": "«La disponibilidad es 0,06»",
+     "correct": false
+    },
+    {
+     "id": "ft32c",
+     "text": "«La empresa va mal de liquidez»",
+     "correct": false
+    },
+    {
+     "id": "ft32d",
+     "text": "«La disponibilidad es baja y hay que mejorarla»",
+     "correct": false
+    }
+   ],
+   "explain": "Dato + referencia + causa + consecuencia. Las demás repiten el dato u opinan sin apoyarse en nada."
+  },
+  {
+   "id": "ft33",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Cuál es la recomendación más concreta?",
+   "topic": "Rentabilidad y conclusiones",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft33a",
+     "text": "Ofrecer descuento por pronto pago para bajar el cobro de 110 a 60 días y devolver préstamos a corto con ese dinero",
+     "correct": true
+    },
+    {
+     "id": "ft33b",
+     "text": "Mejorar la liquidez",
+     "correct": false
+    },
+    {
+     "id": "ft33c",
+     "text": "Reducir gastos y aumentar ingresos",
+     "correct": false
+    },
+    {
+     "id": "ft33d",
+     "text": "Gestionar mejor los clientes",
+     "correct": false
+    }
+   ],
+   "explain": "Pablo pide recomendaciones concretas: qué hacer, con qué cifra y qué problema resuelve."
+  },
+  {
+   "id": "ft34",
+   "type": "mc",
+   "multi": false,
+   "text": "Una empresa tiene liquidez 3,1, capitalización 0,62 y rotación 0,45. ¿Qué le recomiendas?",
+   "topic": "Rentabilidad y conclusiones",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft34a",
+     "text": "Invertir el exceso de caja en proyectos que generen ventas, o devolver deuda",
+     "correct": true
+    },
+    {
+     "id": "ft34b",
+     "text": "Pedir más préstamos a largo plazo para tener caja",
+     "correct": false
+    },
+    {
+     "id": "ft34c",
+     "text": "Ampliar capital",
+     "correct": false
+    },
+    {
+     "id": "ft34d",
+     "text": "Alargar el plazo de cobro",
+     "correct": false
+    }
+   ],
+   "explain": "Le sobran recursos y los usa poco. Es un caso parecido al de Mercury Steam."
+  },
+  {
+   "id": "ft35",
+   "type": "mc",
+   "multi": false,
+   "text": "¿Qué es la autofinanciación?",
+   "topic": "Rentabilidad y conclusiones",
+   "points": 1,
+   "options": [
+    {
+     "id": "ft35a",
+     "text": "Flujo de caja económico − dividendos",
+     "correct": true
+    },
+    {
+     "id": "ft35b",
+     "text": "Beneficio neto − dividendos",
+     "correct": false,
+     "why": "Faltan las amortizaciones y los deterioros. Otro error de la respuesta del año pasado."
+    },
+    {
+     "id": "ft35c",
+     "text": "Préstamos − disponible",
+     "correct": false
+    },
+    {
+     "id": "ft35d",
+     "text": "Ventas − costes variables",
+     "correct": false
+    }
+   ],
+   "explain": "Flujo de caja económico = beneficio neto + amortizaciones + deterioros. Se suman porque son gastos que no suponen salida de dinero."
+  }
+ ]
+}
