@@ -3,7 +3,8 @@
     "file": "finances_simulacro.json",
     "subject": "Anàlisi Financer i Comptable",
     "tools": [
-      "calc"
+      "calc",
+      "finanzas"
     ],
     "color": "ocre"
   },
@@ -11,7 +12,8 @@
     "file": "finances_examen_2025.json",
     "subject": "Anàlisi Financer i Comptable",
     "tools": [
-      "calc"
+      "calc",
+      "finanzas"
     ],
     "color": "ocre"
   },
@@ -19,7 +21,8 @@
     "file": "finances_test.json",
     "subject": "Anàlisi Financer i Comptable",
     "tools": [
-      "calc"
+      "calc",
+      "finanzas"
     ],
     "color": "ocre"
   },

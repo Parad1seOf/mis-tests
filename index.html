@@ -432,9 +432,10 @@
   }
   const mmss = s => { s = Math.abs(Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(s % 60).padStart(2, "0"); };
   let timeAsk = false;
+  function calcMode(tl) { if (tl || mode === "take") window.tbCalcMode?.((tl || test.tools || []).includes("finanzas") ? "fin" : "stat", mode === "take" && takeActive() && sess?.mode === "exam" && !sess.submitted); }
   async function tick() {
     const on = !!sess && sess.mode === "exam" && !sess.submitted && takeActive(), c = $("#clock");
-    c.classList.toggle("hidden", !on); if (!on) return;
+    c.classList.toggle("hidden", !on); if (mode === "take") calcMode(); if (!on) return;
     const left = sess.min * 60 - (Date.now() - sess.t0) / 1000;
     c.textContent = left >= 0 ? mmss(left) : "+" + mmss(left); c.classList.toggle("low", left < 300);
     if (left < 0 && !sess.warned && mode === "take" && !timeAsk) {
@@ -879,7 +880,7 @@
     if (m === "edit") renderEdit(); else if (m === "take") { if (!takeActive()) showSetup(); } else if (m === "lib") renderLib();
     if (push && !same) history.pushState({ m, s: m === "lib" ? libSubj : null, g: m === "guide" ? guides.indexOf(curGuide) : null }, "", m === "lib" ? (libSubj ? "#/asignatura" : "#/") : "#/" + m);
     if (m !== "lib") paintColor(m === "guide" ? curGuide?.subject : test.subject && bundled.some(t => t.subject === test.subject) ? test.subject : null);
-    const tl = m === "take" ? test.tools : m === "guide" ? curGuide?.tools : null;
+    const tl = m === "take" ? test.tools : m === "guide" ? curGuide?.tools : null; calcMode(tl);
     $("#calcBtn").classList.toggle("hidden", !(tl || []).includes("calc")); if (!(tl || []).includes("calc")) window.tbCalc?.(false);
     tick();
     window.scrollTo(0, push ? 0 : (scrollPos[m] || 0));

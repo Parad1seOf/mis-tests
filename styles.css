@@ -268,6 +268,8 @@ details.g-sec.done > summary .g-num { background: var(--ok); border-color: var(-
 /* ---------- Calculator ---------- */
 #calc { position: fixed; right: 16px; top: 72px; z-index: 20; width: min(390px, calc(100vw - 32px)); max-height: calc(100vh - 90px); overflow: auto; margin: 0; padding: 14px; box-shadow: 0 18px 50px rgba(20, 20, 45, .28); }
 #calc [hidden], #calc[hidden] { display: none !important; }
+#calc .tabs button { padding: 6px 10px; }
+#calc .fields { grid-template-columns: 1fr 1fr; }
 #cxExpr { text-align: right; font-size: 18px; }
 #cxRes { text-align: right; font-size: 21px; min-height: 36px; font-variant-numeric: tabular-nums; }
 #cxRes.err { color: var(--bad); font-size: 15px; }

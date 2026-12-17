@@ -32,7 +32,7 @@
 </head>
 <body data-color="ocre">
 <header><div class="bar"><a class="btn" href="../index.html">‹ Volver</a><span style="flex:1"></span>
-  <button id="calcBtn" class="icon" title="Calculadora y tablas" aria-expanded="false">Calculadora</button><button id="themeBtn" class="icon" aria-label="Cambiar tema">☾</button></div></header>
+  <button id="calcBtn" class="icon" title="Calculadora" aria-expanded="false">Calculadora</button><button id="themeBtn" class="icon" aria-label="Cambiar tema">☾</button></div></header>
 <main>
   <h2 class="page-h" style="margin-bottom:6px">Empresas nuevas para analizar</h2>
   <p class="hint" id="score" style="margin:0 0 18px"></p>
@@ -43,6 +43,7 @@
 </main>
 <div id="calc" class="card" role="dialog" aria-label="Calculadora" hidden></div>
 <script src="../calc.js"></script>
+<script>tbCalcMode("fin")</script>
 <script>
 (() => {
 const $ = s => document.querySelector(s), R = (a, b) => a + Math.random() * (b - a), RI = (a, b) => Math.floor(R(a, b + 1)), pick = a => a[Math.floor(Math.random() * a.length)];
