@@ -495,7 +495,7 @@
   // Grades one question card, reveals the answer and locks it.
   function gradeQuestion(q) {
     const card = $("#takeForm").querySelector(`[data-q="${q.id}"]`); if (!card) return;
-    card.querySelectorAll("input, select, textarea.ans").forEach(i => i.disabled = true);
+    card.querySelectorAll("input:not([data-rb]), select, textarea.ans").forEach(i => i.disabled = true);
     card.querySelector("[data-check]")?.parentElement.remove();
     const r = card.querySelector(".result");
     const tip = t => { if (t && !card.querySelector(".tip")) card.insertAdjacentHTML("beforeend", `<div class="tip"><b>Pista:</b> ${esc(t)}</div>`); };
@@ -516,7 +516,7 @@
       if (!isSelf(q) && hasAnswer(q) && !isCorrect(q)) tip(numTip(answerOf(q), q.accept));
       if (!card.querySelector(".explain")) {
         card.insertAdjacentHTML("beforeend", `<div class="explain"><b>Solución:</b> ${esc(q.solution || (q.accept || []).join(" / ") || "—")}</div>`
-          + (isSelf(q) && hasAnswer(q) ? `<div class="selfmark"><span class="hint">Compárala con la tuya:</span><button type="button" data-self="1">✓ Bien</button><button type="button" data-self="0.5">½ A medias</button><button type="button" data-self="0">✗ Mal</button></div>` : ""));
+          + (isSelf(q) && hasAnswer(q) ? (q.rubric ? `<div class="rubric"><b>Marca lo que SÍ has escrito</b>${q.rubric.map((t, i) => `<label><input type="checkbox" data-rb="${i}" ${(sess.rub?.[q.id] || []).includes(i) ? "checked" : ""}> <span>${esc(t)}</span></label>`).join("")}</div>` : "") + `<div class="selfmark"><span class="hint">${q.rubric ? "Nota según lo marcado (puedes cambiarla):" : "Compárala con la tuya:"}</span><button type="button" data-self="1">✓ Bien</button><button type="button" data-self="0.5">½ A medias</button><button type="button" data-self="0">✗ Mal</button></div>` : ""));
       }
       if (isSelf(q) && hasAnswer(q)) paintSelf(card, q);
       else if (isSelf(q)) { r.className = "result bad"; r.textContent = "✗ Sin responder"; }
@@ -557,6 +557,10 @@
   $("#takeForm").addEventListener("input", e => { if (e.target.matches("textarea.ans, [data-k]")) { record(e.target); prog(); } });
   // Instant feedback: single-answer questions grade on selection; multi-answer and written ones via their button.
   $("#takeForm").addEventListener("change", e => {
+    if (e.target.matches("[data-rb]")) {
+      const q = findQ(e.target), c = e.target.closest("[data-q]"), l = [...c.querySelectorAll("[data-rb]:checked")].map(x => +x.dataset.rb), r = l.length / q.rubric.length;
+      (sess.rub ||= {})[q.id] = l; sess.self[q.id] = r >= .75 ? 1 : r >= .4 ? .5 : 0; saveSess(); bank(q, sess.self[q.id] === 1); paintSelf(c, q); paintNav(); if (sess.submitted) renderScore(); return;
+    }
     if (e.target.matches("textarea.ans, [data-k]")) return;
     const q = record(e.target); prog();
     if (q && test.instant && !(q.type === "mc" && q.multi)) gradeQuestion(q);

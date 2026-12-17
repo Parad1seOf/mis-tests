@@ -27,6 +27,9 @@
   .chk .hit { background: var(--ok-soft); } .chk .miss { background: var(--bad-soft); } .chk small { display: block; color: var(--muted); }
   h3 { margin: 22px 0 8px; } .card > h3:first-child { margin-top: 0; }
   @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+  .checks { list-style: none; padding: 0; margin: 14px 0; } .checks li { padding: 8px 12px 8px 40px; position: relative; border-radius: 8px; margin-top: 4px; background: var(--ok-soft); } .checks li.no { background: var(--bad-soft); }
+  .checks li::before { content: "✓"; position: absolute; left: 14px; font-weight: 700; color: var(--ok); } .checks li.no::before { content: "✗"; color: var(--bad); } .checks small { display: block; color: var(--muted); font-size: 14px; }
+  #wT { min-height: 170px; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -36,9 +39,10 @@
 <main>
   <h2 class="page-h" style="margin-bottom:6px">Empresas nuevas para analizar</h2>
   <p class="hint" id="score" style="margin:0 0 18px"></p>
-  <div class="ptabs" role="tablist"><button role="tab" data-t="semaforo">Semáforo de ratios</button><button role="tab" data-t="calculos">Cálculos</button><button role="tab" data-t="caso">Caso completo</button></div>
+  <div class="ptabs" role="tablist"><button role="tab" data-t="semaforo">Semáforo de ratios</button><button role="tab" data-t="calculos">Cálculos</button><button role="tab" data-t="redactar">Redactar</button><button role="tab" data-t="caso">Caso completo</button></div>
   <section id="semaforo" hidden><div class="card" id="sBox"></div></section>
   <section id="calculos" hidden><div class="card" id="cBox"></div></section>
+  <section id="redactar" hidden><div class="card" id="wBox"></div></section>
   <section id="caso" hidden><div id="kBox"></div></section>
 </main>
 <div id="calc" class="card" role="dialog" aria-label="Calculadora" hidden></div>
@@ -173,7 +177,7 @@ const PB = [ // [id, label, test, why, recommendation id]
   ["mar", "Margen bruto inferior al sector", (r, s) => r.mb < s.mb * .93, (r, s) => `${pc(r.mb)} frente a ${pc(s.mb)}`],
   ["pm", "No cubre costes solo con las ventas", r => r.cpm < 1, r => `cobertura del punto muerto ${n(r.cpm)}`]
 ];
-const RC = [["largo", "Renegociar préstamos de corto para pasarlos a largo plazo", ["liqL", "cal"]], ["pronto", "Ofrecer descuento por pronto pago y pedir anticipos a clientes", ["cob", "disL"]], ["dev", "Devolver la deuda más cara", ["capL", "gf"]], ["invertir", "Usar el dinero parado en nuevos juegos o para devolver deuda", ["exc", "rot"]], ["plazo", "Negociar más plazo con los proveedores", ["pag"]], ["margen", "Renegociar comisiones y subcontratas, o revisar precios", ["mar", "pm"]], ["fijos", "Reducir costes fijos (personal, alquiler, licencias)", ["pm"]], ["capital", "Limitar dividendos o ampliar capital", ["capL"]], ["prest", "Pedir un préstamo a corto plazo para tener más caja", []], ["cobrar", "Dar más días a los clientes para vender más", []]];
+const RC = [["largo", "Renegociar préstamos de corto para pasarlos a largo plazo", ["liqL", "cal"]], ["pronto", "Ofrecer descuento por pronto pago y pedir anticipos a clientes", ["cob", "disL"]], ["dev", "Devolver la deuda más cara", ["capL", "gf"]], ["invertir", "Usar el dinero parado en nuevos juegos o para devolver deuda", ["exc"]], ["activos", "Vender activos que no se usan, o vender más con los mismos", ["rot"]], ["plazo", "Negociar más plazo con los proveedores", ["pag"]], ["margen", "Renegociar comisiones y subcontratas, o revisar precios", ["mar", "pm"]], ["fijos", "Reducir costes fijos (personal, alquiler, licencias)", ["pm"]], ["capital", "Limitar dividendos o ampliar capital", ["capL"]], ["prest", "Pedir un préstamo a corto plazo para tener más caja", []], ["cobrar", "Dar más días a los clientes para vender más", []]];
 let K;
 function kNew() {
   let c, s, P, t = 0; do { c = company(false); s = company(true); P = c && s ? PB.filter(p => p[2](c.r, s.r)).map(p => p[0]) : []; } while ((P.length < 3 || P.length > 7) && t++ < 60);
@@ -189,12 +193,35 @@ function kNew() {
 }
 function model() {
   const { c, s, P, name } = K, r = c.r, q = s.r, has = x => P.includes(x), out = [];
-  const li = r.liq > 2.5 ? "por encima de la referencia" : r.liq >= 1.5 ? "dentro de la referencia" : r.liq >= 1 ? "algo por debajo de la referencia" : "muy por debajo de la referencia";
-  out.push(`<b>Liquidez.</b> ${name} tiene una liquidez de ${n(r.liq)}, ${li} (1,5–2,5; sector ${n(q.liq)}). La disponibilidad es ${n(r.dis)} (ref. 0,2–0,4)${has("disL") ? `: ${c.cl > c.di * 2 ? `debido a que tiene ${eu(c.cl)} sin cobrar y solo ${eu(c.di)} en caja, ` : ""}puede tener problemas con los pagos inmediatos` : r.dis > .4 ? ": tiene dinero parado, con un coste de oportunidad" : ", correcta"}.`);
-  out.push(`<b>Deuda.</b> Capitalización ${n(r.cap)} (ref. 0,4–0,5) y endeudamiento ${n(r.end)} (ref. 0,5–0,6): ${has("capL") ? "depende demasiado de la deuda" : r.cap > .5 ? "muy capitalizada y con poca deuda" : "dentro de lo recomendado"}. ${has("cal") ? `La deuda es de mala calidad: el ${pc(r.cal)} vence a corto plazo` : "La calidad de la deuda es buena"}. Los gastos financieros son el ${pc(r.gfv)} de las ventas${r.gfv > .025 ? ", excesivos" : r.gfv > .015 ? ", para vigilar" : ", correctos"}, y la cobertura es ${n(r.cob, 1)}${r.cob < 10 ? " (debería superar 10)" : ""}.`);
-  out.push(`<b>Cobros y pagos.</b> Cobra a ${n(r.pmc, 0)} días y paga a ${n(r.pmp, 0)}. ${r.pmc > r.pmp ? `Tiene que financiar ${n(r.pmc - r.pmp, 0)} días de actividad.` : "Los proveedores financian su actividad."}`);
-  out.push(`<b>Desempeño económico.</b> De cada 100 € vendidos quedan ${n(r.mb * 100, 0)} € de margen bruto (sector ${n(q.mb * 100, 0)}) y ${n(r.ros * 100, 1)} € de beneficio (sector ${n(q.ros * 100, 1)}). Cobertura del punto muerto: ${n(r.cpm)}${r.cpm < 1 ? (r.cpm2 >= 1 ? ", así que depende de los otros ingresos de explotación" : ", no cubre costes") : ", cubre costes con sus ventas"}. El ROA es ${pc(r.roa)} (sector ${pc(q.roa)}): su margen es ${c.BAII / c.V < s.BAII / s.V ? "menor" : "mayor"} y su rotación ${r.rot < q.rot ? "menor" : "mayor"}.`);
-  out.push(`<b>Recomendaciones.</b> ${RC.filter(x => K.good.includes(x[0])).map((x, i) => `${i + 1}) ${x[1]} → ${x[2].filter(has).map(h => PB.find(p => p[0] === h)[1].toLowerCase()).join(" y ")}.`).join(" ")}`);
+  const sec = x => ` (sector ${x})`, pct = (x, y) => pc(x / y);
+  // 1. Liquidity
+  const li = r.liq > 2.5 ? "por encima del máximo recomendado (2,5)" : r.liq >= 1.5 ? "dentro de lo recomendado (1,5–2,5)" : r.liq >= 1 ? "algo por debajo del mínimo recomendado (1,5)" : "muy por debajo del mínimo recomendado (1,5)";
+  const di = r.dis > .4 ? "por encima de la referencia (0,2–0,4)" : r.dis < .2 ? "por debajo de la referencia (0,2–0,4)" : "dentro de la referencia (0,2–0,4)";
+  let L = `<b>Liquidez.</b> ${name} presenta una liquidez de ${n(r.liq)}${sec(n(q.liq))}, ${li}, y una disponibilidad de ${n(r.dis)}${sec(n(q.dis))}, ${di}. `;
+  if (has("disL")) L += `Esto es debido a que solo tiene ${eu(c.di)} en caja${c.cl > c.di * 1.5 ? ` y ${eu(c.cl)} pendientes de cobro de clientes` : ""} para un pasivo corriente de ${eu(c.PC)}. Puede tener problemas para afrontar sus pagos inmediatos.`;
+  else if (has("liqL")) L += `Esto es debido a que el pasivo corriente (${eu(c.PC)}) es alto en relación con el activo corriente (${eu(c.AC)}). Puede tener problemas para pagar a medio plazo, aunque ${r.dis > .4 ? "la caja le cubre lo más inmediato" : "la liquidez inmediata es correcta"}.`;
+  else if (has("exc")) L += `Esto es debido a que acumula ${r.dis > .4 ? `${eu(c.di)} en caja` : `${eu(c.AC)} en activo corriente`} para un pasivo corriente de solo ${eu(c.PC)}. No tiene riesgo de impago, pero ese exceso provoca un coste de oportunidad: es dinero que no genera ventas.`;
+  else L += "Gracias a ese equilibrio, puede afrontar sus pagos con normalidad.";
+  out.push(L);
+  // 2. Debt
+  let D = `<b>Deuda y costes financieros.</b> La capitalización es ${n(r.cap)} (ref. 0,4–0,5${"; sector " + n(q.cap)}) y el endeudamiento ${n(r.end)} (ref. 0,5–0,6). `;
+  D += has("capL") ? `Está poco capitalizada o demasiado endeudada, debido a que financia ${eu(c.PE)} de su activo con deuda. Eso hace que dependa de los acreedores. ` : r.cap > .5 ? `Está sobrecapitalizada y poco endeudada, debido a que financia la mayor parte con fondos propios (${eu(c.PN - c.sub)}). No tiene riesgo, pero podría usar algo de deuda a largo para crecer. ` : "Está dentro de lo recomendado porque reparte bien la financiación entre socios y deuda, así que no hay riesgo de solvencia. ";
+  D += has("cal") ? `La deuda es de mala calidad (${n(r.cal)}; ref. menor que 0,3) debido a que ${eu(c.PC)} vencen a corto plazo, lo que implica presión sobre la caja. ` : `La calidad de la deuda es buena (${n(r.cal)}; ref. menor que 0,3), porque casi toda es a largo plazo. `;
+  D += `Los gastos financieros son el ${pc(r.gfv)} de las ventas (ref. menor que 1,5 %): ${r.gfv > .025 ? "son excesivos" : r.gfv > .015 ? "hay que vigilarlos" : "son correctos"}. La cobertura es ${n(r.cob, 1)}, ${r.cob < 10 ? "por debajo de 10, y puede tener dificultades para pagar los intereses" : "por encima de 10, así que puede pagar los intereses con holgura"}.`;
+  out.push(D);
+  // 3. Collections and payments
+  let B2 = `<b>Cobros y pagos.</b> ${name} cobra a ${n(r.pmc, 0)} días (máximo recomendado 60; sector ${n(q.pmc, 0)}) y paga a ${n(r.pmp, 0)} (mínimo recomendado 30; sector ${n(q.pmp, 0)}). `;
+  B2 += `${has("cob") ? `Cobra demasiado tarde debido al elevado crédito a clientes (${eu(c.cl)}, el ${pct(c.cl, c.V)} de las ventas)` : `Cobra pronto gracias a un crédito a clientes reducido (${eu(c.cl)})`}${has("pag") ? ", y paga demasiado pronto a proveedores. " : ", y aprovecha bien el plazo de proveedores. "}`;
+  B2 += r.pmc > r.pmp ? `Como cobra después de pagar, necesita financiar ${n(r.pmc - r.pmp, 0)} días de actividad${r.dis < .2 ? ", y eso se ve reflejado en su poca caja" : ""}.` : "Como cobra antes de pagar, los proveedores financian su actividad, lo que hace que mejore su liquidez.";
+  out.push(B2);
+  // 4. Economic performance
+  const mg = c.BAII / c.V, mq = s.BAII / s.V, ro = r.rot;
+  let E = `<b>Desempeño económico.</b> De cada 100 € vendidos le quedan ${n(r.mb * 100, 0)} € de margen bruto${sec(n(q.mb * 100, 0))} y ${n(r.ros * 100, 1)} € de beneficio${sec(n(q.ros * 100, 1))}. El margen es ${r.mb < q.mb ? "inferior" : "superior"} debido a unos costes variables más ${r.mb < q.mb ? "altos" : "bajos"} (${pct(c.cv, c.V)} de las ventas frente a ${pct(s.cv, s.V)}). `;
+  E += r.cpm < 1 ? `La cobertura del punto muerto es ${n(r.cpm)}: con las ventas solas no cubre costes${r.cpm2 >= 1 ? ` y depende de los otros ingresos de explotación (${eu(c.oi)}), lo que es un riesgo si desaparecen` : ", lo que provoca pérdidas en su actividad"}. ` : `La cobertura del punto muerto es ${n(r.cpm)}: cubre sus costes solo con ventas, así que puede aguantar una caída del ${n((1 - 1 / r.cpm) * 100, 0)} % antes de perder dinero. `;
+  E += `El ROA es ${pc(r.roa)}${sec(pc(q.roa))} y el ROE ${pc(r.roe)}${sec(pc(q.roe))}. El ROA es ${r.roa < q.roa ? "menor" : "mayor"} porque ${(mg < mq) === (ro < q.rot) ? `tanto su margen económico como su rotación del activo (${n(ro)} frente a ${n(q.rot)}) son ${mg < mq ? "menores" : "mayores"}` : (mg < mq) === (r.roa < q.roa) ? `su margen económico es ${mg < mq ? "menor" : "mayor"}, aunque rota ${ro < q.rot ? "menos" : "más"} su activo (${n(ro)} frente a ${n(q.rot)})` : `su rotación del activo es ${ro < q.rot ? "menor" : "mayor"} (${n(ro)} frente a ${n(q.rot)}), aunque su margen económico es ${mg < mq ? "menor" : "mayor"}`}.`;
+  out.push(E);
+  const fig = { largo: `: ${eu(c.lc)} vencen a corto`, pronto: has("cob") ? ` para bajar el cobro de ${n(r.pmc, 0)} a 60 días; se liberarían unos ${eu(Math.round((c.cl - c.V * 60 / 365) / 1000) * 1000)}` : `: tiene ${eu(c.cl)} por cobrar y solo ${eu(c.di)} en caja`, dev: has("exc") ? " con el exceso de caja" : has("cob") ? " con el dinero que libere al cobrar antes" : ", poco a poco, con el beneficio que genera", invertir: `: ${r.dis > .4 ? `tiene ${eu(c.di)} en caja y con ${eu(Math.round(c.PC * .3 / 100) * 100)} le bastaría` : "le sobra activo corriente"}`, activos: `: hoy vende ${n(r.rot)} € por cada euro de activo; el sector, ${n(q.rot)} €`, plazo: `, de ${n(r.pmp, 0)} a un mínimo de 30 días`, margen: `: los costes variables son el ${pc(c.cv / c.V)} de las ventas; el sector, el ${pc(s.cv / s.V)}`, fijos: `: para cubrirlos solo con ventas tendrían que bajar de ${eu(c.CF)} a ${eu(Math.floor(c.MB / 100) * 100)}`, capital: c.div ? `: este año ha repartido ${eu(c.div)}` : ": no reparte dividendos, así que haría falta que los socios aporten capital" };
+  out.push(`<b>Recomendaciones.</b> ${RC.filter(x => K.good.includes(x[0])).map((x, i) => `${i + 1}) ${x[1]}${fig[x[0]] || ""}. <i>Para resolver: ${x[2].filter(has).map(h => PB.find(p => p[0] === h)[1].toLowerCase()).join(" y ")}.</i>`).join(" ")}`);
   return out.join("<br><br>");
 }
 $("#kBox").addEventListener("click", e => {
@@ -213,8 +240,67 @@ $("#kBox").addEventListener("click", e => {
   $("#kFb").innerHTML = `<div class="explain" style="white-space:normal"><b>${ok} de ${tot} decisiones bien.</b> Compara tu texto con esta respuesta modelo:<br><br>${model()}</div>`;
 });
 
+/* ---------- 4. Writing: finds what a conclusion or a recommendation is missing ---------- */
+const plain = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const d2 = x => n(x, 2), dy = x => n(x, 0) + " días";
+const RAT = { liq: ["Liquidez", d2, "1,5–2,5"], dis: ["Disponibilidad", d2, "0,2–0,4"], cap: ["Capitalización", d2, "0,4–0,5"], end: ["Endeudamiento", d2, "0,5–0,6"], cal: ["Calidad de la deuda", d2, "< 0,3"], gfv: ["Gastos financieros / ventas", pc, "< 1,5 %"], cob: ["Cobertura gastos financieros", d2, "> 10"], pmc: ["Plazo medio de cobro", dy, "< 60 días"], pmp: ["Plazo medio de pago", dy, "> 30 días"], rot: ["Rotación del activo", d2, "sector"], mb: ["Margen bruto / ventas", pc, "sector"], ros: ["Beneficio neto / ventas", pc, "sector"], cpm: ["Cobertura del punto muerto", d2, "> 1"], roa: ["ROA", pc, "sector"], roe: ["ROE", pc, "sector"] };
+// block: [title, ratios, figures, problems, model paragraph]
+const BL = {
+  liquidez: ["la LIQUIDEZ", ["liq", "dis", "pmc"], c => [["Clientes", c.cl], ["Disponible", c.di], ["Activo corriente", c.AC], ["Pasivo corriente", c.PC]], ["liqL", "disL", "exc"], 0],
+  deuda: ["el ENDEUDAMIENTO y los COSTES FINANCIEROS", ["cap", "end", "cal", "gfv", "cob"], c => [["Préstamos L/P", c.PNC], ["Préstamos C/P", c.lc], ["Gastos financieros", c.gf]], ["capL", "cal", "gf"], 1],
+  cobros: ["los COBROS Y PAGOS", ["pmc", "pmp", "dis"], c => [["Clientes", c.cl], ["Proveedores", c.pr], ["Disponible", c.di]], ["cob", "pag"], 2],
+  economico: ["el DESEMPEÑO ECONÓMICO", ["mb", "ros", "cpm", "rot", "roa", "roe"], c => [["Ventas", c.V], ["Costes variables", c.cv], ["Gastos de personal", c.per], ["Otros ingresos", c.oi], ["Beneficio neto", c.BN]], ["mar", "pm", "rot"], 3]
+};
+const COVER = { liqL: /largo plazo|alargar|refinanci|renegoci|ampliar capital/, disL: /cobr|pronto pago|anticip|factur/, exc: /invert|inversi|devolver|amortizar (la )?deuda|nuevos? (juego|proyecto)/, capL: /dividend|ampliar (el )?capital|ampliacion de capital|devolver|reducir (la |su )?deuda/, cal: /largo plazo|alargar|refinanci|renegoci/, gf: /devolver|renegoci|refinanci|interes|deuda/, cob: /pronto pago|anticip|cobr|factur/, pag: /proveedor|plazo (medio )?de pago|pagar (mas|a)/, rot: /vender|venta|activo|invert/, mar: /comision|subcontrat|precio|coste?s? variable|proveedor|margen/, pm: /coste?s? fijo|gastos? fijo|personal|alquiler|licencia|margen/ };
+let X;
+function wNew() {
+  let c, s, P, rec = Math.random() < .4, k, t = 0;
+  do { c = company(false); s = company(true); P = c && s ? PB.filter(p => p[2](c.r, s.r)).map(p => p[0]) : []; k = pick(Object.keys(BL)); } while ((P.length < 3 || P.length > 6 || !BL[k][3].some(x => P.includes(x))) && t++ < 80);
+  if (X?.force) { rec = X.force === "rec"; }
+  X = { c, s, P, k, rec, name: pick(NAMES), force: X?.force || "" };
+  const b = BL[k], ks = rec ? ["liq", "dis", "cap", "end", "cal", "gfv", "pmc", "pmp", "rot", "mb", "cpm"] : b[1];
+  $("#wBox").innerHTML = `<div class="row" style="margin-bottom:14px"><label class="hint row">Practicar <select id="wK"><option value="">Mezclado</option><option value="con"${X.force === "con" ? " selected" : ""}>Conclusiones</option><option value="rec"${X.force === "rec" ? " selected" : ""}>Recomendaciones</option></select></label></div>
+   <h3>${X.name}</h3><p class="qtext" style="white-space:normal">${rec ? "Da <b>recomendaciones concretas</b> a los gestores. Una por problema: qué hacer, cómo y qué mejora." : `Escribe una conclusión sobre <b>${b[0]}</b>. Primero di cómo está, luego por qué y qué puede pasar.`}</p>
+   ${tab(["", X.name, "Sector"], ks.map(x => [RAT[x][0], RAT[x][1](c.r[x]), RAT[x][1](s.r[x])]))}${rec ? "" : tab(["Datos", "€"], b[2](c).map(([l, v]) => [l, n(v, 0)]))}
+   <details class="data-box"><summary>Frases que usa Pablo</summary><p style="margin:0;padding:0 14px 12px">«Debido a…» · «Mientras que…, …» · «Aunque…» · «Por el contrario…» · «Esto se ve reflejado en…» · «Puede tener problemas para…»</p></details>
+   <textarea id="wT" placeholder="${rec ? "1. …" : X.name + " presenta…"}"></textarea><div class="row" style="margin-top:14px"><button class="primary" data-chk>Revisar</button><button data-new>Otra empresa</button></div><div id="wFb"></div>`;
+}
+function review(raw) {
+  const t = plain(raw), { c, s, P, k, rec } = X, r = c.r, out = [], add = (ok, l, why) => out.push([!!ok, l, why]);
+  const found = nums => nums.some(v => { const a = raw.replace(/(\d)\.(\d{3})(?!\d)/g, "$1$2"); return (a.match(/\d+(?:[.,]\d+)?/g) || []).some(m => { const x = Number(m.replace(",", ".")); return Math.abs(x - v) <= Math.max(Math.abs(v) * .02, .006); }); });
+  if (!rec) {
+    const b = BL[k], mine = b[1].flatMap(x => [r[x], r[x] * 100]).concat(b[2](c).map(x => x[1])), refs = b[1].filter(x => RAT[x][2] !== "sector");
+    add(found(mine), "Das el dato", `Pon la cifra: ${RAT[b[1][0]][0].toLowerCase()} ${RAT[b[1][0]][1](r[b[1][0]])}.`);
+    add(refs.length && /\bref\b|referencia|recomend|minimo|maximo|deberia|ideal|optimo|limite/.test(t) || !refs.length || k === "economico" && /sector|media/.test(t), "Comparas con la referencia", refs.length ? `Di cuál es: ${RAT[refs[0]][0].toLowerCase()} ${RAT[refs[0]][2]}.` : "Compara con el sector.");
+    add(/sector|media|competen|mercado/.test(t), "Comparas con el sector", `Te dan el dato: úsalo. «${RAT[b[1][0]][0]} del sector: ${RAT[b[1][0]][1](s.r[b[1][0]])}».`);
+    add(/(debido|porque|ya que|gracias a|se debe|causa|por culpa|dado que|puesto que|a causa|por tener|al tener|por (los|las|el|la|su|sus) )[^.]{0,140}(client|cobr|caja|disponible|pasivo|activo|prestamo|deuda|fondos propios|coste|gasto|personal|venta|margen|rotacion|credito|proveedor|dividend|inversion|interes|financia)/.test(t), "Explicas la causa", "Añade «debido a…» con un motivo de los datos: clientes sin cobrar, préstamos a corto, costes altos…");
+    add(/puede|podria|riesgo|problema|dificult|implica|por (lo )?tanto|asi que|hace que|provoca|\bgeneran?\b|coste de oportunidad|depende|obliga|consecuencia|necesita/.test(t), "Dices la consecuencia", "¿Qué puede pasar? «Puede tener problemas para…».");
+    const pr = b[3].filter(x => P.includes(x)), W = { liqL: /liquidez/, disL: /disponib|inmediat|caja|efectivo|tesoreria/, exc: /exces|sobra|parado|oportunidad|infrautiliz|demasiad/, capL: /capitaliz|endeud|deuda/, cal: /calidad|corto plazo/, gf: /gastos? financier|interes/, cob: /cobr/, pag: /pag/, mar: /margen|coste?s? variable/, pm: /punto muerto|equilibrio|cubr|cobertura/, rot: /rotacion|activo/ };
+    pr.forEach(x => add(W[x].test(t), `Tratas este problema: ${PB.find(p => p[0] === x)[1].toLowerCase()}`, PB.find(p => p[0] === x)[3](r, s.r)));
+    if (!P.includes("exc") && k === "liquidez" && /exceso|sobra liquidez/.test(t)) add(false, "Cuidado con el sentido", "Hablas de exceso y aquí no lo hay: revisa las referencias.");
+    if (P.includes("exc") && k === "liquidez" && /falta de liquidez|poca liquidez|liquidez (muy )?baja/.test(t) && !P.includes("liqL") && !P.includes("disL")) add(false, "Cuidado con el sentido", "Aquí no falta liquidez: sobra.");
+  } else {
+    P.forEach(x => add(COVER[x].test(t), `Resuelves: ${PB.find(p => p[0] === x)[1].toLowerCase()}`, `${PB.find(p => p[0] === x)[3](r, s.r)}. Idea: ${(RC.find(q => q[2].includes(x)) || [])[1]?.toLowerCase()}.`));
+    add(/mediante|ofrec|renegoci|negoci|descuento|anticip|por ejemplo|pasar|convert|vender|alquil|comision|devolver/.test(t), "Dices CÓMO hacerlo", "«Mejorar la liquidez» no es concreto. «Ofrecer descuento por pronto pago» sí.");
+    add(/para |asi |de (esta|este) (forma|modo)|mejorar|reduci|aument|→|->|permit/.test(t) && /para |asi |→|->|permit|de (esta|este) (forma|modo)|lo que/.test(t), "Dices qué mejora cada una", "Termina cada recomendación con «para…».");
+    add(/\d/.test(raw.replace(/^\s*\d+\s*[.)\-]/gm, "")), "Pones alguna cifra u objetivo", `Por ejemplo: «bajar el cobro de ${n(Math.max(r.pmc, 75), 0)} a 60 días».`);
+    if (/(pedir|solicitar|conseguir) (un |mas )?(prestamo|deuda|credito)/.test(t) && !/largo plazo/.test(t)) add(false, "Cuidado: propones más deuda", "Si es a corto plazo, empeora la liquidez y la calidad de la deuda.");
+  }
+  return out;
+}
+$("#wBox").addEventListener("change", e => { if (e.target.id === "wK") { X.force = e.target.value; wNew(); } });
+$("#wBox").addEventListener("click", e => {
+  if (e.target.closest("[data-new]")) { wNew(); window.scrollTo({ top: 0 }); return; }
+  if (!e.target.closest("[data-chk]")) return;
+  const raw = $("#wT").value.trim(); if (raw.split(/\s+/).length < 8) { $("#wFb").innerHTML = `<p class="hint">Escribe al menos una frase completa.</p>`; return; }
+  const o = review(raw), ok = o.filter(x => x[0]).length, first = !X.done; if (first) { tally("redactar", ok, o.length); X.done = true; }
+  K = { c: X.c, s: X.s, P: X.P, name: X.name, good: RC.filter(q => q[2].some(x => X.P.includes(x))).map(q => q[0]) };
+  const m = model().split("<br><br>");
+  $("#wFb").innerHTML = `<ul class="checks">${o.map(([g, l, w]) => `<li class="${g ? "" : "no"}">${l}${g ? "" : `<small>${w}</small>`}</li>`).join("")}</ul><p class="hint">${ok === o.length ? "Está todo. " : "Corrige tu texto arriba y vuelve a revisar. "}Esta revisión busca si aparece cada parte; no juzga si el razonamiento es correcto. Para eso, compara con el modelo.</p><details class="data-box"${ok === o.length ? " open" : ""}><summary>Ver respuesta modelo</summary><p style="margin:0;padding:0 14px 14px">${X.rec ? m[4] : m[BL[X.k][4]]}</p></details>`;
+});
+
 /* ---------- Tabs and theme ---------- */
-const T = ["semaforo", "calculos", "caso"], init = { semaforo: sNew, calculos: cNew, caso: kNew }, done = {};
+const T = ["semaforo", "calculos", "redactar", "caso"], init = { semaforo: sNew, calculos: cNew, redactar: wNew, caso: kNew }, done = {};
 function go() { const h = location.hash.slice(1), t = T.includes(h) ? h : T[0]; T.forEach(x => { $("#" + x).hidden = x !== t; $(`[data-t=${x}]`).setAttribute("aria-selected", x === t); }); if (!done[t]) { done[t] = 1; init[t](); } scrollTo(0, 0); }
 document.querySelectorAll(".ptabs [data-t]").forEach(b => b.addEventListener("click", () => { history.replaceState(null, "", "#" + b.dataset.t); go(); }));
 addEventListener("hashchange", go); if ("scrollRestoration" in history) history.scrollRestoration = "manual"; addEventListener("load", () => requestAnimationFrame(() => scrollTo(0, 0)));

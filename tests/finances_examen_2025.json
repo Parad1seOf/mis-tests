@@ -719,7 +719,17 @@
    "solution": "LIQUIDEZ. VG tiene una liquidez algo baja (1,44; referencia 1,5–2,5) y lejos del sector (2,75). Su tesorería parece alta (1,40), pero casi todo son clientes por cobrar: el disponible es de solo 2.500 € y la disponibilidad (0,06) está muy por debajo del mínimo (0,2). Puede tener problemas para afrontar pagos inmediatos.\n\nENDEUDAMIENTO. Está poco capitalizada (0,29; ref. 0,4–0,5) y demasiado endeudada (0,66; ref. 0,5–0,6). Además la deuda es de mala calidad: el 61 % vence a corto plazo (ref. < 30 %).\n\nCOSTES FINANCIEROS. Debido a esa deuda a corto, paga un 12,1 % de interés medio. Los gastos financieros son el 5 % de las ventas (ref. < 1,5 %) y la cobertura es 2,4 (ref. > 10): le cuesta pagar los intereses.\n\nCOBROS Y PAGOS. Cobra a 110 días (ref. < 60, sector 55) y paga a 55 (sector 73). Es la causa de la falta de caja y de tener que pedir préstamos a corto.\n\nROTACIÓN. La rotación del activo (1,40) es inferior a la del sector (1,67), sobre todo por los clientes (3,3 frente a 6,7).\n\nEN RESUMEN: cobra tarde → no tiene caja → se financia con deuda a corto y cara.\n\nPara darte «Bien»: dato + referencia + sector + causa en cada bloque.",
    "accept": [],
    "rows": 12,
-   "data": "vgr"
+   "data": "vgr",
+   "rubric": [
+    "Digo que la disponibilidad (0,06) está por debajo del mínimo (0,2)",
+    "Explico la causa: 42.000 € de clientes sin cobrar",
+    "Digo que está poco capitalizada o demasiado endeudada, con la referencia",
+    "Digo que la deuda es de mala calidad: mucha a corto plazo",
+    "Digo que los gastos financieros son excesivos (5 % de ventas) o la cobertura baja (2,4)",
+    "Comparo cobro (110 días) con pago (55 días)",
+    "Comparo con el sector al menos dos veces",
+    "Acabo con una frase que une los problemas"
+   ]
   },
   {
    "id": "vg009",
@@ -730,7 +740,16 @@
    "solution": "GASTOS Y EFICIENCIA. Los costes variables pesan más que en el sector (40 % frente a 26 % de las ventas), así que el margen bruto es menor (60 % frente a 74 %). También pesan más el personal (57 % frente a 47 %) y los gastos financieros (5 % frente a 2,5 %). Cada empleado vende menos (70.000 € frente a 90.000 €) y deja mucho menos beneficio (1.400 € frente a 13.080 €).\n\nPUNTO MUERTO. Necesitaría vender 180.333 € y vende 140.000 € (cobertura 0,78). Solo obtiene beneficio gracias a los 26.000 € de otros ingresos de explotación, y por muy poco (cobertura 1,02).\n\nRENTABILIDAD. El ROA es del 10 % frente al 33 % del sector, por un margen económico muy bajo (7 % frente a 20 %) y por una rotación menor. El ROE es del 9,8 % frente al 49 %. Los gestores tienen razón: es muy inferior a la media.\n\nAUTOFINANCIACIÓN. Genera 10.800 € y no reparte dividendos, pero es poco frente a 58.000 € de préstamos (capacidad de devolución 0,19; ref. > 0,5).\n\nEN RESUMEN: el problema principal no es vender, sino que de cada 100 € vendidos solo quedan 2 €.",
    "accept": [],
    "rows": 12,
-   "data": "vgr"
+   "data": "vgr",
+   "rubric": [
+    "Digo que el margen bruto es menor que el del sector (60 % frente a 74 %)",
+    "Señalo el peso del personal o la baja productividad por empleado",
+    "Digo que no cubre costes solo con ventas (cobertura 0,78)",
+    "Explico que depende de los otros ingresos de explotación",
+    "Digo que ROA y ROE están muy por debajo del sector",
+    "Explico por qué: margen bajo y menor rotación",
+    "Acabo con una frase que resume el problema económico"
+   ]
   },
   {
    "id": "vg010",
@@ -741,7 +760,16 @@
    "solution": "1. COBRAR ANTES. Bajar el plazo de cobro de 110 a 60 días: descuento por pronto pago, anticipos al firmar, reclamar facturas vencidas. A 60 días, los clientes serían 140.000 · 60 / 365 ≈ 23.000 €: se liberan unos 19.000 €. → Disponibilidad, plazo de cobro, rotación.\n\n2. DEVOLVER DEUDA A CORTO con ese dinero, empezando por la más cara, dejando parte en caja. → Endeudamiento, calidad de la deuda, gastos financieros.\n\n3. RENEGOCIAR el resto de los préstamos a corto para pasarlos a largo plazo y con menos interés. → Liquidez, calidad y coste de la deuda.\n\n4. PAGAR MÁS TARDE: negociar con proveedores pasar de 55 a unos 70 días, como el sector. → Liquidez.\n\n5. MEJORAR EL MARGEN: renegociar compras y subcontratas, y revisar precios. Pasar los costes variables del 40 % al 35 % da 7.000 € más de margen. → Margen bruto, punto muerto, rentabilidad.\n\n6. SUBIR LA PRODUCTIVIDAD antes de contratar: más ventas con la misma plantilla. → Peso del personal, ventas por empleado.\n\n7. CAPITALIZAR: seguir sin repartir dividendos o ampliar capital. → Capitalización, endeudamiento.\n\n8. MANTENER los otros ingresos de explotación: hoy son los que evitan las pérdidas.\n\nPara darte «Bien»: al menos 4, con acción concreta + problema que resuelve.",
    "accept": [],
    "rows": 14,
-   "data": "vgr"
+   "data": "vgr",
+   "rubric": [
+    "Cobrar antes, diciendo CÓMO (pronto pago, anticipos…)",
+    "Reducir deuda a corto o pasarla a largo plazo",
+    "Mejorar el margen o bajar costes, diciendo CUÁLES",
+    "Aumentar capitalización o no repartir dividendos",
+    "Doy al menos 4 recomendaciones",
+    "Cada una dice qué problema resuelve",
+    "Pongo alguna cifra u objetivo (por ejemplo, 60 días)"
+   ]
   }
  ]
 }

@@ -3,7 +3,7 @@
     "file": "finances.html",
     "subject": "Anàlisi Financer i Comptable",
     "title": "Empresas nuevas para analizar",
-    "short": "Interpretar ratios, calcular y resolver casos completos con datos distintos cada vez.",
+    "short": "Interpretar ratios, calcular, redactar y resolver casos completos con datos distintos cada vez.",
     "desc": "",
     "color": "ocre",
     "topics": [
@@ -14,6 +14,10 @@
       {
         "label": "Cálculos",
         "hash": "calculos"
+      },
+      {
+        "label": "Redactar conclusiones",
+        "hash": "redactar"
       },
       {
         "label": "Caso completo",

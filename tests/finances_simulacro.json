@@ -468,7 +468,15 @@
    "solution": "INVERSIÓN (ACTIVO). El activo crece un 31 %, sobre todo por el intangible (+50 %), que ya pesa un 53 %: es normal en un estudio que desarrolla juegos. Los clientes suben un 83 %, mucho más que las ventas (+25 %): está cobrando más tarde. El disponible cae un 75 % y pasa del 15,4 % al 2,9 % del activo.\n\nFINANCIACIÓN. El patrimonio neto crece poco (+12 %) y su peso baja del 44,2 % al 37,8 %. El pasivo corriente se duplica (+102 %) y pasa del 28,8 % al 44,6 %, por los préstamos a corto (+154 %). El pasivo no corriente baja.\n\nCONCLUSIÓN. Ha pagado inversiones a largo plazo (intangible) con deuda a corto. El activo corriente (120.000 €) ya no cubre el pasivo corriente (151.500 €): el fondo de maniobra es −31.500 € cuando en 2025 era +25.000 €. Hay riesgo de impago.",
    "accept": [],
    "rows": 10,
-   "data": "neb"
+   "data": "neb",
+   "rubric": [
+    "El intangible crece y pesa más de la mitad del activo",
+    "Los clientes suben mucho más que las ventas: cobra más tarde",
+    "El disponible se desploma (−75 %)",
+    "El pasivo corriente se duplica por los préstamos a corto",
+    "Uno las ideas: paga inversión a largo con deuda a corto",
+    "Digo la consecuencia: fondo de maniobra negativo o riesgo de impago"
+   ]
   },
   {
    "id": "mk005",
@@ -479,7 +487,14 @@
    "solution": "Las ventas crecen un 25 %, pero el beneficio neto baja un 10 % y pasa del 4,7 % al 3,4 % de las ventas.\n\nCausas: (1) los costes variables crecen casi el doble que las ventas (+46 %) y pasan del 30 % al 35 %, así que el margen bruto cae del 70 % al 65 %; (2) los gastos financieros suben un 50 % por los nuevos préstamos a corto.\n\nEn cambio, personal (43 %) y otros gastos (11 %) pesan menos o casi igual que antes, así que el problema no está en la estructura.\n\nConclusión: crece, pero con ventas menos rentables.",
    "accept": [],
    "rows": 8,
-   "data": "neb"
+   "data": "neb",
+   "rubric": [
+    "Las ventas suben un 25 % y el beneficio baja un 10 %",
+    "Los costes variables crecen más que las ventas",
+    "El margen bruto cae del 70 % al 65 %",
+    "Los gastos financieros suben un 50 %",
+    "Concluyo: crece, pero con ventas menos rentables"
+   ]
   },
   {
    "id": "mk006",
@@ -490,7 +505,15 @@
    "solution": "1. Cobrar antes: volver al plazo de 2025 (68 días; ahora son 100) con anticipos y descuento por pronto pago. Libera unos 35.000 € para la caja. → Falta de liquidez.\n2. Pasar parte de los préstamos a corto a largo plazo: el intangible tarda años en dar ingresos y debe financiarse a largo. → Fondo de maniobra negativo y calidad de la deuda.\n3. Recuperar el margen bruto: renegociar comisiones de plataformas y subcontratas, o revisar precios. Volver al 30 % de costes variables da 20.000 € más. → Caída del beneficio.\n\nTambién valen: frenar nuevas inversiones en intangible hasta recuperar caja, o ampliar capital.",
    "accept": [],
    "rows": 8,
-   "data": "neb"
+   "data": "neb",
+   "rubric": [
+    "Doy 3 recomendaciones distintas",
+    "Una ataca la falta de liquidez (cobrar antes)",
+    "Una ataca la deuda a corto (pasarla a largo)",
+    "Una ataca el margen bruto",
+    "Cada una dice CÓMO hacerlo",
+    "Cada una dice qué problema resuelve"
+   ]
   },
   {
    "id": "mk007",
@@ -589,7 +612,16 @@
    "solution": "SITUACIÓN FINANCIERA. Es muy solvente, pero tiene recursos infrautilizados. Liquidez 3,10 (ref. 1,5–2,5) y disponibilidad 1,20 (ref. 0,2–0,4): hay exceso de caja, con un coste de oportunidad. Está sobrecapitalizada (0,62; ref. 0,4–0,5) y poco endeudada (0,38; ref. 0,5–0,6). La deuda es de buena calidad (0,22) y los intereses no son un problema (0,8 % de ventas, cobertura 18). Cobra pronto (35 días) y paga demasiado pronto (20 días; ref. > 30).\n\nDESEMPEÑO ECONÓMICO. Es más eficiente que el sector: gana 21 € por cada 100 € vendidos, frente a 12 €. Pero vende poco para los activos que tiene: rotación 0,45 frente a 1,10. Por eso el ROA (11,7 %) es inferior al del sector (17,6 %) aunque su margen sea mejor. ROA = margen × rotación = 26 % × 0,45.\n\nEl ROE (15,2 % frente a 29,3 %) es bajo por esa rotación y por tener tantos fondos propios. Reparte el 70 % del beneficio.\n\nEN RESUMEN: empresa segura y con buen margen, pero con demasiado activo parado.",
    "accept": [],
    "rows": 12,
-   "data": "orb"
+   "data": "orb",
+   "rubric": [
+    "Digo que tiene EXCESO de liquidez, no falta",
+    "Digo que está sobrecapitalizada o poco endeudada",
+    "Reconozco lo bueno: calidad de la deuda, intereses o cobro",
+    "Digo que paga demasiado pronto (20 días)",
+    "Gana más por venta que el sector, pero rota poco",
+    "Explico el ROA bajo por la rotación",
+    "Uso referencias en la parte financiera y el sector en la económica"
+   ]
   },
   {
    "id": "mk009",
@@ -600,7 +632,15 @@
    "solution": "1. Usar el exceso de caja: invertir en nuevos juegos o segmentos que den ventas. → Exceso de liquidez y baja rotación.\n2. O devolver con él deuda con coste, si no hay proyectos rentables. → Exceso de disponible y gastos financieros.\n3. Vender o reducir activos que no se usan (inversiones financieras, inmovilizado). → Baja rotación y ROA.\n4. Pagar a proveedores a 30–40 días, como el sector. → Financiación gratis.\n5. Aumentar ventas sin perder margen: venta directa, nuevos mercados. → Rotación.\n6. Mantener el margen y el plazo de cobro, que son sus puntos fuertes.\n\nOjo: aquí NO toca recomendar «mejorar la liquidez» ni «reducir deuda a corto»: ya están bien.",
    "accept": [],
    "rows": 10,
-   "data": "orb"
+   "data": "orb",
+   "rubric": [
+    "Propongo qué hacer con el dinero que sobra",
+    "Propongo reducir activos sin uso o vender más con los mismos",
+    "Propongo pagar más tarde a proveedores",
+    "Digo qué hay que mantener",
+    "Cada una dice qué problema resuelve",
+    "No recomiendo pedir préstamos ni «mejorar la liquidez»"
+   ]
   },
   {
    "id": "mk010",
@@ -724,7 +764,14 @@
    "solution": "ALFA cubre sus costes solo con las ventas (cobertura 1,2): puede perder casi un 17 % de ventas (30.000 de 180.000 €) antes de entrar en pérdidas. BETA vende más y tiene mejor margen (70 % frente a 60 %), pero sus costes fijos son muy altos y con las ventas solas no llega (0,91). Depende de los otros ingresos: si desaparecieran, tendría pérdidas.\n\nVender más no significa ser más rentable: cuenta cuánto superas tu punto muerto.\n\nRECOMENDACIONES. Alfa: bajar el coste variable (renegociar comisiones) o subir el precio para ganar colchón. Beta: recortar al menos un 10 % de costes fijos (por ejemplo, alquiler, licencias o personal), con lo que ya cubriría costes solo con ventas, y mantener los otros ingresos.",
    "accept": [],
    "rows": 9,
-   "data": "pm"
+   "data": "pm",
+   "rubric": [
+    "Alfa cubre costes solo con ventas (1,2)",
+    "Beta no llega (0,91) y depende de los otros ingresos",
+    "Comparo: Beta vende más y tiene mejor margen, pero más costes fijos",
+    "Recomendación concreta para Alfa",
+    "Recomendación concreta para Beta"
+   ]
   }
  ]
 }
