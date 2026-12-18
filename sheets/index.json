@@ -1,5 +1,6 @@
 [
-  { "file": "finances-ratios.pdf", "subject": "Anàlisi Financer i Comptable", "title": "Los ratios, explicados", "desc": "Qué pregunta cada ratio, cuándo está bien y qué recomendar si sale bajo o alto. Con tabla vacía para ponerte a prueba.", "pages": 7 },
-  { "file": "finances-examen-2025-resuelto.pdf", "subject": "Anàlisi Financer i Comptable", "title": "Examen de 2025, resuelto", "desc": "Todos los cálculos, las conclusiones redactadas y las recomendaciones. Solución de estudio, no oficial.", "pages": 6 },
-  { "file": "dades-resumen.pdf", "subject": "Anàlisi de Dades", "title": "Resumen para repasar", "desc": "Qué método usar, fórmulas, cómo leer los resultados y tabla vacía para ponerte a prueba. En inglés, como el examen.", "pages": 5 }
+  {"file": "finances-ratios.pdf", "subject": "Anàlisi Financer i Comptable", "title": "Los ratios, explicados", "desc": "Qué pregunta cada ratio, cuándo está bien y qué recomendar si sale bajo o alto. Con tabla vacía para ponerte a prueba.", "pages": 7},
+  {"file": "finances-vertical-punto-muerto.pdf", "subject": "Anàlisi Financer i Comptable", "title": "Vertical, horizontal y punto muerto", "desc": "Apuntes con ejemplos, cómo comentarlos y 4 ejercicios con solución.", "pages": 7},
+  {"file": "finances-examen-2025-resuelto.pdf", "subject": "Anàlisi Financer i Comptable", "title": "Examen de 2025, resuelto", "desc": "Todos los cálculos, las conclusiones redactadas y las recomendaciones. Solución de estudio, no oficial.", "pages": 6},
+  {"file": "dades-resumen.pdf", "subject": "Anàlisi de Dades", "title": "Resumen para repasar", "desc": "Qué método usar, fórmulas, cómo leer los resultados y tabla vacía para ponerte a prueba. En inglés, como el examen.", "pages": 5}
 ]
