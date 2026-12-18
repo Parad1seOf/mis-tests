@@ -30,12 +30,12 @@
   <section id="libView">
     <div id="resume"></div>
     <div id="lib"></div>
-    <div class="utils no-print" id="utils">
+    <details class="utils no-print" id="utils"><summary>Añadir un test o pasar tu progreso a otro dispositivo</summary><div class="utils-in">
       <div class="util" id="drop"><b>Añadir un test</b><span class="hint">Arrastra aquí un archivo .json o elígelo. Se queda guardado en este navegador.</span>
         <button id="importBtn">Elegir archivo</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
       <div class="util"><b>Pasar tu progreso a otro dispositivo</b><span class="hint">Notas, falladas y guías están solo en este navegador. Guarda una copia aquí y cárgala en el otro.</span>
         <div class="row"><button id="bkOut">Guardar copia</button><button id="bkIn">Cargar copia</button></div><input id="bkFile" type="file" accept=".json,application/json" hidden></div>
-    </div>
+    </div></details>
   </section>
 
 <section id="editView" class="hidden">
@@ -829,7 +829,7 @@
   }
   const paintColor = k => { document.body.dataset.color = k ? colorOf(k) : "violeta"; };
   const bubble = (t, big) => { const b = t._file && ls("tb-best:" + t._file), g = b ? fmt(b.pct / 10, 1) : ""; return `<span class="bub${big ? " big" : ""}${b ? b.pct >= 50 ? " pass" : " fail" : ""}" title="${esc(names(t)[0])}: ${b ? "mejor nota " + g : "sin nota todavía"}">${g}</span>`; };
-  const ICO = { sheet: '<path d="M7 8V3.5h10V8M7 17H4.5V9.5a1.5 1.5 0 0 1 1.5-1.5h12a1.5 1.5 0 0 1 1.5 1.5V17H17M7 14h10v6.5H7z"/>', guide: '<path d="M4 4.5h5.5A2.5 2.5 0 0 1 12 7v13a2 2 0 0 0-2-2H4zM20 4.5h-5.5A2.5 2.5 0 0 0 12 7v13a2 2 0 0 1 2-2h6z"/>', practice: '<path d="M4 9.5a8 8 0 0 1 14-3L20 9M20 4.5V9h-4.5M20 14.5a8 8 0 0 1-14 3L4 15M4 19.5V15h4.5"/>' };
+  const ICO = { test: '<path d="M4 6.5l1.5 1.5L8.5 5M4 13l1.5 1.5 3-3M4 19.5L5.500 21l3-3M12.500 6.500H20M12.500 13H20M12.500 19.500H20"/>', exam: '<path d="M6 3.500h8.500L19 8v12.500H6zM14 3.500V8.500h5M9 13h7M9 16.500h5"/>', sheet: '<path d="M7 8V3.5h10V8M7 17H4.5V9.5a1.5 1.5 0 0 1 1.5-1.5h12a1.5 1.5 0 0 1 1.5 1.5V17H17M7 14h10v6.5H7z"/>', guide: '<path d="M4 4.5h5.5A2.5 2.5 0 0 1 12 7v13a2 2 0 0 0-2-2H4zM20 4.5h-5.5A2.5 2.5 0 0 0 12 7v13a2 2 0 0 1 2-2h6z"/>', practice: '<path d="M4 9.5a8 8 0 0 1 14-3L20 9M20 4.5V9h-4.5M20 14.5a8 8 0 0 1-14 3L4 15M4 19.5V15h4.5"/>' };
   const ico = k => `<span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO[k]}</svg></span>`;
 
   const sheetBtns = x => { const u = "sheets/" + encodeURI(x.file), n = esc(x.title); return `<a class="btn" href="${u}" download aria-label="Descargar ${n}">Descargar</a><a class="btn primary" href="${u}" target="_blank" rel="noopener" aria-label="Abrir ${n} en PDF">Abrir</a>`; };
@@ -843,23 +843,26 @@
     $("#utils").classList.toggle("hidden", inSub); $("#resume").classList.toggle("hidden", inSub);
     if (libState === "loading") $("#lib").innerHTML = `<div class="card empty">Cargando biblioteca…</div>`;
     else if (libState === "error" && !all.length) $("#lib").innerHTML = `<div class="card empty">No se pudo cargar la biblioteca. Si abriste el archivo con doble clic, súbelo a GitHub Pages o usa un servidor local. Mientras tanto puedes añadir un test .json aquí abajo.</div>`;
-    else if (!inSub) $("#lib").innerHTML = `<h2 class="page-h">Tus asignaturas</h2><div class="subjects">${keys.map(k => {
-      const g = of(k), w = nWrong(k), ts = [...g.tests, ...g.exams], qs = ts.reduce((n, t) => n + t.questions.length, 0);
-      const has = [g.guides.length ? "guía" : "", g.practice.length ? "práctica" : "", g.sheets.length ? plural(g.sheets.length, "hoja para imprimir", "hojas para imprimir") : "", g.tests.length ? plural(g.tests.length, "test", "tests") : "", g.exams.length ? plural(g.exams.length, "examen", "exámenes") : ""].filter(Boolean);
-      const bs = ts.map(t => t._file && ls("tb-best:" + t._file)).filter(Boolean), done = bs.length;
-      return `<a class="subj" href="#/asignatura" data-subj="${esc(k)}" data-color="${k === IMPD ? "marino" : colorOf(k)}"><h3>${esc(k)}</h3><p>${[has.slice(0, -1).join(", "), has.at(-1)].filter(Boolean).join(" y ").replace(/^./, c => c.toUpperCase())}. ${qs} preguntas.</p>
-        <div class="sheet">${ts.slice(0, 14).map(t => bubble(t)).join("")}</div>
-        <p class="foot">${done ? `${done} de ${ts.length} con nota` : "Aún sin notas"}${w ? `, ${plural(w, "fallada", "falladas")} por repasar` : ""}</p></a>`;
+    else if (!inSub) $("#lib").innerHTML = `<div class="home-head"><h2 class="page-h">Tus asignaturas</h2><p>Guías, tests y exámenes para preparar cada asignatura a tu ritmo.</p></div><div class="subjects">${keys.map(k => {
+      const g = of(k), w = nWrong(k), ts = [...g.tests, ...g.exams], done = ts.filter(t => t._file && ls("tb-best:" + t._file)).length;
+      const gs = g.guides.reduce((a, x) => [a[0] + getDone(x).length, a[1] + guideSections(x).length], [0, 0]), started = done || gs[0] || w;
+      const go = (n, label, sec) => n ? `<a href="#/asignatura" data-subj="${esc(k)}" data-go="${sec}">${label}</a>` : "";
+      const meter = (n, t, label) => t ? `<div class="meter"><span>${label}</span><b>${n} de ${t}</b><div class="progress"><i style="width:${n / t * 100}%"></i></div></div>` : "";
+      return `<article class="subj" data-color="${k === IMPD ? "marino" : colorOf(k)}">
+        <div class="subj-main"><h3><a href="#/asignatura" data-subj="${esc(k)}">${esc(k)}</a></h3>
+          <div class="subj-links">${g.guides[0] ? `<a href="#/guia" data-guide="${guides.indexOf(g.guides[0])}">Guía</a>` : ""}${g.practice[0] ? `<a href="practice/${encodeURI(g.practice[0].file)}">Práctica</a>` : ""}${go(g.tests.length, plural(g.tests.length, "test", "tests"), "tests")}${go(g.exams.length, plural(g.exams.length, "examen", "exámenes"), "exams")}${go(g.sheets.length, "Para imprimir", "sheets")}</div></div>
+        <div class="subj-prog">${meter(gs[0], gs[1], "Guía estudiada")}${meter(done, ts.length, "Tests y exámenes hechos")}</div>
+        <div class="subj-act"><a class="btn primary" href="#/asignatura" data-subj="${esc(k)}" aria-label="${started ? "Seguir con" : "Empezar"} ${esc(k)}">${started ? "Seguir" : "Empezar"}</a>${w ? `<button type="button" class="quiet" data-wrong="${esc(k)}">${plural(w, "fallada", "falladas")}</button>` : ""}</div></article>`;
     }).join("")}</div>`;
     else {
       const g = of(libSubj), w = nWrong(libSubj), mix = g.tests.filter(t => t._file), nMix = mix.reduce((n, t) => n + t.questions.length, 0);
       const item = t => {
         const i = all.indexOf(t), [a, b] = names(t), tp = new Set(t.questions.map(q => q.topic).filter(Boolean)).size, hist = t._file && ls("tb-hist:" + t._file) || [];
-        return `<div class="item">${bubble(t, true)}<div><h4>${esc(a)}${b ? ` <span>${esc(b)}</span>` : ""}</h4>
-          <p>${t.featured ? `<span class="star">★ ${esc((t.badge || "Destacado").replace(" · ", ", "))}.</span> ` : ""}${plural(t.questions.length, "pregunta", "preguntas")}${tp > 1 ? `, ${tp} temas` : ""}${hist.length > 1 ? `. Últimas notas: ${hist.slice(-4).map(h => fmt(h.g, 1)).join(" / ")}` : ""}</p></div>
+        return `<div class="item">${t._file && ls("tb-best:" + t._file) ? bubble(t, true) : ico(t.kind === "exam" ? "exam" : "test")}<div><h4>${esc(a)}${b ? ` <span>${esc(b)}</span>` : ""}</h4>
+          <p>${t.featured ? `<span class="star">★ ${esc((t.badge || "Destacado").replace(" · ", ", "))}.</span> ` : ""}${plural(t.questions.length, "pregunta", "preguntas")}${tp > 1 ? `, ${tp} temas` : ""}${hist.length === 1 || !hist.length && t._file && ls("tb-best:" + t._file) ? ". Ya lo has hecho" : ""}${hist.length > 1 ? `. Últimas notas: ${hist.slice(-4).map(h => fmt(h.g, 1)).join(" / ")}` : ""}</p></div>
           <div class="act">${t._file ? "" : `<button class="quiet danger" data-unimport="${i}">Quitar</button>`}<button class="quiet" data-open="${i}" data-m="edit">Editar</button><button class="primary" data-open="${i}" data-m="take">Empezar</button></div></div>`;
       };
-      const sec = (h, rows) => rows.length ? `<section class="sec"><h3>${h}</h3><div class="list">${rows.join("")}</div></section>` : "";
+      const sec = (h, rows, id) => rows.length ? `<section class="sec"${id ? ` id="sec-${id}"` : ""}><h3>${h}</h3><div class="list">${rows.join("")}</div></section>` : "";
       $("#lib").innerHTML = `<button type="button" class="quiet back" data-home>‹ Asignaturas</button>
         <div class="s-head"><div><h2 class="page-h">${esc(libSubj)}</h2><p>${w ? `Tienes ${plural(w, "pregunta fallada", "preguntas falladas")} por repasar.` : "No tienes falladas pendientes."}</p></div>
           <div class="row">${mix.length > 1 ? `<button data-mix="${esc(libSubj)}">Test mezclado (${nMix})</button>` : ""}${w ? `<button class="primary" data-wrong="${esc(libSubj)}">Repasar falladas (${w})</button>` : ""}</div></div>`
@@ -867,8 +870,8 @@
           ...g.guides.map(x => { const n = guideSections(x).length, d = getDone(x).length; return `<div class="item">${ico("guide")}<div><h4>${esc(x.title.replace(" · " + libSubj, ""))}</h4><p>${d} de ${n} bloques estudiados</p><div class="progress"><i style="width:${n ? d / n * 100 : 0}%"></i></div></div><div class="act"><button class="primary" data-guide="${guides.indexOf(x)}">${d ? "Seguir" : "Leer"}</button></div></div>`; }),
           ...g.practice.map(p => { const sc = ls("tb-practice:" + p.file), tot = sc ? Object.values(sc).reduce((a, v) => [a[0] + v[0], a[1] + v[1]], [0, 0]) : [0, 0], url = "practice/" + encodeURI(p.file);
             return `<div class="item">${ico("practice")}<div><h4>${esc(p.title)}</h4><p>${esc(p.short || p.desc || "")}${tot[1] ? ` Llevas ${tot[0]} de ${tot[1]} respuestas bien.` : ""}</p><div class="topics-go">${(p.topics || []).map(t => `<a href="${url}#${esc(t.hash)}">${esc(t.label)}</a>`).join("")}</div></div><div class="act"><a class="btn primary" href="${url}">Practicar</a></div></div>`; })])
-        + sec("Para imprimir", g.sheets.map(x => `<div class="item">${ico("sheet")}<div><h4>${esc(x.title)}</h4><p>${esc(x.desc || "")}${x.pages ? ` PDF, ${plural(x.pages, "página", "páginas")}.` : ""}</p></div><div class="act">${sheetBtns(x)}</div></div>`))
-        + sec("Exámenes", g.exams.map(item)) + sec("Tipo test", [...g.tests].sort((a, b) => !!b.featured - !!a.featured).map(item));
+        + sec("Para imprimir", g.sheets.map(x => `<div class="item">${ico("sheet")}<div><h4>${esc(x.title)}</h4><p>${esc(x.desc || "")}${x.pages ? ` PDF, ${plural(x.pages, "página", "páginas")}.` : ""}</p></div><div class="act">${sheetBtns(x)}</div></div>`), "sheets")
+        + sec("Exámenes", g.exams.map(item), "exams") + sec("Tipo test", [...g.tests].sort((a, b) => !!b.featured - !!a.featured).map(item), "tests");
     }
     // Attempt in progress (or finished) saved from a previous visit
     const s = readSess();
@@ -898,7 +901,7 @@
     return ask(`Tienes «${s.title}» a medias. Si empiezas otro test, ese intento se descartará.`, "Empezar este", "Cancelar");
   }
   $("#lib").addEventListener("click", async e => {
-    const sj = e.target.closest("[data-subj]"); if (sj) { e.preventDefault(); openSubj(sj.dataset.subj); return; }
+    const sj = e.target.closest("[data-subj]"); if (sj) { e.preventDefault(); openSubj(sj.dataset.subj); if (sj.dataset.go) document.getElementById("sec-" + sj.dataset.go)?.scrollIntoView(); return; }
     if (e.target.closest("[data-home]")) { openSubj(null); return; }
     const mx = e.target.closest("[data-mix], [data-wrong]");
     if (mx) {
@@ -909,7 +912,7 @@
                  : combine("Test mezclado · " + k, "Preguntas al azar de todos los tipo test de la asignatura.", k, pairs);
       test.instant = isW; save(); order = null; setMode("take"); return;
     }
-    const g = e.target.closest("[data-guide]"); if (g) { openGuide(+g.dataset.guide); return; }
+    const g = e.target.closest("[data-guide]"); if (g) { e.preventDefault(); openGuide(+g.dataset.guide); return; }
     const u = e.target.closest("[data-unimport]");
     if (u) { const t = renderLib.all[+u.dataset.unimport]; if (await ask(`¿Quitar «${t.title || "Test"}» de la biblioteca?`, "Quitar")) { imported.splice(imported.indexOf(t), 1); saveImported(); renderLib(); } return; }
     const b = e.target.closest("[data-open]"); if (!b) return;
@@ -957,6 +960,7 @@
   $("#importBtn").addEventListener("click", () => $("#importFile").click());
   $("#importFile").addEventListener("change", e => { const f = e.target.files[0]; e.target.value = ""; if (f) importFileObj(f); });
   const drop = $("#drop");
+  document.addEventListener("dragenter", () => { $("#utils").open = true; });
   ["dragenter", "dragover"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
   ["dragleave", "drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("over"); }));
   drop.addEventListener("drop", e => { const f = e.dataTransfer.files[0]; if (f) importFileObj(f); });

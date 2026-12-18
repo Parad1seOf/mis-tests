@@ -89,16 +89,29 @@ header { position: sticky; top: 0; z-index: 10; background: var(--card); border-
 .card.resume { display: flex; gap: 14px 20px; align-items: center; flex-wrap: wrap; margin-bottom: 30px; border-color: var(--accent); background: var(--accent-soft); }
 .card.resume .spacer { flex: 1 1 260px; }
 .card.resume b { font-size: 18px; }
-.subjects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 16px; margin-bottom: 34px; }
-.subj { display: flex; flex-direction: column; min-height: 232px; padding: 22px 24px; border-radius: 16px; text-decoration: none; color: var(--s-ink); background: var(--s-bg); --s-ink: light-dark(var(--on-accent), var(--text)); --s-bg: light-dark(var(--accent), var(--accent-soft)); --s-fill: light-dark(var(--on-accent), var(--accent)); --s-num: light-dark(var(--accent), var(--on-accent)); }
-.subj:hover { background: color-mix(in srgb, var(--s-bg) 88%, var(--text)); }
-.subj h3 { margin: 0 0 6px; font-size: 27px; font-weight: 700; letter-spacing: -.025em; }
-.subj p { margin: 0; font-size: 15px; opacity: .88; }
-.subj .sheet { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 22px; }
-.subj .bub { width: 36px; height: 36px; border-color: color-mix(in srgb, var(--s-fill) 70%, transparent); }
-.subj .bub.pass, .subj .bub.fail { background: var(--s-fill); border-color: var(--s-fill); color: var(--s-num); }
-.subj .foot { margin-top: 10px; }
-.utils { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; border-top: 1px solid var(--border); padding-top: 12px; }
+.home-head { margin: 14px 0 24px; }
+.home-head .page-h { margin: 0 0 4px; }
+.home-head p { margin: 0; font-size: 17px; color: var(--muted); }
+/* One row per subject. The subject colour only marks the bubble, the bars and the button. */
+.subjects { background: var(--card); border: 1px solid var(--border); border-radius: 16px; margin-bottom: 26px; }
+.subj { display: grid; grid-template-columns: minmax(0, 1fr) 250px 124px; gap: 16px 36px; align-items: center; padding: 26px 26px; }
+.subj + .subj { border-top: 1px solid var(--border); }
+.subj h3 { position: relative; margin: 0 0 10px; padding-left: 24px; font-size: 22px; font-weight: 700; }
+.subj h3 a { color: inherit; text-decoration: none; }
+.subj h3 a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.subj h3::before { content: ""; position: absolute; left: 0; top: .6em; translate: 0 -50%; width: 13px; height: 13px; border-radius: 50%; background: var(--accent); }
+.subj-links { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-left: 24px; }
+.subj-links a { font-size: 15px; color: var(--muted); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 4px; padding: 3px 0; }
+.subj-links a:hover { color: var(--accent); text-decoration-color: currentColor; }
+.subj-prog { display: grid; gap: 12px; }
+.meter { display: grid; grid-template-columns: 1fr auto; gap: 5px 10px; font-size: 14px; color: var(--muted); }
+.meter b { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.meter .progress { grid-column: 1 / -1; }
+.subj-act { display: grid; gap: 4px; }
+.subj-act > * { justify-content: center; }
+.utils > summary { width: fit-content; cursor: pointer; font-size: 15px; color: var(--muted); padding: 8px 2px; }
+.utils > summary:hover { color: var(--text); }
+.utils-in { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; padding: 8px 14px; }
 .util { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px; margin-left: -13px; border: 1.5px dashed transparent; border-radius: var(--r); }
 .util .hint { max-width: 46ch; }
 .util.over { border-color: var(--accent); background: var(--accent-soft); }
@@ -294,8 +307,13 @@ details.g-sec.done > summary .g-num { background: var(--ok); border-color: var(-
   .card { padding: 16px; }
   button, .btn { min-height: 42px; }
   .tabs button, button.icon { min-height: 38px; }
-  .subj { min-height: 200px; padding: 20px; }
-  .subj h3 { font-size: 24px; }
+  .subj { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 22px 16px; }
+  .subj h3 { font-size: 21px; }
+  .subj-links { gap: 2px 18px; }
+  .subj-links a { padding: 8px 0; }
+  .subj-act { grid-auto-flow: column; grid-auto-columns: 1fr; }
+  .home-head { margin: 4px 0 18px; }
+  .home-head p { font-size: 16px; }
   .s-head .row, .s-head .row button { width: 100%; }
   .item { grid-template-columns: 44px minmax(0, 1fr); padding: 16px 14px; gap: 10px 14px; align-items: start; }
   .item .bub.big, .item .ico { width: 44px; height: 44px; font-size: 16px; }
