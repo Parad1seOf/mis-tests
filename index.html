@@ -80,6 +80,7 @@
       </div>
       <h2 id="gTitle"></h2>
       <p id="gDesc" class="hint qtext" style="margin:0 0 10px"></p>
+      <div class="topics-go no-print" id="gSheets"></div>
       <div class="row"><div class="progress spacer"><i id="gBar"></i></div><span class="hint" id="gProg"></span></div>
     </div>
     <nav class="g-toc no-print" id="gToc"></nav>
@@ -757,11 +758,12 @@
       guides = (await Promise.all(gidx.map(g => fetch("guides/" + encodeURI(g.file), { cache: "no-cache" }).then(r => r.ok ? r.text() : null).then(html => html && { ...g, html }).catch(() => null)))).filter(Boolean);
     } catch { guides = []; }
     try { practice = await (await fetch("practice/index.json", { cache: "no-cache" })).json(); } catch { practice = []; }
+    try { const r = await fetch("sheets/index.json", { cache: "no-cache" }); sheets = r.ok ? await r.json() : []; } catch { sheets = []; }
     if (mode === "lib") renderLib();
   }
 
   /* ---------- GUIDES ---------- */
-  let guides = [], practice = [], curGuide = null;
+  let guides = [], practice = [], sheets = [], curGuide = null;
   const doneKey = g => "tb-guide-done:" + g.file;
   const getDone = g => { try { return JSON.parse(localStorage.getItem(doneKey(g))) || []; } catch { return []; } };
   const setDone = (g, arr) => { try { localStorage.setItem(doneKey(g), JSON.stringify(arr)); } catch {} };
@@ -770,6 +772,7 @@
   function openGuide(i, push = true) {
     curGuide = guides[i]; setMode("guide", push);
     $("#gTitle").textContent = curGuide.title; $("#gDesc").textContent = curGuide.desc || "";
+    $("#gSheets").innerHTML = sheets.filter(x => x.subject === curGuide.subject).map(x => `<a href="sheets/${encodeURI(x.file)}" target="_blank" rel="noopener">PDF: ${esc(x.title)}</a>`).join("");
     const secs = guideSections(curGuide);
     $("#gBody").innerHTML = secs.map((s, k) => {
       const pr = s.dataset.practice ? JSON.parse(s.dataset.practice) : [];
@@ -826,13 +829,14 @@
   }
   const paintColor = k => { document.body.dataset.color = k ? colorOf(k) : "violeta"; };
   const bubble = (t, big) => { const b = t._file && ls("tb-best:" + t._file), g = b ? fmt(b.pct / 10, 1) : ""; return `<span class="bub${big ? " big" : ""}${b ? b.pct >= 50 ? " pass" : " fail" : ""}" title="${esc(names(t)[0])}: ${b ? "mejor nota " + g : "sin nota todavía"}">${g}</span>`; };
-  const ICO = { guide: '<path d="M4 4.5h5.5A2.5 2.5 0 0 1 12 7v13a2 2 0 0 0-2-2H4zM20 4.5h-5.5A2.5 2.5 0 0 0 12 7v13a2 2 0 0 1 2-2h6z"/>', practice: '<path d="M4 9.5a8 8 0 0 1 14-3L20 9M20 4.5V9h-4.5M20 14.5a8 8 0 0 1-14 3L4 15M4 19.5V15h4.5"/>' };
+  const ICO = { sheet: '<path d="M7 8V3.5h10V8M7 17H4.5V9.5a1.5 1.5 0 0 1 1.5-1.5h12a1.5 1.5 0 0 1 1.5 1.5V17H17M7 14h10v6.5H7z"/>', guide: '<path d="M4 4.5h5.5A2.5 2.5 0 0 1 12 7v13a2 2 0 0 0-2-2H4zM20 4.5h-5.5A2.5 2.5 0 0 0 12 7v13a2 2 0 0 1 2-2h6z"/>', practice: '<path d="M4 9.5a8 8 0 0 1 14-3L20 9M20 4.5V9h-4.5M20 14.5a8 8 0 0 1-14 3L4 15M4 19.5V15h4.5"/>' };
   const ico = k => `<span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO[k]}</svg></span>`;
 
+  const sheetBtns = x => { const u = "sheets/" + encodeURI(x.file), n = esc(x.title); return `<a class="btn" href="${u}" download aria-label="Descargar ${n}">Descargar</a><a class="btn primary" href="${u}" target="_blank" rel="noopener" aria-label="Abrir ${n} en PDF">Abrir</a>`; };
   function renderLib() {
     const all = [...bundled, ...imported]; renderLib.all = all;
-    const wrong = getWrong(), keys = [...new Set([...guides, ...practice, ...bundled].map(x => x.subject || NOSUB).concat(imported.length ? [IMPD] : []))];
-    const of = k => ({ tests: all.filter(t => subjOf(t) === k && t.kind !== "exam"), exams: all.filter(t => subjOf(t) === k && t.kind === "exam"), guides: guides.filter(g => (g.subject || NOSUB) === k), practice: practice.filter(p => (p.subject || NOSUB) === k) });
+    const wrong = getWrong(), keys = [...new Set([...guides, ...practice, ...sheets, ...bundled].map(x => x.subject || NOSUB).concat(imported.length ? [IMPD] : []))];
+    const of = k => ({ tests: all.filter(t => subjOf(t) === k && t.kind !== "exam"), exams: all.filter(t => subjOf(t) === k && t.kind === "exam"), guides: guides.filter(g => (g.subject || NOSUB) === k), practice: practice.filter(p => (p.subject || NOSUB) === k), sheets: sheets.filter(x => (x.subject || NOSUB) === k) });
     const nWrong = k => bundled.filter(t => subjOf(t) === k).reduce((n, t) => n + t.questions.filter(q => (wrong[t._file] || []).includes(q.id)).length, 0);
     if (libSubj && libState === "ok" && !keys.includes(libSubj)) libSubj = null;
     const inSub = !!libSubj && libState !== "loading"; paintColor(inSub ? libSubj : null);
@@ -841,7 +845,7 @@
     else if (libState === "error" && !all.length) $("#lib").innerHTML = `<div class="card empty">No se pudo cargar la biblioteca. Si abriste el archivo con doble clic, súbelo a GitHub Pages o usa un servidor local. Mientras tanto puedes añadir un test .json aquí abajo.</div>`;
     else if (!inSub) $("#lib").innerHTML = `<h2 class="page-h">Tus asignaturas</h2><div class="subjects">${keys.map(k => {
       const g = of(k), w = nWrong(k), ts = [...g.tests, ...g.exams], qs = ts.reduce((n, t) => n + t.questions.length, 0);
-      const has = [g.guides.length ? "guía" : "", g.practice.length ? "práctica" : "", g.tests.length ? plural(g.tests.length, "test", "tests") : "", g.exams.length ? plural(g.exams.length, "examen", "exámenes") : ""].filter(Boolean);
+      const has = [g.guides.length ? "guía" : "", g.practice.length ? "práctica" : "", g.sheets.length ? plural(g.sheets.length, "hoja para imprimir", "hojas para imprimir") : "", g.tests.length ? plural(g.tests.length, "test", "tests") : "", g.exams.length ? plural(g.exams.length, "examen", "exámenes") : ""].filter(Boolean);
       const bs = ts.map(t => t._file && ls("tb-best:" + t._file)).filter(Boolean), done = bs.length;
       return `<a class="subj" href="#/asignatura" data-subj="${esc(k)}" data-color="${k === IMPD ? "marino" : colorOf(k)}"><h3>${esc(k)}</h3><p>${[has.slice(0, -1).join(", "), has.at(-1)].filter(Boolean).join(" y ").replace(/^./, c => c.toUpperCase())}. ${qs} preguntas.</p>
         <div class="sheet">${ts.slice(0, 14).map(t => bubble(t)).join("")}</div>
@@ -863,6 +867,7 @@
           ...g.guides.map(x => { const n = guideSections(x).length, d = getDone(x).length; return `<div class="item">${ico("guide")}<div><h4>${esc(x.title.replace(" · " + libSubj, ""))}</h4><p>${d} de ${n} bloques estudiados</p><div class="progress"><i style="width:${n ? d / n * 100 : 0}%"></i></div></div><div class="act"><button class="primary" data-guide="${guides.indexOf(x)}">${d ? "Seguir" : "Leer"}</button></div></div>`; }),
           ...g.practice.map(p => { const sc = ls("tb-practice:" + p.file), tot = sc ? Object.values(sc).reduce((a, v) => [a[0] + v[0], a[1] + v[1]], [0, 0]) : [0, 0], url = "practice/" + encodeURI(p.file);
             return `<div class="item">${ico("practice")}<div><h4>${esc(p.title)}</h4><p>${esc(p.short || p.desc || "")}${tot[1] ? ` Llevas ${tot[0]} de ${tot[1]} respuestas bien.` : ""}</p><div class="topics-go">${(p.topics || []).map(t => `<a href="${url}#${esc(t.hash)}">${esc(t.label)}</a>`).join("")}</div></div><div class="act"><a class="btn primary" href="${url}">Practicar</a></div></div>`; })])
+        + sec("Para imprimir", g.sheets.map(x => `<div class="item">${ico("sheet")}<div><h4>${esc(x.title)}</h4><p>${esc(x.desc || "")}${x.pages ? ` PDF, ${plural(x.pages, "página", "páginas")}.` : ""}</p></div><div class="act">${sheetBtns(x)}</div></div>`))
         + sec("Exámenes", g.exams.map(item)) + sec("Tipo test", [...g.tests].sort((a, b) => !!b.featured - !!a.featured).map(item));
     }
     // Attempt in progress (or finished) saved from a previous visit
